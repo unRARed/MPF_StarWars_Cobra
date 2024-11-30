@@ -69,6 +69,9 @@ machine:
 
 light_settings:
     default_fade_ms: 200
+    color_correction_profiles:
+        NeoSeg_white:
+            whitepoint: [.55, .55, .55]
 
 playfields:
     playfield:

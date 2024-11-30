@@ -38,18 +38,75 @@ displays:
     width: 1080
     height: 1219
 
+# segment_displays:
+#   upperseg:
+#     default_transition_update_hz: 9
+#     size: 7
+#     number: 1
+#   lowerseg:
+#     default_transition_update_hz: 9
+#     size: 7
+#     number: 2
+#   bipseg:
+#     number: 3
+#     size: 1
+
+neoseg_displays:
+  neoSeg_0:
+    start_channel: 3-13
+    size: 8digit
+    light_template:
+      type: w
+      subtype: led
+      color_correction_profile: NeoSeg_white
+      
+  neoSeg_1:
+    start_channel: 3-123
+    size: 8digit
+    light_template:
+      type: w
+      subtype: led
+      color_correction_profile: NeoSeg_white
+
+  neoSeg_2:
+    start_channel: 3-243
+    size: 2digit
+    light_template:
+      type: w
+      subtype: led
+      color_correction_profile: NeoSeg_white
+
 segment_displays:
   upperseg:
-    default_transition_update_hz: 9
-    size: 7
     number: 1
+    size: 8
+    integrated_dots: true
+    use_dots_for_commas: true
+    default_transition_update_hz: 30
+    platform_settings:
+      light_groups:
+        - neoSeg_0
+      type: 14segment
   lowerseg:
-    default_transition_update_hz: 9
-    size: 7
-    number: 2
+    number: 1
+    size: 8
+    integrated_dots: true
+    use_dots_for_commas: true
+    default_transition_update_hz: 30
+    platform_settings:
+      light_groups:
+        - neoSeg_0
+      type: 14segment
   bipseg:
-    number: 3
-    size: 1
+    number: 1
+    size: 2
+    integrated_dots: true
+    use_dots_for_commas: true
+    default_transition_update_hz: 30
+    platform_settings:
+      light_groups:
+        - neoSeg_0
+      type: 14segment
 
 virtual_segment_display_connector:
   segment_displays:
