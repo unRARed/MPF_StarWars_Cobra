@@ -12,13 +12,13 @@ config:
     - widgets.yaml
 
 hardware:
-    # platform: OPP
-    # driverboards: gen2
-    platform: smart_virtual
-    segment_displays: virtual
+    platform: opp
+    driverboards: gen2
+    # platform: smart_virtual
+    # segment_displays: virtual
 
-# opp:
-#     ports: COM9, COM10 # these are the COM ports on the Cobrapin board
+opp:
+    ports: COM9, COM10 # these are the COM ports on the Cobrapin board
 #     chains:
 #         0: COM9 # the zero board is on COM 9 and the..
 #         1: COM10 # one board is on COM 10
