@@ -14,11 +14,12 @@ config:
 hardware:
     platform: opp
     driverboards: gen2
+    segment_displays: light_segment_displays
     # platform: smart_virtual
     # segment_displays: virtual
 
 opp:
-    ports: COM9, COM10 # these are the COM ports on the Cobrapin board
+    ports: COM9, COM10, COM11 # these are the COM ports on the Cobrapin board
 #     chains:
 #         0: COM9 # the zero board is on COM 9 and the..
 #         1: COM10 # one board is on COM 10
