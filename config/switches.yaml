@@ -111,8 +111,10 @@ switches:
         number: 3-0-24
     s_start:
         number: 3-0-27
+        tags: start
     s_tilt_bob:
         number: 3-0-28
+        tags: tilt_warning
     s_right_flipper:
         number: 3-0-29
 

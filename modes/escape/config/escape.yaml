@@ -14,14 +14,16 @@ mode:
 sequence_shots:    
     left_orbit:
         switch_sequence: 
-            - s_ds_loop 
+            - s_spinner 
             - s_advance_6
-        sequence_timeout: 3s
+        sequence_timeout: 2s
+        delay_switch_list:
+            s_spinner: 2s
     right_orbit:
         switch_sequence:
             - s_advance_6 
             - s_ds_loop 
-        sequence_timeout: 3s
+        sequence_timeout: 2s
 
 #############################################################
 # COUNTERS track left orbits for Escape mission
