@@ -26,6 +26,7 @@ coils:
     c_top_gate:
         number: 1-0-0
         default_pulse_ms: 40
+        default_hold_power: 0.1
     c_droid_lock:
         number: 0-0-1
         default_pulse_ms: 40

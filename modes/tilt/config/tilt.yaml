@@ -9,10 +9,10 @@ tilt:
     multiple_hit_window: 400ms
     settle_time: 5s
 
-slide_player:
-    _overwrite: true
-widget_player:
-    _overwrite: true
+# slide_player:
+#     _overwrite: true
+# widget_player:
+#     _overwrite: true
 
 segment_display_player:
     tilt_warning_1: 
