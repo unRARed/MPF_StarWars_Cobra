@@ -3,6 +3,11 @@
 
 coils:
 
+    c_gi_relay:
+        number: 1-0-1
+        default_pulse_ms: 40
+        default_hold_power: 1
+        tags: gi_lights
     c_ds_lock:
         number: 1-0-2
         default_pulse_ms: 40

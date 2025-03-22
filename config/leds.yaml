@@ -248,6 +248,7 @@ lights:
         type: grb
         number: 0-0-59
         default_on_color: f5f5f5
+        tags: shootagain
 
 
 
@@ -268,31 +269,32 @@ lights:
         type: grb
         number: 3-0-0
         default_on_color: f5f5f5
-        tags: bg_gi
+        tags: bg_gi, gi_lights
     l_bg_chewie:
         type: grb
         number: 3-0-1
         default_on_color: f5f5f5
-        tags: bg_gi
+        tags: bg_gi, gi_lights
     l_bg_luke0:
         type: grb
         number: 3-0-2
         default_on_color: f5f5f5
-        tags: bg_gi, bg_luke
+        tags: bg_gi, gi_lights, bg_luke
     l_bg_luke1:
         type: grb
         number: 3-0-3
         default_on_color: f5f5f5
-        tags: bg_gi, bg_luke
+        tags: bg_gi, gi_lights, bg_luke
     l_bg_luke2:
         type: grb
         number: 3-0-4
         default_on_color: f5f5f5
-        tags: bg_gi, bg_luke
+        tags: bg_gi, gi_lights, bg_luke
     l_bg_shootagain:
         type: grb
         number: 3-0-5
         default_on_color: f5f5f5
+        tags: shootagain
     l_bg_bip:
         type: grb
         number: 3-0-6
@@ -305,22 +307,22 @@ lights:
         type: grb
         number: 3-0-38
         default_on_color: f5f5f5
-        tags: bg_gi
+        tags: bg_gi, gi_lights
     l_bg_luke3:
         type: grb
         number: 3-0-39
         default_on_color: f5f5f5
-        tags: bg_gi, bg_luke
+        tags: bg_gi, gi_lights, bg_luke
     l_bg_c3p0:
         type: grb
         number: 3-0-40
         default_on_color: f5f5f5
-        tags: bg_gi
+        tags: bg_gi, gi_lights
     l_bg_obiwan:
         type: grb
         number: 3-0-41
         default_on_color: f5f5f5
-        tags: bg_gi
+        tags: bg_gi, gi_lights
     l_bg_tilt:
         type: grb
         number: 3-0-42
@@ -329,42 +331,42 @@ lights:
         type: grb
         number: 3-0-43
         default_on_color: f5f5f5
-        tags: bg_gi, bg_sw
+        tags: bg_gi, gi_lights, bg_sw
     l_bg_sw1:
         type: grb
         number: 3-0-44
         default_on_color: f5f5f5
-        tags: bg_gi, bg_sw
+        tags: bg_gi, gi_lights, bg_sw
     l_bg_sw2:
         type: grb
         number: 3-0-45
         default_on_color: f5f5f5
-        tags: bg_gi, bg_sw
+        tags: bg_gi, gi_lights, bg_sw
     l_bg_sw3:
         type: grb
         number: 3-0-46
         default_on_color: f5f5f5
-        tags: bg_gi, bg_sw
+        tags: bg_gi, gi_lights, bg_sw
     l_bg_sw4:
         type: grb
         number: 3-0-47
         default_on_color: f5f5f5
-        tags: bg_gi, bg_sw
+        tags: bg_gi, gi_lights, bg_sw
     l_bg_leia0:
         type: grb
         number: 3-0-48
         default_on_color: f5f5f5
-        tags: bg_gi, bg_leia
+        tags: bg_gi, gi_lights, bg_leia
     l_bg_leia1:
         type: grb
         number: 3-0-49
         default_on_color: f5f5f5
-        tags: bg_gi, bg_leia
+        tags: bg_gi, gi_lights, bg_leia
     l_bg_leia2:
         type: grb
         number: 3-0-50
         default_on_color: f5f5f5
-        tags: bg_gi, bg_leia
+        tags: bg_gi, gi_lights, bg_leia
     l_bg_gameover:
         type: grb
         number: 3-0-51

@@ -46,4 +46,8 @@ segment_display_player:
         action: remove 
         key: tiltlower
 
-
+light_player:
+    tilt:
+      l_bg_tilt: on
+    tilt_clear:
+      l_bg_tilt: off

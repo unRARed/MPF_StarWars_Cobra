@@ -235,12 +235,12 @@ show_player:
             loops: 0
 
     extra_ball_awarded:
-        shoot_again:
+        shootagain_flash:
             loops: -1
             key: exball
 
     mode_skill_shot_stopped:
-        shoot_again:
+        shootagain_flash:
             key: exball
             action: stop
 
@@ -248,6 +248,14 @@ show_player:
 light_player:
     game_started:
         bg_gi: on
+
+coil_player:
+    machine_reset_phase3:
+        c_gi_relay: enable
+    tilt:
+        c_gi_relay: disable
+    tilt_clear:
+        c_gi_relay: enable
 
 #############################################################
 # SLIDE PLAYER:  play slides on events

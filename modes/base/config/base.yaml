@@ -449,13 +449,7 @@ show_player:
         show_eb_two:
             speed: .5
             loops: 0
-    
-    # ball_save_bs_disabled:
-    #     shoot_again:
-    #         action: stop
-    #     shootagain_flash: 
-    #         loops: -1
-
+  
     multiball_greedo_insta_mb_started{current_player.number==1}:
         show_greedo_one:
             speed: .5
@@ -758,16 +752,16 @@ shows:
     shoot_again:
     - time: 0
       lights:
-        l_shootagain: f5f5f5
+        shootagain: f5f5f5
       duration: -1
 
     shootagain_flash:
     - duration: .25
       lights:
-        l_shootagain: f5f5f5
+        shootagain: f5f5f5
     - duration: .25
       lights:
-        l_shootagain: off
+        shootagain: off
     
 
 
