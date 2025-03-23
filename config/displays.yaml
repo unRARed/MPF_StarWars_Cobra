@@ -41,7 +41,7 @@
 
 neoseg_displays:
   neoSeg_0:
-    start_channel: 3-0-172
+    start_channel: 3-0-52 #172
     size: 8digit
     light_template:
       type: w
@@ -49,7 +49,7 @@ neoseg_displays:
       color_correction_profile: NeoSeg_white
       
   neoSeg_1:
-    start_channel: 3-0-52
+    start_channel: 3-0-172 #52
     size: 8digit
     light_template:
       type: w

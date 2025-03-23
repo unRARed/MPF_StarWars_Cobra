@@ -223,7 +223,7 @@ spinners:
         active_ms: 1500ms
 
 #############################################################
-# SHOW PLAYER:  play shows on events
+# PLAYERS:  play shows, lights, coils on events
 #############################################################
 
 show_player:
@@ -246,11 +246,11 @@ show_player:
 
 
 light_player:
-    game_started:
+    mode_attract_started:
         bg_gi: on
 
 coil_player:
-    machine_reset_phase3:
+    mode_attract_started:
         c_gi_relay: enable
     tilt:
         c_gi_relay: disable

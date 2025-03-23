@@ -155,3 +155,11 @@ light_player:
         l_train_4: off
         l_train_5: off
         l_train_6: off
+
+show_player:
+    train_lit_hit:
+        show_flash_twice_off: 
+            loops: 0
+            speed: 2
+            show_tokens: 
+                led: bg_luke

@@ -14,7 +14,7 @@ mode:
 sequence_shots:    
     left_orbit:
         switch_sequence: 
-            - s_spinner 
+            - s_ds_loop
             - s_advance_6
         sequence_timeout: 2s
         delay_switch_list:
@@ -73,3 +73,11 @@ light_player:
         l_escape_1: off
         l_escape_2: off
         l_escape_3: off
+
+show_player:
+    left_orbit_hit:
+        show_flash_twice_off: 
+            loops: 0
+            speed: 2
+            show_tokens: 
+                led: l_bg_han
