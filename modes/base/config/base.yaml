@@ -763,6 +763,14 @@ shows:
       lights:
         shootagain: off
 
+    show_flash_off:
+    - duration: .25
+      lights:
+        (led): off
+    - duration: .25
+      lights:
+        (led): on
+
     show_flash_twice_off:
     - duration: .25
       lights:

@@ -244,6 +244,17 @@ show_player:
             key: exball
             action: stop
 
+    mode_attract_started:
+        sw_lights0:
+            loops: -1
+        sw_lights1:
+            loops: -1
+        sw_lights2:
+            loops: -1
+        sw_lights3:
+            loops: -1
+        sw_lights4:
+            loops: -1
 
 light_player:
     mode_attract_started:
