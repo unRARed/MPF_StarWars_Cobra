@@ -11,4 +11,6 @@ show_player:
     attract_seg_show:
       speed: 1
       loops: -1
-
+    attract_light_show:
+      speed: 10
+      loops: -1
