@@ -11,7 +11,7 @@ switches:
         number: 0-0-8
     s_tilt_bob:
         number: 0-0-9
-        tagsL tilt_warning
+        tags: tilt_warning
 
     s_spinner:
         number: 0-0-16

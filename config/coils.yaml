@@ -31,10 +31,10 @@ coils:
         number: 1-0-0
         default_pulse_ms: 40
         default_hold_power: 0.1
+
     c_droid_lock:
         number: 0-0-1
         default_pulse_ms: 40
-
     c_trough:
         number: 0-0-3
         default_pulse_ms: 40
@@ -43,10 +43,12 @@ coils:
         default_pulse_ms: 40
     c_left_flipper:
         number: 0-0-5
+        allow_enable: true
         default_pulse_ms: 40
         default_hold_power: 1
     c_right_flipper:
         number: 0-0-6
+        allow_enable: true
         default_pulse_ms: 140
         default_hold_power: 1
     c_ds_diverter:
@@ -57,6 +59,7 @@ coils:
         number: 0-0-15
         default_pulse_ms: 40
         default_hold_power: 0.1
+        
     c_drop_reset:
         number: 0-0-14
         default_pulse_ms: 40
@@ -94,7 +97,16 @@ coils:
         number: 3-0-5
         default_pulse_ms: 40
 
-
+autofire_coils:
+  slingshot:
+    coil: c_left_sling
+    switch: s_left_sling
+  left_pop:
+    coil: c_pop_1
+    switch: s_pop_1
+  right_pop:
+    coil: c_pop_2
+    switch: s_pop_2
 
 
     # c_top_gate:                             #### enable coil opens one way gate
@@ -182,13 +194,3 @@ coils:
     #     default_hold_power: 0.1
 
 #
-autofire_coils:
-  slingshot:
-    coil: c_left_sling
-    switch: s_left_sling
-  left_pop:
-    coil: c_pop_1
-    switch: s_pop_1
-  right_pop:
-    coil: c_pop_2
-    switch: s_pop_2
