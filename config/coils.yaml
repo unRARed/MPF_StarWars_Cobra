@@ -2,7 +2,7 @@
 # STAR WARS
 
 coils:
-    c_gi_relay:
+    c_gi_relay:                         ### main board J8
         number: 1-0-1
         default_pulse_ms: 40
         default_hold_power: 1
@@ -32,7 +32,7 @@ coils:
         default_pulse_ms: 40
         default_hold_power: 0.1
 
-    c_droid_lock:
+    c_droid_lock:                         ### main board J7
         number: 0-0-1
         default_pulse_ms: 40
     c_trough:
@@ -60,7 +60,7 @@ coils:
         default_pulse_ms: 40
         default_hold_power: 0.1
         
-    c_drop_reset:
+    c_drop_reset:                         ### main board J6
         number: 0-0-14
         default_pulse_ms: 40
     c_rescue_1:
@@ -80,7 +80,7 @@ coils:
         default_pulse_ms: 40
 
 
-    c_knocker:
+    c_knocker:                         ### satellite board J
         number: 3-0-1
         default_pulse_ms: 40
         pulse_events: knock

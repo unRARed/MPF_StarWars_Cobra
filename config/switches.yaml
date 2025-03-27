@@ -3,7 +3,7 @@
 
 switches:
 
-    s_left_flipper:
+    s_left_flipper:             ### main board J1
         number: 0-0-1
     s_right_flipper:
         number: 0-0-2
@@ -13,7 +13,7 @@ switches:
         number: 0-0-9
         tags: tilt_warning
 
-    s_spinner:
+    s_spinner:                  ### main board J2
         number: 0-0-16
         tags: skill_cancel
     s_advance_1:
@@ -38,7 +38,7 @@ switches:
         number: 0-0-27
         tags: skill_cancel
 
-    s_rescue_2:
+    s_rescue_2:                  ### main board J5
         number: 1-0-16
         tags: skill_cancel
     s_rescue_3:
@@ -63,7 +63,7 @@ switches:
         number: 1-0-23
         tags: skill_cancel
 
-    s_l_outlane:
+    s_l_outlane:                  ### main board J4
         number: 1-0-24
         tags: skill_cancel
     s_l_inlane:
@@ -88,7 +88,7 @@ switches:
         number: 1-0-31
         tags: skill_cancel
         
-    s_left_sling:
+    s_left_sling:                  ### main board J3
         number: 1-0-11
     s_shooter:
         number: 1-0-10
@@ -103,7 +103,7 @@ switches:
     s_jam:
         number: 1-0-1
 
-    s_plans_1:
+    s_plans_1:                  ### satellite board J3
         number: 3-0-24
         tags: skill_cancel
     s_plans_2:
