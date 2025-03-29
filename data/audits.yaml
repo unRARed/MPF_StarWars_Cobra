@@ -1,50 +1,48 @@
 events:
-  game_ended: 5
-  game_started: 26
+  game_ended: 6
+  game_started: 27
 missing_switches:
-  s_advance_1: 5
-  s_advance_2: 5
-  s_advance_3: 5
-  s_advance_4: 5
-  s_advance_5: 2
-  s_advance_6: 1
-  s_dingwalls: 24
-  s_droid_lock: 22
-  s_ds_lock: 24
-  s_ds_loop: 1
-  s_ds_target: 24
-  s_jam: 24
-  s_l_inlane: 22
-  s_l_outlane: 24
-  s_left_flipper: 11
-  s_left_sling: 24
-  s_leia_1: 24
-  s_leia_2: 24
-  s_leia_3: 24
-  s_leia_4: 11
-  s_plans_1: 1
-  s_plans_2: 2
-  s_plans_3: 2
-  s_pop_1: 24
-  s_pop_2: 16
-  s_r_inlane: 11
-  s_r_outlane: 24
-  s_rescue_1: 3
-  s_rescue_2: 2
-  s_rescue_3: 3
-  s_rescue_4: 24
-  s_rescue_5: 11
-  s_right_flipper: 11
-  s_spinner: 2
-  s_start: 21
-  s_tilt_bob: 24
-  s_trough_1: 11
-  s_trough_2: 11
-  s_trough_3: 11
-  s_trough_4: 11
+  s_advance_1: 6
+  s_advance_2: 6
+  s_advance_3: 6
+  s_advance_4: 6
+  s_advance_5: 3
+  s_advance_6: 2
+  s_dingwalls: 25
+  s_droid_lock: 23
+  s_ds_lock: 25
+  s_ds_loop: 2
+  s_ds_target: 25
+  s_jam: 25
+  s_l_inlane: 23
+  s_l_outlane: 25
+  s_left_sling: 25
+  s_leia_1: 25
+  s_leia_2: 25
+  s_leia_3: 25
+  s_leia_4: 12
+  s_plans_1: 2
+  s_plans_2: 3
+  s_plans_3: 3
+  s_pop_1: 25
+  s_pop_2: 17
+  s_r_inlane: 12
+  s_r_outlane: 25
+  s_rescue_1: 4
+  s_rescue_2: 3
+  s_rescue_3: 4
+  s_rescue_4: 25
+  s_rescue_5: 12
+  s_right_flipper: 12
+  s_spinner: 3
+  s_tilt_bob: 25
+  s_trough_1: 12
+  s_trough_2: 12
+  s_trough_3: 12
+  s_trough_4: 12
 player:
   score:
-    average: 40837
+    average: 39967
     top:
     - 841780
     - 228450
@@ -56,7 +54,7 @@ player:
     - 82800
     - 81600
     - 78020
-    total: 92
+    total: 94
 shots:
   dingwalls: 332
   drop_1: 212
@@ -110,11 +108,11 @@ switches:
   s_ds_lock: 86
   s_ds_loop: 471
   s_ds_target: 123
-  s_greedo: 586
+  s_greedo: 587
   s_jam: 0
   s_l_inlane: 404
   s_l_outlane: 95
-  s_left_flipper: 1963
+  s_left_flipper: 1964
   s_left_sling: 237
   s_leia_1: 92
   s_leia_2: 71
@@ -133,9 +131,9 @@ switches:
   s_rescue_4: 241
   s_rescue_5: 243
   s_right_flipper: 2366
-  s_shooter: 1956
+  s_shooter: 1958
   s_spinner: 4053
-  s_start: 51
+  s_start: 52
   s_tilt_bob: 50
   s_trough_1: 611
   s_trough_2: 367

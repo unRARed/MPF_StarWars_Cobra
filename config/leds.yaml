@@ -256,12 +256,8 @@ lights:
 
 
 
-#  CABINET LIGHTS  COBRAPIN NUMBERING
+#  CABINET LIGHTS  COBRAPIN NUMBERING  THERE ARE NONE
 
-    l_start:
-        type: grb
-        number: 1-0-0
-        default_on_color: f5f5f5 
 
 # # BACKBOX LIGHTS  COBRAPIN NUMBERING
 

@@ -19,11 +19,8 @@ hardware:
     # segment_displays: virtual
 
 opp:
-    ports: COM9, COM10, COM11 # these are the COM ports on the Cobrapin board
-#     chains:
-#         0: COM9 # the zero board is on COM 9 and the..
-#         1: COM10 # one board is on COM 10
-#     debug: True
+    ports: COM3, COM3, COM5 # these are the COM ports on the Cobrapin board
+
 
 virtual_platform_start_active_switches:
     - s_trough_1
@@ -52,6 +49,7 @@ modes:
     - tilt
     - endofgame
     - high_score
+
        
 game:
     balls_per_game: 3
