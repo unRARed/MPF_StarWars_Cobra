@@ -256,15 +256,12 @@ show_player:
 
 light_player:
     mode_attract_started:
-        bg_gi: on
-
-coil_player:
-    mode_attract_started:
-        c_gi_relay: enable
+        gi_bg: on
+        gi_pf: on
     tilt:
-        c_gi_relay: disable
+        gi_pf: 8B0000
     tilt_clear:
-        c_gi_relay: enable
+        gi_pf: f5f5f5
 
 #############################################################
 # SLIDE PLAYER:  play slides on events
