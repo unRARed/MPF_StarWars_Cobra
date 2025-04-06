@@ -417,27 +417,27 @@ lights:
         type: grb
         number: 3-0-43
         default_on_color: f5f5f5
-        tags: gi_bg, gi_lights, bg_sw
+        tags: bg_sw
     l_bg_sw1:
         type: grb
         number: 3-0-44
         default_on_color: f5f5f5
-        tags: gi_bg, gi_lights, bg_sw
+        tags: bg_sw
     l_bg_sw2:
         type: grb
         number: 3-0-45
         default_on_color: f5f5f5
-        tags: gi_bg, gi_lights, bg_sw
+        tags: bg_sw
     l_bg_sw3:
         type: grb
         number: 3-0-46
         default_on_color: f5f5f5
-        tags: gi_bg, gi_lights, bg_sw
+        tags: bg_sw
     l_bg_sw4:
         type: grb
         number: 3-0-47
         default_on_color: f5f5f5
-        tags: gi_bg, gi_lights, bg_sw
+        tags: bg_sw
     l_bg_leia0:
         type: grb
         number: 3-0-48

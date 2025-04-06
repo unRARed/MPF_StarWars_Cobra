@@ -256,6 +256,7 @@ show_player:
 
 light_player:
     mode_attract_started:
+        bg_sw: on
         gi_bg: on
         gi_pf: on
     mode_attract_stopped:
