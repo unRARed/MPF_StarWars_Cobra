@@ -258,6 +258,9 @@ light_player:
     mode_attract_started:
         gi_bg: on
         gi_pf: on
+    mode_attract_stopped:
+        gi_bg: on
+        gi_pf: on
     tilt:
         gi_pf: 8B0000
     tilt_clear:

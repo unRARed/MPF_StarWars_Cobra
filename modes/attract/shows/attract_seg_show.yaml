@@ -12,6 +12,9 @@
       flashing: all
       color: 00acf0
       text: "   START"
+  
+  lights:
+    gi_bg: on
 
 - duration: 500ms
   segment_displays:
@@ -25,23 +28,23 @@
       color: 00acf0
       text:  "       "
 
-- duration: 3
-  segment_displays:
-    upperseg:
-      color: 00acf0
-      text: " "
-      transition:
-        type: push
-        direction: left
-        text: "ONLY LOSERS"
+# - duration: 3
+#   segment_displays:
+#     upperseg:
+#       color: 00acf0
+#       text: " "
+#       transition:
+#         type: push
+#         direction: left
+#         text: "ONLY LOSERS"
 
-    lowerseg:
-      color: 00acf0
-      text: " "
-      transition:
-        type: push
-        direction: left
-        text: " USE DRUGS"
+#     lowerseg:
+#       color: 00acf0
+#       text: " "
+#       transition:
+#         type: push
+#         direction: left
+#         text: " USE DRUGS"
 
 - duration: 3
   segment_displays:
@@ -91,21 +94,87 @@
       color: 00acf0
       text:  "       "
 
+# - duration: 3
+#   segment_displays:
+#     upperseg:
+#       color: 00acf0
+#       text: " "
+#       transition:
+#         type: push
+#         direction: left
+#         text: "JUST SAY NO"
+
+#     lowerseg:
+#       color: 00acf0
+#       text: " "
+#       transition:
+#         type: push
+#         direction: left
+#         text: "        TO DRUGS"
+
 - duration: 3
   segment_displays:
     upperseg:
+      flashing: all
       color: 00acf0
-      text: " "
-      transition:
-        type: push
-        direction: left
-        text: "JUST SAY NO"
+      text: " TRAIN  "
 
     lowerseg:
+      flashing: all
       color: 00acf0
-      text: " "
-      transition:
-        type: push
-        direction: left
-        text: "        TO DRUGS"
+      text: "   LUKE "
+  
+  lights:
+    gi_bg: off
+    bg_luke: on
+    l_bg_obiwan: on
 
+- duration: 3
+  segment_displays:
+    upperseg:
+      flashing: all
+      color: 00acf0
+      text: " RESCUE "
+
+    lowerseg:
+      flashing: all
+      color: 00acf0
+      text: "  LEIA  "
+  
+  lights:
+    gi_bg: off
+    bg_leia: on
+
+- duration: 3
+  segment_displays:
+    upperseg:
+      flashing: all
+      color: 00acf0
+      text: " ESCAPE "
+
+    lowerseg:
+      flashing: all
+      color: 00acf0
+      text: "DEATH ST"
+  
+  lights:
+    gi_bg: off
+    l_bg_han: on
+    l_bg_chewie: on
+
+- duration: 3
+  segment_displays:
+    upperseg:
+      flashing: all
+      color: 00acf0
+      text: "DELIVER "
+
+    lowerseg:
+      flashing: all
+      color: 00acf0
+      text: "  PLANS "
+  
+  lights:
+    gi_bg: off
+    l_bg_r2d2: on
+    l_bg_c3p0: on
