@@ -9,17 +9,15 @@ config:
     - coils.yaml
     - switches.yaml
     - displays.yaml
-    # - widgets.yaml
 
 hardware:
     platform: opp
     driverboards: gen2
     segment_displays: light_segment_displays
-    # platform: smart_virtual
-    # segment_displays: virtual
+
 
 opp:
-    ports: COM3, COM3, COM5 # these are the COM ports on the Cobrapin board
+    ports: COM4, COM5, COM6 # these are the COM ports on the Cobrapin board
 
 
 virtual_platform_start_active_switches:
@@ -267,51 +265,7 @@ light_player:
     tilt_clear:
         gi_pf: f5f5f5
 
-#############################################################
-# SLIDE PLAYER:  play slides on events
-#############################################################
 
-# slide_player:
-#   mc_ready: # when the mc (Media Center) is ready start the...
-#     layout: # layout slide on the..
-#         target: window # ENTIRE Window
-
-#   init_done:    #when init is done put the base images up
-#     background:
-#         target: backglass
-#     uppersegment:
-#         target: upperdisplay
-#     lowersegment:
-#         target: lowerdisplay
-#     bipsegment:
-#         target: bipdisplay
-
-#   game_starting:
-#     background_lit:
-#         target: backglass
-
-#   game_ended:
-#     background:
-#         target: backglass
-
-
-# #############################################################
-# # WIDGET PLAYER:  play widgets on events
-# #############################################################
-    
-# widget_player:
-
-#     init_done:
-#         gameover_widget:
-#             slide: background
-
-#     game_starting:
-#         gameover_widget:
-#             action: remove
-
-#     game_ended:
-#         gameover_widget:
-#             slide: background
 
 #############################################################
 # SEGMENT PLAYER:  update score displays

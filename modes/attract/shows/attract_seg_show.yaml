@@ -28,23 +28,23 @@
       color: 00acf0
       text:  "       "
 
-# - duration: 3
-#   segment_displays:
-#     upperseg:
-#       color: 00acf0
-#       text: " "
-#       transition:
-#         type: push
-#         direction: left
-#         text: "ONLY LOSERS"
+- duration: 3
+  segment_displays:
+    upperseg:
+      color: 00acf0
+      text: " "
+      transition:
+        type: push
+        direction: left
+        text: "ONLY LOSERS"
 
-#     lowerseg:
-#       color: 00acf0
-#       text: " "
-#       transition:
-#         type: push
-#         direction: left
-#         text: " USE DRUGS"
+    lowerseg:
+      color: 00acf0
+      text: " "
+      transition:
+        type: push
+        direction: left
+        text: " USE DRUGS"
 
 - duration: 3
   segment_displays:
@@ -93,24 +93,6 @@
       flashing: off
       color: 00acf0
       text:  "       "
-
-# - duration: 3
-#   segment_displays:
-#     upperseg:
-#       color: 00acf0
-#       text: " "
-#       transition:
-#         type: push
-#         direction: left
-#         text: "JUST SAY NO"
-
-#     lowerseg:
-#       color: 00acf0
-#       text: " "
-#       transition:
-#         type: push
-#         direction: left
-#         text: "        TO DRUGS"
 
 - duration: 3
   segment_displays:

@@ -1,47 +1,10 @@
 #config_version=6
 # STAR WARS 
 
-###############################################################################################
-#                                    WINDOW                                                   #
-###############################################################################################
-
-
-# window:  # defines the area of the TV monitor that can be used for the backbox display
-#   title: SWbackbox
-#   width: 1080
-#   height: 1219    
-#   resizable: false
-#   fullscreen: false
-#   borderless: true
-#   exit_on_escape: true
-#   top: 0
-#   left: 0
-
-###############################################################################################
-#                                     DISPLAYS                                                #
-###############################################################################################
-
-# displays:
-#   upperdisplay:
-#     width: 400
-#     height: 95
-#   lowerdisplay:
-#     width: 400
-#     height: 95
-#   bipdisplay:
-#     width: 100  
-#     height: 95
-#   backglass:
-#     width: 1080
-#     height: 1219
-#   window:
-#     width: 1080
-#     height: 1219
-
 
 neoseg_displays:
   neoSeg_0:
-    start_channel: 3-0-52 #172
+    start_channel: 3-0-52 
     size: 8digit
     light_template:
       type: w
@@ -49,7 +12,7 @@ neoseg_displays:
       color_correction_profile: NeoSeg_white
       
   neoSeg_1:
-    start_channel: 3-0-172 #52
+    start_channel: 3-0-172
     size: 8digit
     light_template:
       type: w
@@ -95,131 +58,4 @@ segment_displays:
       light_groups:
         - neoSeg_2
       type: 14segment
-
-# virtual_segment_display_connector:
-#   segment_displays:
-#     - upperseg
-#     - lowerseg
-#     - bipseg
-
-###############################################################################################
-#                                       SLIDES                                                #
-###############################################################################################
-
-# slides:
-#   layout: # THIS IS THE MAIN SLIDE THAT DRIVES ALL BACKBOX
-#     widgets: # these widgets are the...
-#       - type: display               # upper segment display
-#         width: 400
-#         height: 95
-#         x: 647
-#         y: 980
-#         anchor_x: left
-#         anchor_y: bottom
-#         source_display: upperdisplay
-
-#       - type: display               # lower segment display
-#         width: 400
-#         height: 95
-#         x: 647
-#         y: 800 
-#         anchor_x: left
-#         anchor_y: bottom
-#         source_display: lowerdisplay
-
-
-#       - type: display               # BIP segment display
-#         width: 100
-#         height: 95
-#         x: 490
-#         y: 50 
-#         anchor_x: left
-#         anchor_y: bottom
-#         source_display: bipdisplay
-
-#       - type: display               # background
-#         width: 1080
-#         height: 1219
-#         x: 0
-#         y: 0
-#         anchor_x: left
-#         anchor_y: bottom
-#         source_display: backglass
-        
-#   background:
-#     widgets:
-#       - type: image
-#         image: sw_bg_unlit
-#         z: 5
-  
-#   background_lit:
-#     widgets:
-#       - type: image
-#         image: sw_bg_lit
-#         z: 5
-
-#   uppersegment:
-#     widgets:
-#       - type: segment_display_emulator
-#         name: upperseg
-#         display_type: 14seg
-#         text: "        "
-#         character_count: 8
-#         character_slant_angle: 10
-#         character_spacing: 11
-#         padding: 12
-#         segment_width: 0.12
-#         segment_off_color: "012030"
-#         segment_on_color: 00acf0
-#         comma_enabled: true
-#         width: 400
-#         height: 95
-#         anchor_x: left
-#         anchor_y: bottom
-#         x: 0
-#         y: 0
-#         z: 10
-
-#   lowersegment:
-#     widgets:
-#       - type: segment_display_emulator
-#         name: lowerseg
-#         display_type: 14seg
-#         text: "        "
-#         character_count: 8
-#         character_slant_angle: 10
-#         character_spacing: 11
-#         padding: 12
-#         segment_width: 0.12
-#         segment_off_color: "012030"
-#         segment_on_color: 00acf0
-#         comma_enabled: true
-#         width: 400
-#         height: 95
-#         anchor_x: left
-#         anchor_y: bottom
-#         x: 0
-#         y: 0
-#         z: 10
-
-#   bipsegment:
-#     widgets:
-#       - type: segment_display_emulator
-#         name: bipseg
-#         display_type: 14seg
-#         text: "  "
-#         character_count: 2
-#         character_slant_angle: 10
-#         character_spacing: 11
-#         padding: 12
-#         segment_width: 0.12
-#         segment_off_color: "012030"
-#         segment_on_color: 00acf0
-#         width: 100
-#         height: 95
-#         anchor_x: left
-#         anchor_y: bottom
-#         x: 0
-#         y: 0
-#         z: 10
 
