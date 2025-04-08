@@ -68,7 +68,7 @@ light_settings:
     default_fade_ms: 200
     color_correction_profiles:
         NeoSeg_white:
-            whitepoint: [.55, .55, .55]
+            whitepoint: [.45, .45, .45]
 
 playfields:
     playfield:
@@ -265,12 +265,12 @@ show_player:
 
 light_player:
     mode_attract_started:
-        l_bg_match: on
+        # l_bg_match: on
         bg_sw: on
         gi_bg: on
         gi_pf: on
     mode_attract_stopped:
-        l_bg_match: off
+        # l_bg_match: off
         gi_bg: on
         gi_pf: on
     tilt:
@@ -288,15 +288,12 @@ segment_display_player:
   update_segment_display_score:
     upperseg:
       flashing: off
-      color: 00acf0
       text: "{players[0].score:0>2}"
     lowerseg:
       flashing: off
-      color: 00acf0
       text:  "{players[1].score:0>2}"
   ball_started:
     bipseg:
-      color: 00acf0
       text: "{current_player.ball:d}"
   game_ending:
     bipseg:

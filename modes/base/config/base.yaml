@@ -408,12 +408,10 @@ segment_display_player:
   mode_skill_shot_stopped: 
     upperseg:
       flashing: off
-      color: 00acf0
       text: "{players[0].score:0>2,}"
   mode_skill_shot_stopped{game.num_players==2}:
     lowerseg:
       flashing: off
-      color: 00acf0
       text:  "{players[1].score:0>2,}"
     
 #############################################################

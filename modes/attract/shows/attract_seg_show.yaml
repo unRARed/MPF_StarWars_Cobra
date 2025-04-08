@@ -1,109 +1,112 @@
 #show_version=6
 # STAR WARS Attract Mode
 
-- duration: 4
+- duration: 5
   segment_displays:
     upperseg:
       flashing: all
-      color: 00acf0
       text: "PRESS   "
 
     lowerseg:
       flashing: all
-      color: 00acf0
       text: "   START"
+    
+    # bipseg:
+    #   flashing: all
+    #   text: "00"
   
   lights:
     gi_bg: on
-
+  
 - duration: 500ms
   segment_displays:
     upperseg:
       flashing: off
-      color: 00acf0
       text: "       "
 
     lowerseg:
       flashing: off
-      color: 00acf0
       text:  "       "
+    
+    # bipseg:
+    #   flashing: off
+    #   text: "  "
 
-- duration: 3
-  segment_displays:
-    upperseg:
-      color: 00acf0
-      text: " "
-      transition:
-        type: push
-        direction: left
-        text: "ONLY LOSERS"
+# - duration: 3
+#   segment_displays:
+#     upperseg:
+#       text: " "
+#       transition:
+#         type: push
+#         direction: left
+#         text: "ONLY LOSERS"
 
-    lowerseg:
-      color: 00acf0
-      text: " "
-      transition:
-        type: push
-        direction: left
-        text: " USE DRUGS"
+#     lowerseg:
 
-- duration: 3
+#       text: " "
+#       transition:
+#         type: push
+#         direction: left
+#         text: " USE DRUGS"
+
+- duration: 4
   segment_displays:
     upperseg:
       flashing: off
-      color: 00acf0
+
       text: "{machine.player1_score:d}"
 
     lowerseg:
       flashing: off
-      color: 00acf0
+
       text:  "{machine.player2_score:d}"
 
-- duration: 2
+- duration: 5
   segment_displays:
     upperseg:
       flashing: all
-      color: 00acf0
+
       text: "PRESS   "
 
     lowerseg:
       flashing: all
-      color: 00acf0
+
       text: "   START"
 
-- duration: 3
+- duration: 4
   segment_displays:
     upperseg:
       flashing: off
-      color: 00acf0
+
       text: "HI SCORE" #{machine.score1_name}"
 
     lowerseg:
       flashing: off
-      color: 00acf0
+
       text:  "{machine.score1_value:d}"
 
 - duration: 500ms
   segment_displays:
     upperseg:
       flashing: off
-      color: 00acf0
+
       text: "       "
 
     lowerseg:
       flashing: off
-      color: 00acf0
+
       text:  "       "
 
 - duration: 3
   segment_displays:
     upperseg:
       flashing: all
-      color: 00acf0
+
       text: " TRAIN  "
 
     lowerseg:
       flashing: all
-      color: 00acf0
+
       text: "   LUKE "
   
   lights:
@@ -115,12 +118,12 @@
   segment_displays:
     upperseg:
       flashing: all
-      color: 00acf0
+
       text: " RESCUE "
 
     lowerseg:
       flashing: all
-      color: 00acf0
+
       text: "  LEIA  "
   
   lights:
@@ -131,13 +134,13 @@
   segment_displays:
     upperseg:
       flashing: all
-      color: 00acf0
+
       text: " ESCAPE "
 
     lowerseg:
       flashing: all
-      color: 00acf0
-      text: "DEATH ST"
+
+      text: "DTH STAR"
   
   lights:
     gi_bg: off
@@ -148,12 +151,12 @@
   segment_displays:
     upperseg:
       flashing: all
-      color: 00acf0
+
       text: "DELIVER "
 
     lowerseg:
       flashing: all
-      color: 00acf0
+
       text: "  PLANS "
   
   lights:
