@@ -265,10 +265,12 @@ show_player:
 
 light_player:
     mode_attract_started:
+        l_bg_match: on
         bg_sw: on
         gi_bg: on
         gi_pf: on
     mode_attract_stopped:
+        l_bg_match: off
         gi_bg: on
         gi_pf: on
     tilt:

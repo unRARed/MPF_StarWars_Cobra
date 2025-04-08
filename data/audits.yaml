@@ -1,47 +1,47 @@
 events:
   game_ended: 6
-  game_started: 30
+  game_started: 31
 missing_switches:
-  s_advance_1: 9
-  s_advance_2: 9
-  s_advance_3: 9
-  s_advance_4: 9
-  s_advance_5: 1
-  s_advance_6: 1
-  s_dingwalls: 28
-  s_droid_lock: 26
-  s_ds_lock: 28
-  s_ds_loop: 1
-  s_ds_target: 28
-  s_jam: 28
-  s_l_inlane: 26
-  s_l_outlane: 28
-  s_left_flipper: 3
-  s_left_sling: 28
-  s_leia_1: 28
-  s_leia_2: 28
-  s_leia_3: 28
-  s_leia_4: 15
-  s_plans_1: 1
-  s_plans_2: 1
-  s_plans_3: 6
-  s_pop_1: 1
-  s_pop_2: 20
-  s_r_inlane: 15
-  s_r_outlane: 28
-  s_rescue_1: 7
-  s_rescue_2: 1
-  s_rescue_3: 7
-  s_rescue_4: 28
-  s_rescue_5: 15
-  s_right_flipper: 15
-  s_spinner: 6
-  s_start: 3
-  s_tilt_bob: 2
-  s_trough_1: 2
-  s_trough_2: 15
-  s_trough_3: 15
-  s_trough_4: 15
+  s_advance_1: 10
+  s_advance_2: 10
+  s_advance_3: 10
+  s_advance_4: 10
+  s_advance_5: 2
+  s_advance_6: 2
+  s_dingwalls: 29
+  s_droid_lock: 27
+  s_ds_lock: 29
+  s_ds_loop: 2
+  s_ds_target: 29
+  s_jam: 29
+  s_l_inlane: 27
+  s_l_outlane: 29
+  s_left_flipper: 4
+  s_left_sling: 29
+  s_leia_1: 29
+  s_leia_2: 29
+  s_leia_3: 29
+  s_leia_4: 16
+  s_plans_1: 2
+  s_plans_2: 2
+  s_plans_3: 7
+  s_pop_1: 2
+  s_pop_2: 21
+  s_r_inlane: 16
+  s_r_outlane: 29
+  s_rescue_1: 8
+  s_rescue_2: 2
+  s_rescue_3: 8
+  s_rescue_4: 29
+  s_rescue_5: 16
+  s_right_flipper: 16
+  s_spinner: 7
+  s_start: 4
+  s_tilt_bob: 3
+  s_trough_1: 3
+  s_trough_2: 16
+  s_trough_3: 16
+  s_trough_4: 16
 player:
   score:
     average: 39967
@@ -110,7 +110,7 @@ switches:
   s_ds_lock: 86
   s_ds_loop: 474
   s_ds_target: 123
-  s_greedo: 590
+  s_greedo: 591
   s_jam: 0
   s_l_inlane: 404
   s_l_outlane: 95
@@ -133,7 +133,7 @@ switches:
   s_rescue_4: 241
   s_rescue_5: 243
   s_right_flipper: 2366
-  s_shooter: 1966
+  s_shooter: 1968
   s_spinner: 4053
   s_start: 52
   s_tilt_bob: 53

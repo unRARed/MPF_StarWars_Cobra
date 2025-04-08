@@ -4,27 +4,27 @@
 
 neoseg_displays:
   neoSeg_0:
-    previous: l_bg_gameover
-    # start_channel: 3-0-52 
+    start_channel: 1-0-0 
     size: 8digit
+    debug: true
     light_template:
       type: w
       subtype: led
       color_correction_profile: NeoSeg_white
       
   neoSeg_1:
-    # previous: light.neoSeg_0_light120
-    start_channel: 3-0-172
+    start_channel: 1-0-120
     size: 8digit
+    debug: true
     light_template:
       type: w
       subtype: led
       color_correction_profile: NeoSeg_white
 
   neoSeg_2:
-    previous: l_bg_bip
-    # start_channel: 3-0-7
+    start_channel: 1-0-240
     size: 2digit
+    debug: true
     light_template:
       type: w
       subtype: led
