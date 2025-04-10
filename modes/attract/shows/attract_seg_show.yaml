@@ -11,9 +11,9 @@
       flashing: all
       text: "   START"
     
-    # bipseg:
-    #   flashing: all
-    #   text: "00"
+    bipseg:
+      flashing: all
+      text: "00"
   
   lights:
     gi_bg: on
@@ -28,9 +28,9 @@
       flashing: off
       text:  "       "
     
-    # bipseg:
-    #   flashing: off
-    #   text: "  "
+    bipseg:
+      flashing: off
+      text: "  "
 
 # - duration: 3
 #   segment_displays:

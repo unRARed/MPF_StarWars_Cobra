@@ -1,0 +1,13 @@
+#config_version=6
+mode:
+  start_events: mode_base_started
+  stop_events: shutdown_mode_cancel
+  priority: 400
+  code: shutdown_computer.shutdown_computer
+
+combo_switches:
+  shutdown_hold:
+    switches_1: s_left_flipper
+    switches_2: s_start
+    hold_time: 5s
+    events_when_both: shutdown_host_computer

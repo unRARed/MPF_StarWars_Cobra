@@ -205,66 +205,63 @@ light_player:
 show_player:
 
     droid_lock_enabled{device.ball_devices.bd_droid.balls == 0}: 
-        flash:
+        show_flash:
             key: droid_flash
-            speed: 4
             show_tokens:
                 led: l_droid_lock 
+                color1: f5f5f5
 
     multiball_lock_droid_full:
-        flash:
+        show_flash:
             key: droid_flash
             action: stop
 
     deathstar_lock_enabled{device.ball_devices.bd_deathstar.balls == 0}: 
-        flash:
+        show_flash:
             key: ds_flash
-            speed: 4
             show_tokens:
                 led: l_spinner 
+                color1: red
 
     multiball_lock_deathstar_full:
-        flash:
+        show_flash:
             key: ds_flash
             action: stop
 
     multiball_droid_mball_started:
-        flash:
-            loops: -1
-            speed: 4
-            key: droid_mb
-            show_tokens:
-                led: l_shootagain
-
+        mb_ball_save:
+            action: play
 
     multiball_droid_mball_shoot_again_ended:
-        flash:
-            key: droid_mb
+        mb_ball_save:
             action: stop
     
     multiball_starwars_mball_started:
-        flash:
-            loops: -1
-            speed: 4
-            key: sw_mb
-            show_tokens:
-                led: l_shootagain
+        mb_ball_save:
+            action: play
 
     multiball_starwars_mball_shoot_again_ended:
-        flash:
-            key: sw_mb
+        mb_ball_save:
             action: stop
     
     multiball_deathstar_mball_started:
-        flash:
-            loops: -1
-            speed: 4
-            key: ds_mb
-            show_tokens:
-                led: l_shootagain
+        mb_ball_save:
+            action: play
     
     multiball_deathstar_mball_shoot_again_ended:
-        flash:
-            key: ds_mb
+        mb_ball_save:
             action: stop
 
+#############################################################
+# SHOWS
+#############################################################
+
+shows:
+       
+    mb_ball_save:
+        - duration: .25
+          lights:
+              l_shootagain: f5f5f5
+        - duration: .25
+          lights:
+              l_shootagain: off

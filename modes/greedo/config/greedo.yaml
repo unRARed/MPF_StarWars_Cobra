@@ -75,6 +75,19 @@ state_machines:
               target: start
               events: ball_started
 
+#############################################################
+# SHOWS
+#############################################################
+
+shows:
+  
+    greedo_ball_save:
+        - duration: .25
+          lights:
+              l_shootagain: f5f5f5
+        - duration: .25
+          lights:
+              l_shootagain: off
 
     
 #############################################################
@@ -94,13 +107,8 @@ multiballs:
 
 show_player:
     multiball_greedo_insta_mb_started:
-        flash:
-            loops: -1
-            speed: 4
-            key: greedo_mb
-            show_tokens:
-                led: l_shootagain
+        greedo_ball_save:
+            action: play
     multiball_greedo_insta_mb_shoot_again_ended:
-        flash:
-            key: greedo_mb
+        greedo_ball_save:
             action: stop

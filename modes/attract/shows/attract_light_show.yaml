@@ -3,7 +3,7 @@
 
 - time: 0
   lights:
-    l_shootagain: 'ffdbba'
+    l_shootagain: 'C8C8C8'
     
 #No change this frame - take another step
 #  lights:
@@ -15,98 +15,98 @@
     
 - time: '+1'
   lights:
-    l_escape: 'ffdbba'
-    l_rescue: 'ffdbba'
+    l_escape: 'C8C8C8'
+    l_rescue: 'C8C8C8'
     
 - time: '+1'
   lights:
-    l_deliver: 'ffdbba'
-    l_train: 'ffdbba'
+    l_deliver: 'C8C8C8'
+    l_train: 'C8C8C8'
     
 - time: '+1'
   lights:
-    l_bonus_1: 'ffdbba'
-    l_bonus_2: 'ffdbba'
-    l_bonus_3: 'ffdbba'
-    l_bonus_4: 'ffdbba'
-    l_bonus_5: 'ffdbba'
-    l_bonus_6: 'ffdbba'
+    l_bonus_1: 'C8C8C8'
+    l_bonus_2: 'C8C8C8'
+    l_bonus_3: 'C8C8C8'
+    l_bonus_4: 'C8C8C8'
+    l_bonus_5: 'C8C8C8'
+    l_bonus_6: 'C8C8C8'
     l_escape: '000000'
     l_rescue: '000000'
     l_train: '000000'
     
 - time: '+1'
   lights:
-    l_bonus_2x: 'ffdbba'
+    l_bonus_2x: 'C8C8C8'
     l_bonus_3: '000000'
     l_bonus_4: '000000'
-    l_bonus_7: 'ffdbba'
+    l_bonus_7: 'C8C8C8'
     l_deliver: '000000'
     
 - time: '+1'
   lights:
     l_bonus_1: '000000'
     l_bonus_2: '000000'
-    l_bonus_3x: 'ffdbba'
-    l_bonus_4x: 'ffdbba'
+    l_bonus_3x: 'C8C8C8'
+    l_bonus_4x: 'C8C8C8'
     l_bonus_5: '000000'
     l_bonus_6: '000000'
-    l_bonus_8: 'ffdbba'
+    l_bonus_8: 'C8C8C8'
     
 - time: '+1'
   lights:
     l_bonus_2x: '000000'
     l_bonus_3x: '000000'
     l_bonus_7: '000000'
-    l_bonus_9: 'ffdbba'
-    l_l_outlane: 'ffdbba'
-    l_r_inlane: 'ffdbba'
-    l_r_outlane: 'ffdbba'
+    l_bonus_9: 'C8C8C8'
+    l_l_outlane: 'C8C8C8'
+    l_r_inlane: 'C8C8C8'
+    l_r_outlane: 'C8C8C8'
     
 - time: '+1'
   lights:
-    l_bonus_10: 'ffdbba'
+    l_bonus_10: 'C8C8C8'
     l_bonus_4x: '000000'
-    l_bonus_5x: 'ffdbba'
+    l_bonus_5x: 'C8C8C8'
     l_bonus_8: '000000'
-    l_l_inlane: 'ffdbba'
+    l_l_inlane: 'C8C8C8'
     
 - time: '+1'
   lights:
-    l_bonus_20: 'ffdbba'
+    l_bonus_20: 'C8C8C8'
     l_bonus_5x: '000000'
     l_bonus_9: '000000'
     l_l_inlane: '000000'
     l_l_outlane: '000000'
     l_r_inlane: '000000'
     l_r_outlane: '000000'
-    l_train_1: 'ffdbba'
+    l_train_1: 'C8C8C8'
     
 - time: '+1'
   lights:
     l_bonus_10: '000000'
-    l_train_2: 'ffdbba'
-    l_train_3: 'ffdbba'
+    l_train_2: 'C8C8C8'
+    l_train_3: 'C8C8C8'
     
 - time: '+1'
   lights:
     l_bonus_20: '000000'
     l_train_1: '000000'
-    l_train_4: 'ffdbba'
-    l_train_5: 'ffdbba'
-    l_train_6: 'ffdbba'
+    l_train_4: 'C8C8C8'
+    l_train_5: 'C8C8C8'
+    l_train_6: 'C8C8C8'
     
 - time: '+1'
   lights:
-    l_advance_5: 'ffdbba'
-    l_advance_6: 'ffdbba'
-    l_rescue_5: 'ffdbba'
+    l_advance_5: 'C8C8C8'
+    l_advance_6: 'C8C8C8'
+    l_rescue_5: 'C8C8C8'
     l_train_2: '000000'
     l_train_3: '000000'
     
 - time: '+1'
   lights:
-    l_rescue_4: 'ffdbba'
+    l_rescue_4: 'C8C8C8'
     l_rescue_5: '000000'
     l_train_4: '000000'
     l_train_5: '000000'
@@ -114,31 +114,31 @@
     
 - time: '+1'
   lights:
-    l_advance_4: 'ffdbba'
+    l_advance_4: 'C8C8C8'
     l_advance_5: '000000'
     l_advance_6: '000000'
-    l_droid_lock: 'ffdbba'
-    l_leia_4: 'ffdbba'
-    l_rescue_3: 'ffdbba'
+    l_droid_lock: 'C8C8C8'
+    l_leia_4: 'C8C8C8'
+    l_rescue_3: 'C8C8C8'
     l_rescue_4: '000000'
     
 - time: '+1'
   lights:
     l_advance_4: '000000'
-    l_leia_3: 'ffdbba'
-    l_rescue_2: 'ffdbba'
+    l_leia_3: 'C8C8C8'
+    l_rescue_2: 'C8C8C8'
     
 - time: '+1'
   lights:
     l_droid_lock: '000000'
-    l_leia_2: 'ffdbba'
+    l_leia_2: 'C8C8C8'
     l_leia_4: '000000'
-    l_rescue_1: 'ffdbba'
+    l_rescue_1: 'C8C8C8'
     l_rescue_3: '000000'
     
 - time: '+1'
   lights:
-    l_leia_1: 'ffdbba'
+    l_leia_1: 'C8C8C8'
     l_leia_3: '000000'
     l_rescue_2: '000000'
     
@@ -150,37 +150,37 @@
     
 - time: '+1'
   lights:
-    l_escape_1: 'ffdbba'
+    l_escape_1: 'C8C8C8'
     
 - time: '+1'
   lights:
-    l_escape_2: 'ffdbba'
+    l_escape_2: 'C8C8C8'
     
 - time: '+1'
   lights:
     l_escape_1: '000000'
-    l_escape_3: 'ffdbba'
-    l_greedo_1: 'ffdbba'
+    l_escape_3: 'C8C8C8'
+    l_greedo_1: 'C8C8C8'
     
 - time: '+1'
   lights:
     l_escape_2: '000000'
-    l_greedo_2: 'ffdbba'
-    l_spinner: 'ffdbba'
+    l_greedo_2: 'C8C8C8'
+    l_spinner: 'C8C8C8'
     
 - time: '+1'
   lights:
-    l_advance_1: 'ffdbba'
+    l_advance_1: 'C8C8C8'
     l_escape_3: '000000'
     l_greedo_1: '000000'
-    l_greedo_3: 'ffdbba'
+    l_greedo_3: 'C8C8C8'
     
 - time: '+1'
   lights:
-    l_advance_2: 'ffdbba'
-    l_advance_3: 'ffdbba'
+    l_advance_2: 'C8C8C8'
+    l_advance_3: 'C8C8C8'
     l_greedo_2: '000000'
-    l_shoot_first: 'ffdbba'
+    l_shoot_first: 'C8C8C8'
     l_spinner: '000000'
     
 - time: '+1'
@@ -193,13 +193,13 @@
   lights:
     l_advance_2: '000000'
     l_advance_3: '000000'
-    l_portal: 'ffdbba'
+    l_portal: 'C8C8C8'
     
 - time: '+1'
   lights:
-    l_plans_1: 'ffdbba'
-    l_plans_2: 'ffdbba'
-    l_plans_3: 'ffdbba'
+    l_plans_1: 'C8C8C8'
+    l_plans_2: 'C8C8C8'
+    l_plans_3: 'C8C8C8'
     
 - time: '+1'
   lights:

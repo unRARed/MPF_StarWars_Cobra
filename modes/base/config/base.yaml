@@ -739,21 +739,35 @@ shows:
                 direction: left
                 text: "STAR WARS MULTIBALL"
 
+    show_flash:
+    - duration: .25
+      lights:
+        (led): (color1)
+    - duration: .25
+      lights:
+        (led): off
 
     shoot_again:
     - time: 0
       lights:
-        shootagain: on
+        shootagain: f5f5f5
       duration: -1
 
     shootagain_flash:
     - duration: .25
       lights:
-        shootagain: on
+        shootagain: f5f5f5
     - duration: .25
       lights:
         shootagain: off
 
+    show_flash_off:
+    - duration: .25
+      lights:
+        (led): off
+    - duration: .25
+      lights:
+        (led): on
 
     show_flash_twice_off:
     - duration: .25

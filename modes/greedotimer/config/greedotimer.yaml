@@ -58,18 +58,18 @@ shows:
     - duration: .2
       lights:
           l_shoot_first: off
-          l_greedo_1: on
+          l_greedo_1: f5f5f5
     - duration: .2
       lights:
           l_greedo_1: off
-          l_greedo_2: on
+          l_greedo_2: f5f5f5
     - duration: .2
       lights:
           l_greedo_2: off
-          l_greedo_3: on
+          l_greedo_3: f5f5f5
     - duration: .2
       lights:
           l_greedo_3: off
-          l_shoot_first: on
+          l_shoot_first: f5f5f5
  
    
