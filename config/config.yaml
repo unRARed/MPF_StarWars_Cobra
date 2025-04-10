@@ -70,6 +70,12 @@ light_settings:
         NeoSeg_white:
             whitepoint: [.45, .45, .45]
 
+named_colors:
+    color_bg_gi: ffdbba
+    color_bg_sw: ffdcdc
+    color_pf_gi: ffdbba
+    color_pf_inserts: ffdbba
+
 playfields:
     playfield:
         default_source_device: bd_plunger
@@ -231,12 +237,15 @@ show_player:
             loops: 0
 
     extra_ball_awarded:
-        shootagain_flash:
+        flash:
             loops: -1
+            speed: 4
             key: exball
+            show_tokens:
+                led: l_shootagain
 
     mode_skill_shot_stopped:
-        shootagain_flash:
+        flash:
             key: exball
             action: stop
 
@@ -251,15 +260,15 @@ show_player:
             loops: -1
         sw_lights4:
             loops: -1
-        show_flash:
+        flash:
             loops: -1
+            speed: 4
             key: goflash
             show_tokens: 
                 led: l_bg_gameover
-                color1: f5f5f5
     
     mode_attract_stopped:
-        show_flash:
+        flash:
             key: goflash
             action: stop
 
@@ -276,7 +285,7 @@ light_player:
     tilt:
         gi_pf: 8B0000
     tilt_clear:
-        gi_pf: f5f5f5
+        gi_pf: color_pf_gi
 
 
 
