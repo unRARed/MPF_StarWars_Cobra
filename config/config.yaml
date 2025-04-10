@@ -70,6 +70,9 @@ light_settings:
         NeoSeg_white:
             whitepoint: [.45, .45, .45]
 
+named_colors:
+    color_bg_gi: ffdbba
+
 playfields:
     playfield:
         default_source_device: bd_plunger

@@ -32,22 +32,6 @@
       flashing: off
       text: "  "
 
-# - duration: 3
-#   segment_displays:
-#     upperseg:
-#       text: " "
-#       transition:
-#         type: push
-#         direction: left
-#         text: "ONLY LOSERS"
-
-#     lowerseg:
-
-#       text: " "
-#       transition:
-#         type: push
-#         direction: left
-#         text: " USE DRUGS"
 
 - duration: 4
   segment_displays:
