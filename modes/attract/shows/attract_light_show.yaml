@@ -3,7 +3,7 @@
 
 - time: 0
   lights:
-    l_shootagain: 'C8C8C8'
+    l_shootagain: on
     
 #No change this frame - take another step
 #  lights:
@@ -11,203 +11,203 @@
     
 - time: '+1'
   lights:
-    l_shootagain: '000000'
+    l_shootagain: off
     
 - time: '+1'
   lights:
-    l_escape: 'C8C8C8'
-    l_rescue: 'C8C8C8'
+    l_escape: on
+    l_rescue: on
     
 - time: '+1'
   lights:
-    l_deliver: 'C8C8C8'
-    l_train: 'C8C8C8'
+    l_deliver: on
+    l_train: on
     
 - time: '+1'
   lights:
-    l_bonus_1: 'C8C8C8'
-    l_bonus_2: 'C8C8C8'
-    l_bonus_3: 'C8C8C8'
-    l_bonus_4: 'C8C8C8'
-    l_bonus_5: 'C8C8C8'
-    l_bonus_6: 'C8C8C8'
-    l_escape: '000000'
-    l_rescue: '000000'
-    l_train: '000000'
+    l_bonus_1: on
+    l_bonus_2: on
+    l_bonus_3: on
+    l_bonus_4: on
+    l_bonus_5: on
+    l_bonus_6: on
+    l_escape: off
+    l_rescue: off
+    l_train: off
     
 - time: '+1'
   lights:
-    l_bonus_2x: 'C8C8C8'
-    l_bonus_3: '000000'
-    l_bonus_4: '000000'
-    l_bonus_7: 'C8C8C8'
-    l_deliver: '000000'
+    l_bonus_2x: on
+    l_bonus_3: off
+    l_bonus_4: off
+    l_bonus_7: on
+    l_deliver: off
     
 - time: '+1'
   lights:
-    l_bonus_1: '000000'
-    l_bonus_2: '000000'
-    l_bonus_3x: 'C8C8C8'
-    l_bonus_4x: 'C8C8C8'
-    l_bonus_5: '000000'
-    l_bonus_6: '000000'
-    l_bonus_8: 'C8C8C8'
+    l_bonus_1: off
+    l_bonus_2: off
+    l_bonus_3x: on
+    l_bonus_4x: on
+    l_bonus_5: off
+    l_bonus_6: off
+    l_bonus_8: on
     
 - time: '+1'
   lights:
-    l_bonus_2x: '000000'
-    l_bonus_3x: '000000'
-    l_bonus_7: '000000'
-    l_bonus_9: 'C8C8C8'
-    l_l_outlane: 'C8C8C8'
-    l_r_inlane: 'C8C8C8'
-    l_r_outlane: 'C8C8C8'
+    l_bonus_2x: off
+    l_bonus_3x: off
+    l_bonus_7: off
+    l_bonus_9: on
+    l_l_outlane: on
+    l_r_inlane: on
+    l_r_outlane: on
     
 - time: '+1'
   lights:
-    l_bonus_10: 'C8C8C8'
-    l_bonus_4x: '000000'
-    l_bonus_5x: 'C8C8C8'
-    l_bonus_8: '000000'
-    l_l_inlane: 'C8C8C8'
+    l_bonus_10: on
+    l_bonus_4x: off
+    l_bonus_5x: on
+    l_bonus_8: off
+    l_l_inlane: on
     
 - time: '+1'
   lights:
-    l_bonus_20: 'C8C8C8'
-    l_bonus_5x: '000000'
-    l_bonus_9: '000000'
-    l_l_inlane: '000000'
-    l_l_outlane: '000000'
-    l_r_inlane: '000000'
-    l_r_outlane: '000000'
-    l_train_1: 'C8C8C8'
+    l_bonus_20: on
+    l_bonus_5x: off
+    l_bonus_9: off
+    l_l_inlane: off
+    l_l_outlane: off
+    l_r_inlane: off
+    l_r_outlane: off
+    l_train_1: on
     
 - time: '+1'
   lights:
-    l_bonus_10: '000000'
-    l_train_2: 'C8C8C8'
-    l_train_3: 'C8C8C8'
+    l_bonus_10: off
+    l_train_2: on
+    l_train_3: on
     
 - time: '+1'
   lights:
-    l_bonus_20: '000000'
-    l_train_1: '000000'
-    l_train_4: 'C8C8C8'
-    l_train_5: 'C8C8C8'
-    l_train_6: 'C8C8C8'
+    l_bonus_20: off
+    l_train_1: off
+    l_train_4: on
+    l_train_5: on
+    l_train_6: on
     
 - time: '+1'
   lights:
-    l_advance_5: 'C8C8C8'
-    l_advance_6: 'C8C8C8'
-    l_rescue_5: 'C8C8C8'
-    l_train_2: '000000'
-    l_train_3: '000000'
+    l_advance_5: on
+    l_advance_6: on
+    l_rescue_5: on
+    l_train_2: off
+    l_train_3: off
     
 - time: '+1'
   lights:
-    l_rescue_4: 'C8C8C8'
-    l_rescue_5: '000000'
-    l_train_4: '000000'
-    l_train_5: '000000'
-    l_train_6: '000000'
+    l_rescue_4: on
+    l_rescue_5: off
+    l_train_4: off
+    l_train_5: off
+    l_train_6: off
     
 - time: '+1'
   lights:
-    l_advance_4: 'C8C8C8'
-    l_advance_5: '000000'
-    l_advance_6: '000000'
-    l_droid_lock: 'C8C8C8'
-    l_leia_4: 'C8C8C8'
-    l_rescue_3: 'C8C8C8'
-    l_rescue_4: '000000'
+    l_advance_4: on
+    l_advance_5: off
+    l_advance_6: off
+    l_droid_lock: on
+    l_leia_4: on
+    l_rescue_3: on
+    l_rescue_4: off
     
 - time: '+1'
   lights:
-    l_advance_4: '000000'
-    l_leia_3: 'C8C8C8'
-    l_rescue_2: 'C8C8C8'
+    l_advance_4: off
+    l_leia_3: on
+    l_rescue_2: on
     
 - time: '+1'
   lights:
-    l_droid_lock: '000000'
-    l_leia_2: 'C8C8C8'
-    l_leia_4: '000000'
-    l_rescue_1: 'C8C8C8'
-    l_rescue_3: '000000'
+    l_droid_lock: off
+    l_leia_2: on
+    l_leia_4: off
+    l_rescue_1: on
+    l_rescue_3: off
     
 - time: '+1'
   lights:
-    l_leia_1: 'C8C8C8'
-    l_leia_3: '000000'
-    l_rescue_2: '000000'
+    l_leia_1: on
+    l_leia_3: off
+    l_rescue_2: off
     
 - time: '+1'
   lights:
-    l_leia_1: '000000'
-    l_leia_2: '000000'
-    l_rescue_1: '000000'
+    l_leia_1: off
+    l_leia_2: off
+    l_rescue_1: off
     
 - time: '+1'
   lights:
-    l_escape_1: 'C8C8C8'
+    l_escape_1: on
     
 - time: '+1'
   lights:
-    l_escape_2: 'C8C8C8'
+    l_escape_2: on
     
 - time: '+1'
   lights:
-    l_escape_1: '000000'
-    l_escape_3: 'C8C8C8'
-    l_greedo_1: 'C8C8C8'
+    l_escape_1: off
+    l_escape_3: on
+    l_greedo_1: on
     
 - time: '+1'
   lights:
-    l_escape_2: '000000'
-    l_greedo_2: 'C8C8C8'
-    l_spinner: 'C8C8C8'
+    l_escape_2: off
+    l_greedo_2: on
+    l_spinner: on
     
 - time: '+1'
   lights:
-    l_advance_1: 'C8C8C8'
-    l_escape_3: '000000'
-    l_greedo_1: '000000'
-    l_greedo_3: 'C8C8C8'
+    l_advance_1: on
+    l_escape_3: off
+    l_greedo_1: off
+    l_greedo_3: on
     
 - time: '+1'
   lights:
-    l_advance_2: 'C8C8C8'
-    l_advance_3: 'C8C8C8'
-    l_greedo_2: '000000'
-    l_shoot_first: 'C8C8C8'
-    l_spinner: '000000'
+    l_advance_2: on
+    l_advance_3: on
+    l_greedo_2: off
+    l_shoot_first: on
+    l_spinner: off
     
 - time: '+1'
   lights:
-    l_advance_1: '000000'
-    l_greedo_3: '000000'
-    l_shoot_first: '000000'
+    l_advance_1: off
+    l_greedo_3: off
+    l_shoot_first: off
     
 - time: '+1'
   lights:
-    l_advance_2: '000000'
-    l_advance_3: '000000'
-    l_portal: 'C8C8C8'
+    l_advance_2: off
+    l_advance_3: off
+    l_portal: on
     
 - time: '+1'
   lights:
-    l_plans_1: 'C8C8C8'
-    l_plans_2: 'C8C8C8'
-    l_plans_3: 'C8C8C8'
+    l_plans_1: on
+    l_plans_2: on
+    l_plans_3: on
     
 - time: '+1'
   lights:
-    l_plans_3: '000000'
-    l_portal: '000000'
+    l_plans_3: off
+    l_portal: off
     
 - time: '+1'
   lights:
-    l_plans_1: '000000'
-    l_plans_2: '000000'
+    l_plans_1: off
+    l_plans_2: off
     
