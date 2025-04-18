@@ -8,8 +8,8 @@ servos:
     positions:
       0.392: open_bash 
       0.784: close_bash
-    reset_position: 0.392
-    reset_events: reset_servo_bash
+    reset_position: 0.784
+    reset_events: ball_ending, machine_reset_phase_3, game_starting
     number: 3-0-8 
 
   servo_ds:           #####servo controlling death star lock diverter
@@ -19,15 +19,13 @@ servos:
     positions:
       0.392: open_ds 
       0.784: close_ds 
-    reset_position: 0.392
-    reset_events: reset_servo_ds
+    reset_position: 0.784
+    reset_events: ball_ending, machine_reset_phase_3, game_starting
     number: 3-0-9 
 
 event_player:
   ball_started{device.state_machines.multiballs.state=="droid_mb_enabled" or device.state_machines.multiballs.state=="deathstar_mb_enabled" or device.state_machines.multiballs.state=="starwars_mb_enabled"}:
     open_bash
-  ball_ending:
-    close_bash, close_ds
   balldevice_bd_deathstar_ejecting_ball:
     open_ds
   deathstar_lock_enabled{device.ball_devices.bd_deathstar.balls == 0}:
