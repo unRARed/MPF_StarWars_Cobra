@@ -147,3 +147,15 @@
     gi_bg: off
     l_bg_r2d2: on
     l_bg_c3p0: on
+
+- duration: 4
+  segment_displays:
+    upperseg:
+      flashing: all
+
+      text: "COBRAPIN"
+
+    lowerseg:
+      flashing: all
+
+      text: " POWERED"
