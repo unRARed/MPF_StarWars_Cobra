@@ -9,6 +9,7 @@ config:
     - coils.yaml
     - switches.yaml
     - displays.yaml
+    - servos.yaml
 
 hardware:
     platform: opp
