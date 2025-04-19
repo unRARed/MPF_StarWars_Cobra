@@ -508,6 +508,16 @@ show_player:
             speed: .5
             loops: 0
 
+    multiball_alderaan_mball_started{current_player.number==1}:
+        show_alderaan_one:
+            speed: .5
+            loops: 0
+    
+    multiball_alderaan_mball_started{current_player.number==2}:
+        show_alderaan_two:
+            speed: .5
+            loops: 0
+
 #############################################################
 # SHOWS
 #############################################################
@@ -739,7 +749,30 @@ shows:
                 direction: left
                 text: "STAR WARS MULTIBALL"
 
-   
+    show_alderaan_one:
+    - time: 0
+      segment_displays:
+        lowerseg:
+            color: 00acf0
+            text: " "
+            priority: 1000
+            transition:
+                type: push
+                direction: left
+                text: "ALDERAAN - BLOW IT UP"
+
+
+    show_alderaan_two:
+    - time: 0
+      segment_displays:
+        upperseg:
+            color: 00acf0
+            text: " "
+            priority: 1000
+            transition:
+                type: push
+                direction: left
+                text: "ALDERAAN - BLOW IT UP"
  
     show_flash_off:
     - duration: .25

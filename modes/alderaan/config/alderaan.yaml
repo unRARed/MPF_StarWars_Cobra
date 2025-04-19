@@ -1,0 +1,128 @@
+#config_version=6
+# STAR WARS
+
+mode:
+    start_events: 
+        - ball_starting
+       
+    priority: 2000
+
+
+#############################################################
+# STATE MACHINE   
+#############################################################      
+
+state_machines:
+    aldeeranmb:
+        persist_state: true
+        starting_state: start
+
+        states:
+            start:
+                label: alderaan mb ready
+            
+            train_complete:
+                label: first step to alderaan
+
+            rescue_complete:
+                label: second step to alderaan
+
+            escape_complete:
+                label: third step to alderaan
+            
+            deliver_complete:
+                label: start alderaan
+
+            success:
+                label: completed in order
+                events_when_started: start_alderaan_mb, close_bash
+
+            failed:
+                label: hit out of order
+                events_when_started: alderaan_mb_failed
+
+        transitions:
+            - source: start
+              target: train_complete
+              events: logicblock_swtraining_complete
+
+            - source: train_complete
+              target: rescue_complete
+              events: drop_target_bank_dt_bank_rescue_down             
+
+            - source: rescue_complete
+              target: escape_complete
+              events: logicblock_escape_count_complete
+
+            - source: escape_complete
+              target: deliver_complete
+              events: plans_unlit_complete
+            
+            - source: start
+              target: failed
+              events: reset_missions, drop_target_bank_dt_bank_rescue_down, logicblock_escape_count_complete, plans_unlit_complete
+            
+            - source: train_complete
+              target: failed
+              events: reset_missions, logicblock_escape_count_complete, plans_unlit_complete
+            
+            - source: rescue_complete
+              target: failed
+              events: reset_missions, plans_unlit_complete
+
+            - source: train_complete
+              target: start
+              events: reset_missions
+
+            - source: rescue_complete
+              target: start
+              events: reset_missions
+            
+            - source: escape_complete
+              target: start
+              events: reset_missions
+
+            - source: failed
+              target: start
+              events: reset_missions
+
+            - source: success
+              target: start
+              events: reset_missions
+
+
+#############################################################
+# MULTIBALL the whole point of this mode
+#############################################################  
+
+multiballs:
+    alderaan_insta_mb:
+        ball_count: 3
+        ball_count_type: add
+        shoot_again: 10s
+        start_events: start_alderaan_mb
+
+#############################################################
+# SHOW PLAYER:  set lights on events
+#############################################################
+
+show_player:
+    multiball_alderaan_insta_mb_started:
+        flash:
+            key: alderaan
+            speed: 4
+            show_tokens: 
+                led: shootagain
+    multiball_alderaan_insta_mb_shoot_again_ended:
+        flash:
+            key: alderaan
+            action: stop
+
+
+#############################################################
+# EVENT PLAYER:
+#############################################################
+
+event_player:
+    multiball_alderaan_mball_ended:
+        open_bash

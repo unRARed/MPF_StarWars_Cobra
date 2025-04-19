@@ -48,6 +48,7 @@ modes:
     - tilt
     - endofgame
     - high_score
+    - alderaan
 
        
 game:
@@ -172,7 +173,7 @@ flippers:
 
 diverters:
     ds_diverter:                        #### activate opens diverter to deathstar lock
-        activation_coil: c_ds_diverter
+        activation_coil: c_ds_diverter  #### IS BEING REPLACED BY SERVO
         type: hold
         enable_events: ball_starting
         activate_events: 
@@ -198,7 +199,7 @@ diverters:
             - ball_ending
     
     bash_diverter:                      #### opens bash bank to expose portal ball
-        activation_coil: c_bash
+        activation_coil: c_bash         #### IS BEING REPLACED BY SERVO
         type: hold
         enable_events: ball_starting
         activate_events: 
