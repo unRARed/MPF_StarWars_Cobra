@@ -548,7 +548,7 @@ show_player:
             key: alderaan2
             action: stop
 
-    right_orbit_hit{device.achievements.deliver.state == "completed" and diverter_ds_diverter.active == "false"}:
+    right_orbit_hit{device.achievements.deliver.state == "completed" and device.servos.servo_ds.position == 0.7}:     #diverter_ds_diverter.active == "false"}:
         show_top_gate:
             loops: 0
 
