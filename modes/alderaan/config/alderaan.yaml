@@ -5,7 +5,7 @@ mode:
     start_events: 
         - ball_starting
        
-    priority: 2000
+    priority: 200
 
 
 #############################################################
@@ -35,7 +35,7 @@ state_machines:
 
             success:
                 label: completed in order
-                events_when_started: start_alderaan_mb, close_bash
+                events_when_started: start_alderaan_mb, close_bash, close_ds
 
             failed:
                 label: hit out of order
@@ -91,32 +91,7 @@ state_machines:
               events: reset_missions
 
 
-#############################################################
-# MULTIBALL the whole point of this mode
-#############################################################  
 
-multiballs:
-    alderaan_insta_mb:
-        ball_count: 3
-        ball_count_type: add
-        shoot_again: 10s
-        start_events: start_alderaan_mb
-
-#############################################################
-# SHOW PLAYER:  set lights on events
-#############################################################
-
-show_player:
-    multiball_alderaan_insta_mb_started:
-        flash:
-            key: alderaan
-            speed: 4
-            show_tokens: 
-                led: shootagain
-    multiball_alderaan_insta_mb_shoot_again_ended:
-        flash:
-            key: alderaan
-            action: stop
 
 
 #############################################################
@@ -124,5 +99,7 @@ show_player:
 #############################################################
 
 event_player:
-    multiball_alderaan_mball_ended:
+    multiball_alderaan_insta_mb_ended:
         open_bash
+    multiball_alderaan_insta_mb_ended{device.ball_devices.bd_deathstar.balls == 0}:
+        open_ds

@@ -19,24 +19,38 @@ variable_player:
 #############################################################
 
 score_queue_player:
-    score_ten:
+    score_ten{not mode.alderaan_mb.active}:
         score: 10 * game.balls_in_play
-    score_fifty:
+    score_ten{mode.alderaan_mb.active}:
+        score: 1000
+    score_fifty{not mode.alderaan_mb.active}:
         score: 50 * game.balls_in_play
-    score_hund:
+    score_fifty{mode.alderaan_mb.active}:
+        score: 1000
+    score_hund{not mode.alderaan_mb.active}:
         score: 100 * game.balls_in_play
-    score_2hund:
+    score_hund{mode.alderaan_mb.active}:
+        score: 1000
+    score_2hund{not mode.alderaan_mb.active}:
         score: 200 * game.balls_in_play
-    score_5hund:
+    score_2hund{mode.alderaan_mb.active}:
+        score: 1000
+    score_5hund{not mode.alderaan_mb.active}:
         score: 500 * game.balls_in_play
-    score_thou:
+    score_5hund{mode.alderaan_mb.active}:
+        score: 1000
+    score_thou{not mode.alderaan_mb.active}:
         score: 1000 * game.balls_in_play
-    score_2thou:
+    score_thou{mode.alderaan_mb.active}:
+        score: 1000
+    score_2thou{not mode.alderaan_mb.active}:
         score: 2000 * game.balls_in_play
-    score_5thou:
-        score: 5000 * game.balls_in_play
-    score_10thou:
-        score: 10000 * game.balls_in_play
+    score_2thou{mode.alderaan_mb.active}:
+        score: 1000
+    # score_5thou:                              ####NOT IN USE, JACKPOT AND SUPER_JACKPOT INSTEAD
+    #     score: 5000 * game.balls_in_play
+    # score_10thou:
+    #     score: 10000 * game.balls_in_play
     jackpot:
         score: 5000 * game.balls_in_play
     super_jackpot:
@@ -107,9 +121,13 @@ shots:
         profile: p_noadvance
         show_tokens:
             led: l_r_inlane
-    
+
+    right_orbit:
+        switch: s_advance_6
+
     pop_1:
         switch: s_pop_1
+
     pop_2:
         switch: s_pop_2
     
@@ -510,12 +528,28 @@ show_player:
 
     multiball_alderaan_mball_started{current_player.number==1}:
         show_alderaan_one:
+            key: alderaan1
             speed: .5
-            loops: 0
+            loops: -1
     
     multiball_alderaan_mball_started{current_player.number==2}:
         show_alderaan_two:
+            key: alderaan2
             speed: .5
+            loops: -1
+
+    multiball_alderaan_mball_ended{current_player.number==1}:
+        show_alderaan_one:
+            key: alderaan1
+            action: stop
+    
+    multiball_alderaan_mball_ended{current_player.number==2}:
+        show_alderaan_two:
+            key: alderaan2
+            action: stop
+
+    right_orbit_hit{device.achievements.deliver.state == "completed" and diverter_ds_diverter.active == "false"}:
+        show_top_gate:
             loops: 0
 
 #############################################################
@@ -523,6 +557,14 @@ show_player:
 #############################################################
 
 shows:
+
+    show_top_gate:
+    - time: 0
+      events:
+        - open_top_gate
+    - time: +3
+      events:
+        - close_top_gate
 
     show_eb_one:
     - time: 0

@@ -49,6 +49,7 @@ modes:
     - endofgame
     - high_score
     - alderaan
+    - alderaan_mb
 
        
 game:
@@ -172,17 +173,17 @@ flippers:
 #############################################################
 
 diverters:
-    ds_diverter:                        #### activate opens diverter to deathstar lock
-        activation_coil: c_ds_diverter  #### IS BEING REPLACED BY SERVO
-        type: hold
-        enable_events: ball_starting
-        activate_events: 
-            - balldevice_bd_deathstar_ejecting_ball
-            - deathstar_lock_enabled{device.ball_devices.bd_deathstar.balls == 0}
-        deactivate_events: 
-            - balldevice_bd_deathstar_ball_eject_success
-            - multiball_lock_deathstar_locked_ball
-            - ball_ending
+    # ds_diverter:                        #### activate opens diverter to deathstar lock
+    #     activation_coil: c_ds_diverter  #### IS BEING REPLACED BY SERVO
+    #     type: hold
+    #     enable_events: ball_starting
+    #     activate_events: 
+    #         - balldevice_bd_deathstar_ejecting_ball
+    #         - deathstar_lock_enabled{device.ball_devices.bd_deathstar.balls == 0}
+    #     deactivate_events: 
+    #         - balldevice_bd_deathstar_ball_eject_success
+    #         - multiball_lock_deathstar_locked_ball
+    #         - ball_ending
 
     top_gate_diverter:                  #### activate opens one way gate for right loops
         activation_coil: c_top_gate
@@ -190,24 +191,27 @@ diverters:
         enable_events: ball_starting
         activate_events: 
             - mode_skill_shot_started 
-            - plans_complete
-            - diverter_ds_diverter_deactivating
-            - mode_skill_shot_stopped{device.achievements.deliver.state == "completed" and diverter_ds_diverter.active == "false"}
+            - open_top_gate
+            # - plans_complete
+            # - diverter_ds_diverter_deactivating
+            # - mode_skill_shot_stopped{device.achievements.deliver.state == "completed" and diverter_ds_diverter.active == "false"}
         deactivate_events: 
-            - diverter_ds_diverter_activating
-            - mode_skill_shot_stopped{device.achievements.deliver.state == "started"}
-            - ball_ending
+            - close_top_gate
+            # - diverter_ds_diverter_activating
+            - mode_skill_shot_stopped
+            # - mode_skill_shot_stopped{device.achievements.deliver.state == "started"}
+            # - ball_ending
     
-    bash_diverter:                      #### opens bash bank to expose portal ball
-        activation_coil: c_bash         #### IS BEING REPLACED BY SERVO
-        type: hold
-        enable_events: ball_starting
-        activate_events: 
-            - open_bash
-            - ball_started{device.state_machines.multiballs.state=="droid_mb_enabled" or device.state_machines.multiballs.state=="deathstar_mb_enabled" or device.state_machines.multiballs.state=="starwars_mb_enabled"}
-        deactivate_events: 
-            - close_bash
-            - ball_ending
+    # bash_diverter:                      #### opens bash bank to expose portal ball
+    #     activation_coil: c_bash         #### IS BEING REPLACED BY SERVO
+    #     type: hold
+    #     enable_events: ball_starting
+    #     activate_events: 
+    #         - open_bash
+    #         - ball_started{device.state_machines.multiballs.state=="droid_mb_enabled" or device.state_machines.multiballs.state=="deathstar_mb_enabled" or device.state_machines.multiballs.state=="starwars_mb_enabled"}
+    #     deactivate_events: 
+    #         - close_bash
+    #         - ball_ending
 
 
 

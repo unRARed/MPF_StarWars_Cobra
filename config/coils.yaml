@@ -48,14 +48,14 @@ coils:
         allow_enable: true
         default_pulse_ms: 140
         default_hold_power: 1
-    c_ds_diverter:
-        number: 0-0-7
-        default_pulse_ms: 140
-        default_hold_power: 0.1
-    c_bash:
-        number: 0-0-15
-        default_pulse_ms: 40
-        default_hold_power: 0.1
+    # c_ds_diverter:                ###replaced by servo
+    #     number: 0-0-7
+    #     default_pulse_ms: 140
+    #     default_hold_power: 0.1
+    # c_bash:                         ###replaced by servo
+    #     number: 0-0-15
+    #     default_pulse_ms: 40
+    #     default_hold_power: 0.1
         
     c_drop_reset:                         ### main board J6
         number: 0-0-14
