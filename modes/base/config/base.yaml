@@ -103,6 +103,7 @@ event_player:
 #############################################################
 
 shots:
+    
     dingwalls:
         switch: s_dingwalls
     
@@ -548,23 +549,12 @@ show_player:
             key: alderaan2
             action: stop
 
-    right_orbit_hit{device.achievements.deliver.state == "completed" and device.servos.servo_ds.position == 0.7}:     #diverter_ds_diverter.active == "false"}:
-        show_top_gate:
-            loops: 0
 
 #############################################################
 # SHOWS
 #############################################################
 
 shows:
-
-    show_top_gate:
-    - time: 0
-      events:
-        - open_top_gate
-    - time: +3
-      events:
-        - close_top_gate
 
     show_eb_one:
     - time: 0

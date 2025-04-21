@@ -2,8 +2,8 @@
 
 servos:
   servo_bash:           #####servo controlling bash target
-    servo_min: 0.1
-    servo_max: 0.9
+    servo_min: 0.196
+    servo_max: 1
     speed_limit: 160
     positions:
       0.3: open_bash 
@@ -13,8 +13,8 @@ servos:
     number: 3-0-8 
 
   servo_ds:           #####servo controlling death star lock diverter
-    servo_min: 0.1
-    servo_max: 0.9
+    servo_min: 0.196
+    servo_max: 1
     speed_limit: 160
     positions:
       0.3: open_ds 
