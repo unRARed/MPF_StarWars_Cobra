@@ -18,7 +18,7 @@ hardware:
 
 
 opp:
-    ports: COM4, COM5, COM6 # these are the COM ports on the Cobrapin board
+    ports: COM3, COM4, COM5 # these are the COM ports on the Cobrapin board
 
 
 virtual_platform_start_active_switches:
@@ -251,14 +251,16 @@ light_player:
         bg_sw: on
         gi_bg: on
         gi_pf: on
+        inserts: off
     mode_attract_stopped:
         # l_bg_match: off
         gi_bg: on
         gi_pf: on
+        inserts: off
     tilt:
         gi_pf: 8B0000
     tilt_clear:
-        gi_pf: f5f5f5
+        gi_pf: on
 
 
 

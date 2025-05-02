@@ -6,9 +6,9 @@ servos:
     servo_max: 0.98     ##### my servo max is 2500µs, 2500/2550=0.98
     speed_limit: 160
     positions:          ##### percentages along range of 0.196(500µs=0) to 0.98(2500µs=1)
-      0.3: open_bash
-      0.7: close_bash
-    reset_position: 0.7
+      0.15: open_bash     ## 800µs
+      0.6375: close_bash   ## 1775µs
+    reset_position: 0.6375
     reset_events: ball_ending, machine_reset_phase_3, game_starting
     number: 3-0-8 
 
