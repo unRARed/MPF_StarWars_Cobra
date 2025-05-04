@@ -118,34 +118,26 @@
     l_advance_5: off
     l_advance_6: off
     l_droid_lock: on
-    l_leia_1: on
     l_rescue_3: on
     l_rescue_4: off
     
 - time: '+1'
   lights:
     l_advance_4: off
-    l_leia_2: on
     l_rescue_2: on
     
 - time: '+1'
   lights:
     l_droid_lock: off
-    l_leia_3: on
-    l_leia_1: off
     l_rescue_1: on
     l_rescue_3: off
     
 - time: '+1'
   lights:
-    l_leia_4: on
-    l_leia_2: off
     l_rescue_2: off
     
 - time: '+1'
   lights:
-    l_leia_4: off
-    l_leia_3: off
     l_rescue_1: off
     
 - time: '+1'
