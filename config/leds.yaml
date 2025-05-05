@@ -88,22 +88,22 @@ lights:
     l_leia_4:
         type: rgbw
         previous: l_pf_gi7
-        default_on_color: color_pf_inserts
+        default_on_color: color_pf_gi
         tags: inserts
     l_leia_3:
         type: rgbw
         previous: l_leia_4
-        default_on_color: color_pf_inserts
+        default_on_color: color_pf_gi
         tags: inserts
     l_leia_2:
         type: rgbw
         previous: l_leia_3
-        default_on_color: color_pf_inserts
+        default_on_color: color_pf_gi
         tags: inserts
     l_leia_1:
         type: rgbw
         previous: l_leia_2
-        default_on_color: color_pf_inserts
+        default_on_color: color_pf_gi
         tags: inserts
     l_pf_gi8:
         type: rgbw

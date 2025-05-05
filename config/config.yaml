@@ -74,10 +74,11 @@ light_settings:
             whitepoint: [.45, .45, .45]
 
 named_colors:
-    color_bg_gi: ffdbba
-    color_bg_sw: ffdcdc
-    color_pf_gi: ffdbbb
-    color_pf_inserts: ffdbbc
+    color_bg_gi: [255,219,186]      # 4500K
+    color_bg_sw: [255,220,220]      # bright red
+    color_pf_gi: [255,228,206]      # 5000K
+    color_pf_inserts: [255,209,163] # 4000K
+    color_tilt_gi: [139,0,0]        # dark red
 
 playfields:
     playfield:
@@ -258,7 +259,7 @@ light_player:
         gi_pf: on
         inserts: off
     tilt:
-        gi_pf: 8B0000
+        gi_pf: color_tilt_gi
     tilt_clear:
         gi_pf: on
 
