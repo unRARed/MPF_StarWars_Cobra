@@ -11,9 +11,9 @@
       flashing: all
       text: "   START"
     
-    bipseg:
-      flashing: all
-      text: "00"
+    # bipseg:
+    #   flashing: all
+    #   text: "00"
   
   lights:
     gi_bg: on
@@ -28,9 +28,9 @@
       flashing: off
       text:  "       "
     
-    bipseg:
-      flashing: off
-      text: "  "
+    # bipseg:
+    #   flashing: off
+    #   text: "  "
 
 
 - duration: 4
@@ -45,7 +45,17 @@
 
       text:  "{machine.player2_score:d}"
 
-- duration: 5
+- duration: 500ms
+  segment_displays:
+    upperseg:
+      flashing: off
+
+      text: "       "
+
+    lowerseg:
+      flashing: off
+
+- duration: 3
   segment_displays:
     upperseg:
       flashing: all
@@ -56,6 +66,16 @@
       flashing: all
 
       text: "   START"
+
+- duration: 500ms
+  segment_displays:
+    upperseg:
+      flashing: off
+
+      text: "       "
+
+    lowerseg:
+      flashing: off
 
 - duration: 4
   segment_displays:
@@ -98,6 +118,16 @@
     bg_luke: on
     l_bg_obiwan: on
 
+- duration: 500ms
+  segment_displays:
+    upperseg:
+      flashing: off
+
+      text: "       "
+
+    lowerseg:
+      flashing: off
+
 - duration: 3
   segment_displays:
     upperseg:
@@ -113,6 +143,16 @@
   lights:
     gi_bg: off
     bg_leia: on
+
+- duration: 500ms
+  segment_displays:
+    upperseg:
+      flashing: off
+
+      text: "       "
+
+    lowerseg:
+      flashing: off
 
 - duration: 3
   segment_displays:
@@ -131,6 +171,16 @@
     l_bg_han: on
     l_bg_chewie: on
 
+- duration: 500ms
+  segment_displays:
+    upperseg:
+      flashing: off
+
+      text: "       "
+
+    lowerseg:
+      flashing: off
+
 - duration: 3
   segment_displays:
     upperseg:
@@ -148,7 +198,65 @@
     l_bg_r2d2: on
     l_bg_c3p0: on
 
+- duration: 500ms
+  segment_displays:
+    upperseg:
+      flashing: off
+
+      text: "       "
+
+    lowerseg:
+      flashing: off
+
+      text:  "       "
+
 - duration: 4
+  segment_displays:
+    upperseg:
+      flashing: all
+
+      text: "PRESS   "
+
+    lowerseg:
+      flashing: all
+
+      text: "   START"
+
+- duration: 500ms
+  segment_displays:
+    upperseg:
+      flashing: off
+
+      text: "       "
+
+    lowerseg:
+      flashing: off
+
+      text:  "       "
+
+- duration: 2
+  segment_displays:
+    upperseg:
+      flashing: off
+
+      text: "MISSION "
+
+    lowerseg:
+      flashing: off
+
+      text: "  PINBALL"
+
+- duration: 500ms
+  segment_displays:
+    upperseg:
+      flashing: off
+
+      text: "       "
+
+    lowerseg:
+      flashing: off
+
+- duration: 3
   segment_displays:
     upperseg:
       flashing: all

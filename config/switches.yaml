@@ -34,6 +34,7 @@ switches:
         tags: skill_cancel
     s_advance_6:
         number: 0-0-26
+        type: NC
         tags: skill_cancel
     s_rescue_1:
         number: 0-0-27
@@ -95,6 +96,7 @@ switches:
         number: 1-0-10
     s_trough_1:
         number: 1-0-9
+        type: NC
     s_trough_2:
         number: 1-0-8
     s_trough_3:
@@ -103,6 +105,7 @@ switches:
         number: 1-0-2
     s_jam:
         number: 1-0-1
+        type: NC
 
     s_plans_1:                  ### satellite board J3
         number: 3-0-24
@@ -124,5 +127,6 @@ switches:
         tags: skill_cancel
     s_ds_loop:
         number: 3-0-30
+        type: NC
         tags: skill_cancel
 
