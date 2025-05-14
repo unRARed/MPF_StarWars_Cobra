@@ -65,7 +65,7 @@ player_vars:
         
 machine:
   balls_installed: 4
-  min_balls: 1
+  min_balls: 4
 
 light_settings:
     default_fade_ms: 200
@@ -207,7 +207,7 @@ spinners:
 
 show_player:
     player_added{num==1}: 
-        chimeinit1:
+        deathmarch:
             loops: 0
     player_added{num==2}: 
         chimeinit2:
@@ -239,7 +239,8 @@ show_player:
             key: goflash
             show_tokens: 
                 led: l_bg_gameover
-
+        chimemichael:
+            loops: 0
     
     mode_attract_stopped:
         flash:
