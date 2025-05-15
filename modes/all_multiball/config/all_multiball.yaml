@@ -232,6 +232,7 @@ show_player:
     multiball_droid_mball_started:
         flash:
             key: droidmb
+            speed: 2
             show_tokens: 
                 led: shootagain
 
@@ -243,6 +244,7 @@ show_player:
     multiball_starwars_mball_started:
         flash:
             key: swmb
+            speed: 2
             show_tokens: 
                 led: shootagain
 

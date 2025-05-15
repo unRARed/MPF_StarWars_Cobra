@@ -1,5 +1,5 @@
 #show_version=6
-- time: 0ms
+- time: 20ms
   coils:
     c_chime_2: pulse
 - time: 100ms

@@ -6,86 +6,86 @@ coils:
   
     c_ds_lock:                          ### main board J8
         number: 1-0-2
-        default_pulse_ms: 15
+        default_pulse_ms: 55
     c_greedo_up:
         number: 1-0-3
-        default_pulse_ms: 40
+        default_pulse_ms: 200
         pulse_events: left_inlane_hit
     c_greedo_down:
         number: 1-0-4
-        default_pulse_ms: 20
+        default_pulse_ms: 40
         pulse_events: mode_greedotimer_stopping, ball_starting
     c_pop_1:
         number: 1-0-5
-        default_pulse_ms: 40
+        default_pulse_ms: 80
     c_pop_2:
         number: 1-0-6
-        default_pulse_ms: 40
+        default_pulse_ms: 80
     c_left_sling:
         number: 1-0-7
-        default_pulse_ms: 40
+        default_pulse_ms: 100
     c_top_gate:
         number: 1-0-0
-        default_pulse_ms: 10
-        default_hold_power: 0.1
+        default_pulse_ms: 200
+        default_hold_power: 0.2
 
     c_droid_lock:                         ### main board J7
         number: 0-0-1
-        default_pulse_ms: 20
+        default_pulse_ms: 50
     c_trough:
         number: 0-0-3
-        default_pulse_ms: 40
+        default_pulse_ms: 200
     c_shooter:
         number: 0-0-4
-        default_pulse_ms: 30
+        default_pulse_ms: 255
     c_left_flipper:
         number: 0-0-5
         allow_enable: true
-        default_pulse_ms: 40
+        default_pulse_ms: 255
         default_hold_power: 1
     c_right_flipper:
         number: 0-0-6
         allow_enable: true
-        default_pulse_ms: 40
+        default_pulse_ms: 255
         default_hold_power: 1
 
         
     c_drop_reset:                         ### main board J6
         number: 0-0-14
-        default_pulse_ms: 40
+        default_pulse_ms: 255
     c_rescue_1:                     ### knockdown coil
         number: 0-0-13
-        default_pulse_ms: 10
+        default_pulse_ms: 50
     c_rescue_2:                     ### knockdown coil
         number: 0-0-12
-        default_pulse_ms: 10
+        default_pulse_ms: 50
     c_rescue_3:                     ### knockdown coil
         number: 0-0-0
-        default_pulse_ms: 10
+        default_pulse_ms: 50
     c_rescue_4:                     ### knockdown coil
         number: 0-0-11
-        default_pulse_ms: 10
+        default_pulse_ms: 50
     c_rescue_5:                     ### knockdown coil
         number: 0-0-10
-        default_pulse_ms: 10
+        default_pulse_ms: 50
 
 
     c_knocker:                         ### satellite board J
         number: 3-0-1
-        default_pulse_ms: 40
+        default_pulse_ms: 30
         pulse_events: knock
     c_chime_1:
         number: 3-0-2
-        default_pulse_ms: 20
+        default_pulse_ms: 15
     c_chime_2:
         number: 3-0-3
-        default_pulse_ms: 20
+        default_pulse_ms: 15
     c_chime_3:
         number: 3-0-4
-        default_pulse_ms: 20
+        default_pulse_ms: 15
     c_bell:
         number: 3-0-5
-        default_pulse_ms: 20
+        default_pulse_ms: 15
 
 autofire_coils:
   slingshot:

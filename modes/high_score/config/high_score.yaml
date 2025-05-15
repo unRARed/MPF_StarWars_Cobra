@@ -9,5 +9,5 @@ high_score:
 
   defaults:
     score:
-      - RIF: 200000
+      - RIF: 100000
 

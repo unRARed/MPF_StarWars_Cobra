@@ -103,7 +103,7 @@ ball_devices:
     bd_deathstar:
         eject_coil: c_ds_lock
         ball_switches: s_ds_lock
-        eject_timeouts: 1s
+        eject_timeouts: 2s
 
     bd_droid:
         eject_coil: c_droid_lock
@@ -181,7 +181,7 @@ diverters:
         type: hold
         enable_events: ball_starting
         activate_events: 
-            - right_orbit_hit{device.achievements.deliver.state == "completed" and device.servos.servo_ds.position == 0.7}
+            - right_orbit_hit{device.achievements.deliver.state == "completed" and device.servos.servo_ds.position == 0.44}
             - s_shooter_inactive
         activation_time: 3sec
 
@@ -207,7 +207,7 @@ spinners:
 
 show_player:
     player_added{num==1}: 
-        deathmarch:
+        chimeinit1:
             loops: 0
     player_added{num==2}: 
         chimeinit2:
@@ -239,8 +239,6 @@ show_player:
             key: goflash
             show_tokens: 
                 led: l_bg_gameover
-        chimemichael:
-            loops: 0
     
     mode_attract_stopped:
         flash:

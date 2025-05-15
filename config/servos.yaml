@@ -6,9 +6,9 @@ servos:
     servo_max: 0.98     ##### my servo max is 2500µs, 2500/2550=0.98
     speed_limit: 160
     positions:          ##### percentages along range of 0.196(500µs=0) to 0.98(2500µs=1)
-      0.15: open_bash     ## 800µs  I believe open==down
-      0.6375: close_bash   ## 1775µs  and close==up, but I may be wrong :)
-    reset_position: 0.6375
+      0.6375: open_bash     ## 800µs  I believe open==down
+      0.15: close_bash   ## 1775µs  and close==up, but I may be wrong :)
+    reset_position: 0.15
     reset_events: ball_ending, machine_reset_phase_3, game_starting
     number: 3-0-8 
 
@@ -17,9 +17,9 @@ servos:
     servo_max: 0.98
     speed_limit: 160
     positions:
-      0.281: open_ds    ## 1062µs
-      0.4175: close_ds     ## 1335µs
-    reset_position: 0.4175
+      0.3: open_ds    ## 1062µs
+      0.44: close_ds     ## 1335µs
+    reset_position: 0.44
     reset_events: ball_ending, machine_reset_phase_3, game_starting
     number: 3-0-9 
 
@@ -27,6 +27,12 @@ event_player:
   ball_started{device.state_machines.multiballs.state=="droid_mb_enabled" or device.state_machines.multiballs.state=="deathstar_mb_enabled" or device.state_machines.multiballs.state=="starwars_mb_enabled"}:
     open_bash
   balldevice_bd_deathstar_ejecting_ball:
+    open_ds
+  mode_skill_shot_stopped{device.state_machines.multiballs.state=="deathstar_lock_ready" and device.ball_devices.bd_deathstar.balls == 0}:
+    open_ds
+  mode_skill_shot_stopped{device.state_machines.multiballs.state=="deathstar_mb_enabled" and device.ball_devices.bd_deathstar.balls == 0}:
+    open_ds
+  mode_skill_shot_stopped{device.state_machines.multiballs.state=="starwars_mb_enabled" and device.ball_devices.bd_deathstar.balls == 0}:
     open_ds
   deathstar_lock_enabled{device.ball_devices.bd_deathstar.balls == 0}:
     open_ds

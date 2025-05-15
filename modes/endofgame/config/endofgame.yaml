@@ -26,11 +26,13 @@ timers:
 # SHOW PLAYER:  play shows on events
 #############################################################
 
-# show_player:
-#     mode_endofgame_started:
-#         deathmarch:
-#             loops: 0
-
+show_player:
+    mode_endofgame_started{player[0].score < machine.score1_value and players[1].score < machine.score1_value}:
+        deathmarch:
+            loops: 0
+    mode_endofgame_started{player[0].score >= machine.score1_value or players[1].score >= machine.score1_value}:
+        sh_knock3times:
+            loops: 0
 
 #############################################################
 # SEGMENT PLAYER:  score displays
@@ -47,3 +49,19 @@ segment_display_player:
     lowerseg:
       flashing: off
       text:  "{players[1].score:0>2,}"
+
+###############################################################################################
+#                                        SHOWS                                               #
+###############################################################################################
+
+shows:
+  sh_knock3times:
+    - time: 0
+      coils:
+        c_knocker
+    - time: 200ms
+      coils:
+        c_knocker
+    - time: 400ms
+      coils:
+        c_knocker
