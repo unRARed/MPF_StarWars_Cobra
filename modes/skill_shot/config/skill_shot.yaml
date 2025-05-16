@@ -92,20 +92,6 @@ event_player:
         - award_skill
         - score_skill_shot_10k
 
-#############################################################
-# SEGMENT PLAYER:  update score displays
-#############################################################
-
-segment_display_player:
-    mode_skill_shot_started{current_player.number==1}: 
-        upperseg:
-            flashing: all
-            text: "{players[0].score:0>2,}"
-
-    mode_skill_shot_started{current_player.number==2}: 
-        lowerseg:
-            flashing: all
-            text: "{players[1].score:0>2,}"
     
 #############################################################
 # SHOW PLAYER:  play shows on events
@@ -133,7 +119,6 @@ shows:
     - time: 0
       segment_displays:
         lowerseg:
-            color: 00acf0
             text: " "
             priority: 1000
             transition:
@@ -146,7 +131,6 @@ shows:
     - time: 0
       segment_displays:
         upperseg:
-            color: 00acf0
             text: " "
             priority: 1000
             transition:

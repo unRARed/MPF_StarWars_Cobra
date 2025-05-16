@@ -18,7 +18,7 @@ counters:
         count_events:                   #### to start SUPER SPINNER
             - spinner_left_spinner_hit
         starting_count: 0
-        count_complete_value: 200
+        count_complete_value: 500
         direction: up
         persist_state: true
         reset_on_complete: false
@@ -53,7 +53,6 @@ shows:
     - time: 0
       segment_displays:
         lowerseg:
-            color: 00acf0
             text: " "
             priority: 1000
             transition:
@@ -66,7 +65,6 @@ shows:
     - time: 0
       segment_displays:
         upperseg:
-            color: 00acf0
             text: " "
             priority: 1000
             transition:

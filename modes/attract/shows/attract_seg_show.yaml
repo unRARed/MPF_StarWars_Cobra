@@ -10,11 +10,7 @@
     lowerseg:
       flashing: all
       text: "   START"
-    
-    # bipseg:
-    #   flashing: all
-    #   text: "00"
-  
+   
   lights:
     gi_bg: on
   
@@ -22,16 +18,12 @@
   segment_displays:
     upperseg:
       flashing: off
-      text: "       "
+      text: ""
 
     lowerseg:
       flashing: off
-      text:  "       "
+      text:  ""
     
-    # bipseg:
-    #   flashing: off
-    #   text: "  "
-
 
 - duration: 4
   segment_displays:
@@ -49,11 +41,11 @@
   segment_displays:
     upperseg:
       flashing: off
-
-      text: "       "
+      text: ""
 
     lowerseg:
       flashing: off
+      text: ""
 
 - duration: 3
   segment_displays:
@@ -71,11 +63,11 @@
   segment_displays:
     upperseg:
       flashing: off
-
-      text: "       "
+      text: ""
 
     lowerseg:
       flashing: off
+      text: ""
 
 - duration: 4
   segment_displays:
@@ -93,13 +85,11 @@
   segment_displays:
     upperseg:
       flashing: off
-
-      text: "       "
+      text: ""
 
     lowerseg:
       flashing: off
-
-      text:  "       "
+      text: ""
 
 - duration: 3
   segment_displays:
@@ -122,11 +112,11 @@
   segment_displays:
     upperseg:
       flashing: off
-
-      text: "       "
+      text: ""
 
     lowerseg:
       flashing: off
+      text: ""
 
 - duration: 3
   segment_displays:
@@ -148,11 +138,11 @@
   segment_displays:
     upperseg:
       flashing: off
-
-      text: "       "
+      text: ""
 
     lowerseg:
       flashing: off
+      text: ""
 
 - duration: 3
   segment_displays:
@@ -164,7 +154,7 @@
     lowerseg:
       flashing: all
 
-      text: "DTH STAR"
+      text: " DARTH "
   
   lights:
     gi_bg: off
@@ -175,11 +165,11 @@
   segment_displays:
     upperseg:
       flashing: off
-
-      text: "       "
+      text: ""
 
     lowerseg:
       flashing: off
+      text: ""
 
 - duration: 3
   segment_displays:
@@ -202,13 +192,11 @@
   segment_displays:
     upperseg:
       flashing: off
-
-      text: "       "
+      text: ""
 
     lowerseg:
       flashing: off
-
-      text:  "       "
+      text: ""
 
 - duration: 4
   segment_displays:
@@ -226,13 +214,11 @@
   segment_displays:
     upperseg:
       flashing: off
-
-      text: "       "
+      text: ""
 
     lowerseg:
       flashing: off
-
-      text:  "       "
+      text: ""
 
 - duration: 2
   segment_displays:
@@ -250,11 +236,11 @@
   segment_displays:
     upperseg:
       flashing: off
-
-      text: "       "
+      text: ""
 
     lowerseg:
       flashing: off
+      text: ""
 
 - duration: 3
   segment_displays:

@@ -96,7 +96,7 @@ shows:
       leia_ball_save:
         - duration: .25
           lights:
-              l_shootagain: f5f5f5
+              l_shootagain: on
         - duration: .25
           lights:
               l_shootagain: off

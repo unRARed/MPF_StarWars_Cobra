@@ -26,8 +26,8 @@ coils:
         default_pulse_ms: 100
     c_top_gate:
         number: 1-0-0
-        default_pulse_ms: 200
-        default_hold_power: 0.2
+        default_pulse_ms: 255
+        default_hold_power: .7
 
     c_droid_lock:                         ### main board J7
         number: 0-0-1

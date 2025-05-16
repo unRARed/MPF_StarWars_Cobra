@@ -10,37 +10,50 @@ tilt:
     settle_time: 5s
 
 
-segment_display_player:
+
+show_player:
     tilt_warning_1: 
-      upperseg:
-        flashing: all
-        text: "DANGER "
-        expire: 3s
+        P1_scoreFlash:
+            show_tokens:
+                txt: "DANGER "
+            key: tiltFlash
+            priority: 1000
+            speed: 3
+            loops: 3
+      
+
     tilt_warning_2: 
-      upperseg:
-        flashing: all
-        text: "DANGER "
-        expire: 3s
-      lowerseg:
-        flashing: all
-        text: " DANGER"
-        expire: 3s
+        P1_scoreFlash:
+            show_tokens:
+                txt: "DANGER "
+            key: tiltFlash
+            priority: 1000
+            speed: 3
+            loops: 3
+        P2_scoreFlash:
+            show_tokens:
+                txt: " DANGER"
+            key: tiltFlash
+            priority: 1000
+            speed: 3
+            loops: 3    
     tilt:
-      upperseg:
-        flashing: all
-        text: "TILT "
-        key: tiltupper
-      lowerseg:
-        flashing: all
-        text: " TILT"
-        key: tiltlower
+        P1_scoreFlash:
+            show_tokens:
+                txt: "TILT    "
+            key: tiltFlash
+            priority: 1000
+            speed: 3
+          
+        P2_scoreFlash:
+            show_tokens:
+                txt: "TILT    "
+            key: tiltFlash
+            priority: 1000
+            speed: 3
+            
     tilt_clear:
-      upperseg:
-        action: remove
-        key: tiltupper
-      lowerseg:
-        action: remove 
-        key: tiltlower
+        tiltFlash: stop
 
 light_player:
     tilt:

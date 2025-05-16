@@ -34,21 +34,6 @@ show_player:
         sh_knock3times:
             loops: 0
 
-#############################################################
-# SEGMENT PLAYER:  score displays
-#############################################################
-
-segment_display_player:
-  mode_endofgame_started: 
-    upperseg:
-      flashing: off
-      text: "{players[0].score:0>2,}"
-    bipseg:
-      text: ""
-  mode_endofgame_started{game.num_players==2}:
-    lowerseg:
-      flashing: off
-      text:  "{players[1].score:0>2,}"
 
 ###############################################################################################
 #                                        SHOWS                                               #

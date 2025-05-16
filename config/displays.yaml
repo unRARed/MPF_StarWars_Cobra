@@ -6,7 +6,6 @@ neoseg_displays:
   neoSeg_0:
     start_channel: 3-0-0 
     size: 8digit
-    debug: true
     light_template:
       type: w
       subtype: led
@@ -15,7 +14,6 @@ neoseg_displays:
   neoSeg_1:
     start_channel: 3-0-120
     size: 8digit
-    debug: true
     light_template:
       type: w
       subtype: led
@@ -24,7 +22,6 @@ neoseg_displays:
   neoSeg_2:
     start_channel: 3-0-240
     size: 2digit
-    debug: true
     light_template:
       type: w
       subtype: led
@@ -37,6 +34,7 @@ segment_displays:
     integrated_dots: true
     use_dots_for_commas: true
     default_transition_update_hz: 10
+    update_method: stack
     platform_settings:
       light_groups:
         - neoSeg_0
@@ -47,6 +45,7 @@ segment_displays:
     integrated_dots: true
     use_dots_for_commas: true
     default_transition_update_hz: 10
+    update_method: stack
     platform_settings:
       light_groups:
         - neoSeg_1
@@ -57,6 +56,7 @@ segment_displays:
     integrated_dots: true
     use_dots_for_commas: true
     default_transition_update_hz: 10
+    update_method: stack
     platform_settings:
       light_groups:
         - neoSeg_2

@@ -57,7 +57,7 @@ event_player:
         super_jackpot:
 
 #############################################################
-# LIGHT PLAYER:  set lights on events
+# PLAYERS:  play shows, lights, coils on events
 #############################################################
 
 light_player:

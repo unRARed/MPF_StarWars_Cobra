@@ -9,7 +9,7 @@ mode:
 
 queue_relay_player:                                                     #### tell ball_ending to wait until done counting bonus
     ball_ending:     
-        post: start_bonusx_count  
+        post: start_bonus_count  
         wait_for: logicblock_bonusxCountDown_complete   
 
 #############################################################
@@ -20,10 +20,13 @@ timers:
     bonusCountDown:                                         #### run through one cycle of bonus
         start_value: device.counters.swbonus.value          #### start with bonus earned. swbonus is the counter I used
         end_value: 0                                        
-        direction: down                             
+        direction: down   
+        start_running: false                          
         tick_interval: 200ms                        
         # debug: true
         control_events:
+            - action: start                             #### start after queue_relay_player event posts
+              event: start_bonus_count
             - action: restart 
               event: logicblock_bonusxCountDown_updated{value!=0}       #### run through again if still have bonusX
   
@@ -41,7 +44,7 @@ counters:
         persist_state: false
         disable_on_complete: true
         reset_on_complete: false
-        # enable_events: start_bonusx_count               #### start after queue_relay_player event posts
+
 
 
 #############################################################################

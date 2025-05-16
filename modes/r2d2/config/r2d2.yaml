@@ -61,7 +61,6 @@ shows:
     - time: 0
       segment_displays:
         lowerseg:
-            color: 00acf0
             text: " "
             priority: 1000
             transition:
@@ -74,7 +73,6 @@ shows:
     - time: 0
       segment_displays:
         upperseg:
-            color: 00acf0
             text: " "
             priority: 1000
             transition:

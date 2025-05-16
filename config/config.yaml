@@ -183,7 +183,7 @@ diverters:
         activate_events: 
             - right_orbit_hit{device.achievements.deliver.state == "completed" and device.servos.servo_ds.position == 0.44}
             - s_shooter_inactive
-        activation_time: 3sec
+        activation_time: 2sec
 
 
 timed_switches:
@@ -263,25 +263,6 @@ light_player:
         gi_pf: on
 
 
-
-#############################################################
-# SEGMENT PLAYER:  update score displays
-#############################################################
-
-segment_display_player:
-  update_segment_display_score:
-    upperseg:
-      flashing: off
-      text: "{players[0].score:0>2}"
-    lowerseg:
-      flashing: off
-      text:  "{players[1].score:0>2}"
-  ball_started:
-    bipseg:
-      text: "{current_player.ball:d}"
-  game_ending:
-    bipseg:
-      text: ""
 
 #############################################################
 # SCORE QUEUE:  early SS chime scoring

@@ -420,24 +420,80 @@ timers:
 
 
 #############################################################
-# SEGMENT PLAYER:  update score displays
+# SEGMENT PLAYER:  update score displays                        ######## REPLACED BY SHOWS
 #############################################################
 
-segment_display_player:
-  mode_skill_shot_stopped: 
-    upperseg:
-      flashing: off
-      text: "{players[0].score:0>2,}"
-  mode_skill_shot_stopped{game.num_players==2}:
-    lowerseg:
-      flashing: off
-      text:  "{players[1].score:0>2,}"
+# segment_display_player:
+#   mode_skill_shot_stopped: 
+#     upperseg:
+#       flashing: off
+#       text: "{players[0].score:0>2,}"
+#   mode_skill_shot_stopped{game.num_players==2}:
+#     lowerseg:
+#       flashing: off
+#       text:  "{players[1].score:0>2,}"
+#   ball_started:
+#     bipseg:
+#       text: "{current_player.ball:d}"
+#   game_ending:
+#     bipseg:
+#       text: ""
     
 #############################################################
 # SHOW PLAYER:  play shows on events
 #############################################################
 
 show_player:
+
+    ball_started{player==1}:
+        P1_scoreFlash:
+            show_tokens:
+                txt: "{(players[0].score):0>2,d}"
+            key: scoreFlash
+            priority: 2
+            speed: 3
+
+    ball_started{player==2}:
+        p2scoreadd: stop
+        P2_scoreFlash:
+            show_tokens:
+                txt: "{(players[1].score):0>2,d}"
+            key: scoreFlash
+            priority: 2
+            speed: 3
+
+    ball_started{player!=1}:
+        P1_score:
+            show_tokens:
+                txt: "{(players[0].score):0>2,d}"
+            key: p1score
+
+    ball_started{player!=2 and game.num_players > 1}:
+        P2_score:
+            show_tokens:
+                txt: "{(players[1].score):0>2,d}"
+            key: p2score
+
+    player_score{player_num==1 and value>0}:
+        scoreFlash: stop
+        P1_score:
+            show_tokens:
+                txt: "{(players[0].score):0>2,d}"
+            key: p1score
+
+    player_score{player_num==2 and value>0}:
+        scoreFlash: stop
+        P2_score:
+            show_tokens:
+                txt: "{(players[1].score):0>2,d}"
+            key: p2score
+
+    player_added{num==2}:
+        P2_score:
+            show_tokens:
+                txt: "      00"
+            key: p2scoreadd
+            priority: 3
 
     jackpot{current_player.number==1}:
         show_jackpot_one:
@@ -556,11 +612,39 @@ show_player:
 
 shows:
 
+    P1_score:
+        - duration: -1
+          segment_displays:
+            upperseg:
+                text: (txt)
+    P2_score:
+        - duration: -1
+          segment_displays:
+            lowerseg:
+                text: (txt)
+    P1_scoreFlash:
+        - duration: 0.75
+          segment_displays:
+            upperseg:
+                text: (txt)
+        - duration: 0.25
+          segment_displays:
+            upperseg:
+                text: "        "
+    P2_scoreFlash:
+        - duration: 0.75
+          segment_displays:
+            lowerseg:
+                text: (txt)
+        - duration: 0.25
+          segment_displays:
+            lowerseg:
+                text: "        "
+
     show_eb_one:
     - time: 0
       segment_displays:
         lowerseg:
-            color: 00acf0
             text: " "
             priority: 1000
             transition:
@@ -573,7 +657,6 @@ shows:
     - time: 0
       segment_displays:
         upperseg:
-            color: 00acf0
             text: " "
             priority: 1000
             transition:
@@ -585,7 +668,6 @@ shows:
     - time: 0
       segment_displays:
         lowerseg:
-            color: 00acf0
             text: " "
             priority: 1000
             transition:
@@ -598,7 +680,6 @@ shows:
     - time: 0
       segment_displays:
         upperseg:
-            color: 00acf0
             text: " "
             priority: 1000
             transition:
@@ -610,7 +691,6 @@ shows:
     - time: 0
       segment_displays:
         lowerseg:
-            color: 00acf0
             text: " "
             priority: 1000
             transition:
@@ -623,7 +703,6 @@ shows:
     - time: 0
       segment_displays:
         upperseg:
-            color: 00acf0
             text: " "
             priority: 1000
             transition:
@@ -635,7 +714,6 @@ shows:
     - time: 0
       segment_displays:
         lowerseg:
-            color: 00acf0
             text: " "
             priority: 1000
             transition:
@@ -648,7 +726,6 @@ shows:
     - time: 0
       segment_displays:
         upperseg:
-            color: 00acf0
             text: " "
             priority: 1000
             transition:
@@ -660,7 +737,6 @@ shows:
     - time: 0
       segment_displays:
         lowerseg:
-            color: 00acf0
             text: " "
             priority: 1000
             transition:
@@ -673,7 +749,6 @@ shows:
     - time: 0
       segment_displays:
         upperseg:
-            color: 00acf0
             text: " "
             priority: 1000
             transition:
@@ -685,7 +760,6 @@ shows:
     - time: 0
       segment_displays:
         lowerseg:
-            color: 00acf0
             text: " "
             priority: 1000
             transition:
@@ -698,7 +772,6 @@ shows:
     - time: 0
       segment_displays:
         upperseg:
-            color: 00acf0
             text: " "
             priority: 1000
             transition:
@@ -710,7 +783,6 @@ shows:
     - time: 0
       segment_displays:
         lowerseg:
-            color: 00acf0
             text: " "
             priority: 1000
             transition:
@@ -723,7 +795,6 @@ shows:
     - time: 0
       segment_displays:
         upperseg:
-            color: 00acf0
             text: " "
             priority: 1000
             transition:
@@ -735,7 +806,6 @@ shows:
     - time: 0
       segment_displays:
         lowerseg:
-            color: 00acf0
             text: " "
             priority: 1000
             transition:
@@ -748,7 +818,6 @@ shows:
     - time: 0
       segment_displays:
         upperseg:
-            color: 00acf0
             text: " "
             priority: 1000
             transition:
@@ -760,7 +829,6 @@ shows:
     - time: 0
       segment_displays:
         lowerseg:
-            color: 00acf0
             text: " "
             priority: 1000
             transition:
@@ -773,7 +841,6 @@ shows:
     - time: 0
       segment_displays:
         upperseg:
-            color: 00acf0
             text: " "
             priority: 1000
             transition:
@@ -785,7 +852,6 @@ shows:
     - time: 0
       segment_displays:
         lowerseg:
-            color: 00acf0
             text: " "
             priority: 1000
             transition:
@@ -798,7 +864,6 @@ shows:
     - time: 0
       segment_displays:
         upperseg:
-            color: 00acf0
             text: " "
             priority: 1000
             transition:
