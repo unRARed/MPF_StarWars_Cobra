@@ -17,10 +17,10 @@ servos:
     servo_max: 0.98
     speed_limit: 160
     positions:
-      0.3: open_ds    ## 1062µs
-      0.44: close_ds     ## 1335µs
+      0.3: open_ds    ## 1100µs
+      0.44: close_ds     ## 1380µs
     reset_position: 0.44
-    reset_events: ball_ending, machine_reset_phase_3, game_starting
+    reset_events: ball_will_end, machine_reset_phase_3, game_starting
     number: 3-0-9 
 
 event_player:

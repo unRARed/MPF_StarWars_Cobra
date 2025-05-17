@@ -139,37 +139,37 @@ lights:
         type: grbw
         previous: l_rescue_1
         default_on_color: color_pf_inserts
-        tags: greedolights, greedolights3, inserts
-    l_advance_3:
+        tags: greedolights, greedolights1, greedolights3, greedolights2, inserts
+    l_advance_1:
         type: grbw
         previous: l_greedo_1
         default_on_color: color_pf_inserts
         tags: inserts
     l_advance_2:
         type: grbw
-        previous: l_advance_3
+        previous: l_advance_1
         default_on_color: color_pf_inserts
         tags: inserts
-    l_advance_1:
+    l_advance_3:
         type: grbw
         previous: l_advance_2
         default_on_color: color_pf_inserts
         tags: inserts
     l_shoot_first:
         type: grbw
-        previous: l_advance_1
+        previous: l_advance_3
         default_on_color: color_pf_inserts
         tags: inserts
     l_greedo_2:
         type: grbw
         previous: l_shoot_first
         default_on_color: color_pf_inserts
-        tags: greedolights, greedolights2, inserts
+        tags: greedolights, greedolights3, greedolights2, inserts
     l_greedo_3:
         type: grbw
         previous: l_greedo_2
         default_on_color: color_pf_inserts
-        tags: greedolights, greedolights1, inserts
+        tags: greedolights, greedolights3, inserts
     l_droid_pop:
         type: grbw
         previous: l_greedo_3

@@ -47,10 +47,6 @@ score_queue_player:
         score: 2000 * game.balls_in_play
     score_2thou{mode.alderaan_mb.active}:
         score: 1000
-    # score_5thou:                              ####NOT IN USE, JACKPOT AND SUPER_JACKPOT INSTEAD
-    #     score: 5000 * game.balls_in_play
-    # score_10thou:
-    #     score: 10000 * game.balls_in_play
     jackpot:
         score: 5000 * game.balls_in_play
     super_jackpot:
@@ -89,6 +85,8 @@ event_player:
         score_5hund
     right_outlane_hit: 
         score_5hund
+    droid_lock_hit:
+        score_hund
     
 
     spinner_left_spinner_hit{mode.spinnertimer.active==True and device.counters.super_spins.completed}: score_2thou
@@ -123,7 +121,7 @@ shots:
         show_tokens:
             led: l_r_inlane
 
-    right_orbit:
+    right_loop:
         switch: s_advance_6
 
     pop_1:
@@ -138,6 +136,8 @@ shots:
     ds_target:
         switch: s_ds_target
 
+    droid_lock:
+        switch: s_droid_lock
   
 #
 #############################################################
@@ -425,7 +425,12 @@ timers:
 
 show_player:
 
+###################################
+########  SCORE DISPLAY SHOWS
+###################################
+
     mode_skill_shot_started{current_player.number==1}:
+        p1score: stop
         P2_altFlash:
             show_tokens:
                 txt: " SKILL  "
@@ -434,8 +439,16 @@ show_player:
             key: skillflash
             speed: 1
             loops: -1
+        P1_scoreFlash:
+            show_tokens:
+                txt: "{(players[0].score):0>2,d}"
+            key: scoreFlash
+            priority: 2
+            speed: 2
 
     mode_skill_shot_started{current_player.number==2}: 
+        p2score: stop
+        p2scoreadd: stop
         P1_altFlash:
             show_tokens:
                 txt: " SKILL  "
@@ -444,30 +457,6 @@ show_player:
             key: skillflash
             speed: 1
             loops: -1
-
-    mode_skill_shot_stopped:
-        skillflash: stop
-
-    ball_started:
-        bip_score:
-            show_tokens:
-                txt: "{(players[0].ball):>2,d}"
-            priority: 100
-            key: bipdisplay
-    
-    game_ending:
-        bipdisplay: stop
-
-    ball_started{player==1}:
-        P1_scoreFlash:
-            show_tokens:
-                txt: "{(players[0].score):0>2,d}"
-            key: scoreFlash
-            priority: 2
-            speed: 2
-
-    ball_started{player==2}:
-        p2scoreadd: stop
         P2_scoreFlash:
             show_tokens:
                 txt: "{(players[1].score):0>2,d}"
@@ -475,38 +464,48 @@ show_player:
             priority: 2
             speed: 2
 
-    ball_started{player!=1}:
+    mode_skill_shot_stopped:
+        skillflash: stop
+        
+    mode_skill_shot_stopped{player==2}:
         P1_score:
             show_tokens:
                 txt: "{(players[0].score):0>2,d}"
             key: p1score
 
-    ball_started{player!=2 and game.num_players > 1}:
+    mode_skill_shot_stopped{player==1 and game.num_players == 2}:
         P2_score:
             show_tokens:
                 txt: "{(players[1].score):0>2,d}"
             key: p2score
 
-    player_score{player_num==1 and value>0}:
-        scoreFlash: stop
-        P1_score:
-            show_tokens:
-                txt: "{(players[0].score):0>2,d}"
-            key: p1score
-
-    player_score{player_num==2 and value>0}:
-        scoreFlash: stop
+    player_added{num==2}:                                       #####puts player 2 score on display when player is added
         P2_score:
             show_tokens:
                 txt: "{(players[1].score):0>2,d}"
-            key: p2score
-
-    player_added{num==2}:
-        P2_score:
-            show_tokens:
-                txt: "      00"
             key: p2scoreadd
             priority: 3
+    
+    player_score{player_num==1 and value>0}:                    #####updates player 1 score whenever a score event happens
+        scoreFlash: stop
+        P1_score:
+            show_tokens:
+                txt: "{(players[0].score):0>2,d}"
+            key: p1score
+
+    player_score{player_num==2 and value>0}:                    #####updates player 2 score whenever a score event happens
+        scoreFlash: stop
+        P2_score:
+            show_tokens:
+                txt: "{(players[1].score):0>2,d}"
+            key: p2score
+
+
+
+###################################
+########  TEXT OVERLAY SHOWS
+###################################
+
 
     jackpot{current_player.number==1}:
         P2_scoreFlash:

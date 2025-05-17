@@ -24,7 +24,7 @@ queue_relay_player:
 
 timers:
     dt_bank_restore:             
-        start_value: 5          
+        start_value: 8          
         end_value: 0                                        
         direction: down                             
         tick_interval: 200ms                        

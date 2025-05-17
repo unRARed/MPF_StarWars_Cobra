@@ -10,6 +10,7 @@ config:
     - switches.yaml
     - displays.yaml
     - servos.yaml
+    - shows.yaml
 
 hardware:
     platform: opp
@@ -18,7 +19,7 @@ hardware:
 
 
 opp:
-    ports: COM3, COM4, COM5 # these are the COM ports on the Cobrapin board
+    ports: COM3, COM4, COM5 # these are the COM ports for the Cobrapin board
 
 
 virtual_platform_start_active_switches:
@@ -103,7 +104,7 @@ ball_devices:
     bd_deathstar:
         eject_coil: c_ds_lock
         ball_switches: s_ds_lock
-        eject_timeouts: 2s
+        eject_timeouts: 1s
 
     bd_droid:
         eject_coil: c_droid_lock
@@ -181,7 +182,7 @@ diverters:
         type: hold
         enable_events: ball_starting
         activate_events: 
-            - right_orbit_hit{device.achievements.deliver.state == "completed" and device.servos.servo_ds.position == 0.44}
+            - right_loop_hit{device.achievements.deliver.state == "completed" and device.servos.servo_ds.position == 0.44}
             - s_shooter_inactive
         activation_time: 2sec
 
@@ -245,6 +246,15 @@ show_player:
             key: goflash
             action: stop
 
+    ball_started:
+        bip_display:
+            show_tokens:
+                txt: "{(players[0].ball):>2,d}"
+            key: bipdisplay
+    
+    game_ending:
+        bipdisplay: stop
+
 light_player:
     mode_attract_started:
         # l_bg_match: on
@@ -261,7 +271,10 @@ light_player:
         gi_pf: color_tilt_gi
     tilt_clear:
         gi_pf: on
-
+    game_started:
+        l_bg_bip: on
+    game_ending:
+        l_bg_bip: off
 
 
 #############################################################

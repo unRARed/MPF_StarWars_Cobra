@@ -21,17 +21,36 @@ timers:
         start_running: True      
 
 #############################################################
+# EVENT PLAYER: 
+#############################################################
+
+event_player:
+    mode_endofgame_started{device.ball_devices.bd_deathstar.balls > 0}:         ####open diverter before ball eject if ball in lock
+        open_ds
+
+#############################################################
 # SHOW PLAYER:  play shows on events
 #############################################################
 
 show_player:
-    mode_endofgame_started{not (machine.player1_score >= machine.score1_value or machine.player2_score >= machine.score1_value)}:
+    timer_endofgame_tick{ticks == 3}:
         deathmarch:
             loops: 0
-    mode_endofgame_started{machine.player1_score >= machine.score1_value or machine.player2_score >= machine.score1_value}:
+    mode_endofgame_started{players[0].score >= machine.score1_value or players[1].score >= machine.score1_value}:
         sh_knock3times:
             loops: 0
-
+    mode_endofgame_started:
+        P1_scoreFlash:
+            show_tokens:
+                txt: "{(players[0].score):0>2,d}"
+            priority: 10
+            speed: 2
+    mode_endofgame_started{game.num_players==2}:
+        P2_scoreFlash:
+            show_tokens:
+                txt: "{(players[1].score):0>2,d}"
+            priority: 10
+            speed: 2
 
 ###############################################################################################
 #                                        SHOWS                                               #
