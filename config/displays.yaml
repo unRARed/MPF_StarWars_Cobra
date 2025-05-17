@@ -33,7 +33,7 @@ segment_displays:
     size: 8
     integrated_dots: true
     use_dots_for_commas: true
-    default_transition_update_hz: 10
+    default_transition_update_hz: 20
     update_method: stack
     platform_settings:
       light_groups:
@@ -44,7 +44,7 @@ segment_displays:
     size: 8
     integrated_dots: true
     use_dots_for_commas: true
-    default_transition_update_hz: 10
+    default_transition_update_hz: 30
     update_method: stack
     platform_settings:
       light_groups:
@@ -55,7 +55,7 @@ segment_displays:
     size: 2
     integrated_dots: true
     use_dots_for_commas: true
-    default_transition_update_hz: 10
+    default_transition_update_hz: 30
     update_method: stack
     platform_settings:
       light_groups:

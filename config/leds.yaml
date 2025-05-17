@@ -6,377 +6,377 @@ lights:
 # PLAYFIELD INSERTS COBRAPIN NUMBERING
 
     l_plans_3:
-        type: rgbw
+        type: grbw
         start_channel: 0-0-0
         default_on_color: color_pf_inserts
         tags: inserts
     l_pf_gi1:
-        type: rgbw
+        type: grbw
         previous: l_plans_3
         default_on_color: color_pf_gi
         tags: gi_pf
     l_pf_gi15:
-        type: rgbw
+        type: grbw
         previous: l_pf_gi1
         default_on_color: color_pf_gi
         tags: gi_pf
     l_plans_2:
-        type: rgbw
+        type: grbw
         previous: l_pf_gi15
         default_on_color: color_pf_inserts
         tags: inserts
     l_pf_gi2:
-        type: rgbw
+        type: grbw
         previous: l_plans_2
         default_on_color: color_pf_gi
         tags: gi_pf
     l_plans_1:
-        type: rgbw
+        type: grbw
         previous: l_pf_gi2
         default_on_color: color_pf_inserts
         tags: inserts
     l_pf_gi3:
-        type: rgbw
+        type: grbw
         previous: l_plans_1
         default_on_color: color_pf_gi
         tags: gi_pf
     l_pf_gi4:
-        type: rgbw
+        type: grbw
         previous: l_pf_gi3
         default_on_color: color_pf_gi
         tags: gi_pf
     l_portal:
-        type: rgbw
+        type: grbw
         previous: l_pf_gi4
         default_on_color: color_pf_inserts
         tags: inserts
     l_pf_gi5:
-        type: rgbw
+        type: grbw
         previous: l_portal
         default_on_color: color_pf_gi
         tags: gi_pf
     l_spinner:
-        type: rgbw
+        type: grbw
         previous: l_pf_gi5
         default_on_color: color_pf_inserts
         tags: inserts
     l_escape_3:
-        type: rgbw
+        type: grbw
         previous: l_spinner
         default_on_color: color_pf_inserts
         tags: inserts
     l_escape_2:
-        type: rgbw
+        type: grbw
         previous: l_escape_3
         default_on_color: color_pf_inserts
         tags: inserts
     l_escape_1:
-        type: rgbw
+        type: grbw
         previous: l_escape_2
         default_on_color: color_pf_inserts
         tags: inserts
     l_pf_gi6:
-        type: rgbw
+        type: grbw
         previous: l_escape_1
         default_on_color: color_pf_gi
         tags: gi_pf
     l_pf_gi7:
-        type: rgbw
+        type: grbw
         previous: l_pf_gi6
         default_on_color: color_pf_gi
         tags: gi_pf
     l_leia_4:
-        type: rgbw
+        type: grbw
         previous: l_pf_gi7
         default_on_color: color_pf_gi
         tags: inserts
     l_leia_3:
-        type: rgbw
+        type: grbw
         previous: l_leia_4
         default_on_color: color_pf_gi
         tags: inserts
     l_leia_2:
-        type: rgbw
+        type: grbw
         previous: l_leia_3
         default_on_color: color_pf_gi
         tags: inserts
     l_leia_1:
-        type: rgbw
+        type: grbw
         previous: l_leia_2
         default_on_color: color_pf_gi
         tags: inserts
     l_pf_gi8:
-        type: rgbw
+        type: grbw
         previous: l_leia_1
         default_on_color: color_pf_gi
         tags: gi_pf
     l_rescue_5:
-        type: rgbw
+        type: grbw
         previous: l_pf_gi8
         default_on_color: color_pf_inserts
         tags: inserts
     l_rescue_4:
-        type: rgbw
+        type: grbw
         previous: l_rescue_5
         default_on_color: color_pf_inserts
         tags: inserts
     l_rescue_3:
-        type: rgbw
+        type: grbw
         previous: l_rescue_4
         default_on_color: color_pf_inserts
         tags: inserts
     l_rescue_2:
-        type: rgbw
+        type: grbw
         previous: l_rescue_3
         default_on_color: color_pf_inserts
         tags: inserts
     l_rescue_1:
-        type: rgbw
+        type: grbw
         previous: l_rescue_2
         default_on_color: color_pf_inserts
         tags: inserts
     l_greedo_1:
-        type: rgbw
+        type: grbw
         previous: l_rescue_1
         default_on_color: color_pf_inserts
         tags: greedolights, greedolights3, inserts
     l_advance_3:
-        type: rgbw
+        type: grbw
         previous: l_greedo_1
         default_on_color: color_pf_inserts
         tags: inserts
     l_advance_2:
-        type: rgbw
+        type: grbw
         previous: l_advance_3
         default_on_color: color_pf_inserts
         tags: inserts
     l_advance_1:
-        type: rgbw
+        type: grbw
         previous: l_advance_2
         default_on_color: color_pf_inserts
         tags: inserts
     l_shoot_first:
-        type: rgbw
+        type: grbw
         previous: l_advance_1
         default_on_color: color_pf_inserts
         tags: inserts
     l_greedo_2:
-        type: rgbw
+        type: grbw
         previous: l_shoot_first
         default_on_color: color_pf_inserts
         tags: greedolights, greedolights2, inserts
     l_greedo_3:
-        type: rgbw
+        type: grbw
         previous: l_greedo_2
         default_on_color: color_pf_inserts
         tags: greedolights, greedolights1, inserts
     l_droid_pop:
-        type: rgbw
+        type: grbw
         previous: l_greedo_3
         default_on_color: color_pf_inserts
         tags: gi_pf
     l_rebal_pop:
-        type: rgbw
+        type: grbw
         previous: l_droid_pop
         default_on_color: color_pf_inserts
         tags: gi_pf
     l_pf_gi9:
-        type: rgbw
+        type: grbw
         previous: l_rebal_pop
         default_on_color: color_pf_gi
         tags: gi_pf
     l_pf_gi10:
-        type: rgbw
+        type: grbw
         previous: l_pf_gi9
         default_on_color: color_pf_gi
         tags: gi_pf
     l_droid_lock:
-        type: rgbw
+        type: grbw
         previous: l_pf_gi10
         default_on_color: color_pf_inserts
         tags: inserts
     l_advance_5:
-        type: rgbw
+        type: grbw
         previous: l_droid_lock
         default_on_color: color_pf_inserts
         tags: inserts
     l_advance_6:
-        type: rgbw
+        type: grbw
         previous: l_advance_5
         default_on_color: color_pf_inserts
         tags: inserts
     l_train_6:
-        type: rgbw
+        type: grbw
         previous: l_advance_6
         default_on_color: color_pf_inserts
         tags: inserts
     l_train_5:
-        type: rgbw
+        type: grbw
         previous: l_train_6
         default_on_color: color_pf_inserts
         tags: inserts
     l_advance_4:
-        type: rgbw
+        type: grbw
         previous: l_train_5
         default_on_color: color_pf_inserts
         tags: inserts
     l_train_4:
-        type: rgbw
+        type: grbw
         previous: l_advance_4
         default_on_color: color_pf_inserts
         tags: inserts
     l_train_3:
-        type: rgbw
+        type: grbw
         previous: l_train_4
         default_on_color: color_pf_inserts
         tags: inserts
     l_train_2:
-        type: rgbw
+        type: grbw
         previous: l_train_3
         default_on_color: color_pf_inserts
         tags: inserts
     l_train_1:
-        type: rgbw
+        type: grbw
         previous: l_train_2
         default_on_color: color_pf_inserts
         tags: inserts
     l_bonus_5x:
-        type: rgbw
+        type: grbw
         previous: l_train_1
         default_on_color: color_pf_inserts
         tags: inserts
     l_pf_gi11:
-        type: rgbw
+        type: grbw
         previous: l_bonus_5x
         default_on_color: color_pf_gi
         tags: gi_pf
     l_l_inlane:
-        type: rgbw
+        type: grbw
         previous: l_pf_gi11
         default_on_color: color_pf_inserts
         tags: inserts
     l_l_outlane:
-        type: rgbw
+        type: grbw
         previous: l_l_inlane
         default_on_color: color_pf_inserts
         tags: inserts
     l_pf_gi12:
-        type: rgbw
+        type: grbw
         previous: l_l_outlane
         default_on_color: color_pf_gi
         tags: gi_pf
     l_bonus_4x:
-        type: rgbw
+        type: grbw
         previous: l_pf_gi12
         default_on_color: color_pf_inserts
         tags: inserts
     l_bonus_3x:
-        type: rgbw
+        type: grbw
         previous: l_bonus_4x
         default_on_color: color_pf_inserts
         tags: inserts
     l_bonus_2x:
-        type: rgbw
+        type: grbw
         previous: l_bonus_3x
         default_on_color: color_pf_inserts
         tags: inserts
     l_bonus_1:
-        type: rgbw
+        type: grbw
         previous: l_bonus_2x
         default_on_color: color_pf_inserts
         tags: inserts
     l_bonus_2:
-        type: rgbw
+        type: grbw
         previous: l_bonus_1
         default_on_color: color_pf_inserts
         tags: inserts
     l_bonus_3:
-        type: rgbw
+        type: grbw
         previous: l_bonus_2
         default_on_color: color_pf_inserts
         tags: inserts
     l_bonus_4:
-        type: rgbw
+        type: grbw
         previous: l_bonus_3
         default_on_color: color_pf_inserts
         tags: inserts
     l_train:
-        type: rgbw
+        type: grbw
         previous: l_bonus_4
         default_on_color: color_pf_inserts
         tags: inserts
     l_rescue:
-        type: rgbw
+        type: grbw
         previous: l_train
         default_on_color: color_pf_inserts
         tags: inserts
     l_shootagain:
-        type: rgbw
+        type: grbw
         previous: l_rescue
         default_on_color: color_pf_inserts
         tags: inserts, shootagain
     l_escape:
-        type: rgbw
+        type: grbw
         previous: l_shootagain
         default_on_color: color_pf_inserts
         tags: inserts
     l_deliver:
-        type: rgbw
+        type: grbw
         previous: l_escape
         default_on_color: color_pf_inserts
         tags: inserts
     l_bonus_5:
-        type: rgbw
+        type: grbw
         previous: l_deliver
         default_on_color: color_pf_inserts
         tags: inserts
     l_bonus_6:
-        type: rgbw
+        type: grbw
         previous: l_bonus_5
         default_on_color: color_pf_inserts
         tags: inserts
     l_bonus_7:
-        type: rgbw
+        type: grbw
         previous: l_bonus_6
         default_on_color: color_pf_inserts
         tags: inserts
     l_bonus_8:
-        type: rgbw
+        type: grbw
         previous: l_bonus_7
         default_on_color: color_pf_inserts
         tags: inserts
     l_bonus_9:
-        type: rgbw
+        type: grbw
         previous: l_bonus_8
         default_on_color: color_pf_inserts
         tags: inserts
     l_bonus_10:
-        type: rgbw
+        type: grbw
         previous: l_bonus_9
         default_on_color: color_pf_inserts
         tags: inserts
     l_bonus_20:
-        type: rgbw
+        type: grbw
         previous: l_bonus_10
         default_on_color: color_pf_inserts
         tags: inserts
     l_pf_gi13:
-        type: rgbw
+        type: grbw
         previous: l_bonus_20
         default_on_color: color_pf_gi
         tags: gi_pf
     l_r_inlane:
-        type: rgbw
+        type: grbw
         previous: l_pf_gi13
         default_on_color: color_pf_inserts
         tags: inserts
     l_r_outlane:
-        type: rgbw
+        type: grbw
         previous: l_r_inlane
         default_on_color: color_pf_inserts
         tags: inserts
     l_pf_gi14:
-        type: rgbw
+        type: grbw
         previous: l_r_outlane
         default_on_color: color_pf_gi
         tags: gi_pf
@@ -384,17 +384,17 @@ lights:
 
     
     # l_pf_gi16:
-    #     type: rgbw
+    #     type: grbw
     #     previous: l_pf_gi15
     #     default_on_color: color_pf_gi
     #     tags: gi_pf
     # l_pf_gi17:
-    #     type: rgbw
+    #     type: grbw
     #     previous: l_pf_gi16
     #     default_on_color: color_pf_gi
     #     tags: gi_pf
     # l_pf_gi18:
-    #     type: rgbw
+    #     type: grbw
     #     previous: l_pf_gi17
     #     default_on_color: color_pf_gi
     #     tags: gi_pf

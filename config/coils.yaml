@@ -86,6 +86,10 @@ coils:
     c_bell:
         number: 3-0-5
         default_pulse_ms: 15
+        pulse_events: 
+            - award_skill
+            - jackpot
+            - super_jackpot
 
 autofire_coils:
   slingshot:

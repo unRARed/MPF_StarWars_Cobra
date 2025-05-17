@@ -93,48 +93,62 @@ event_player:
         - score_skill_shot_10k
 
     
-#############################################################
-# SHOW PLAYER:  play shows on events
-#############################################################
+# #############################################################
+# # SHOW PLAYER:  play shows on events
+# #############################################################
 
-show_player:
-    mode_skill_shot_started{current_player.number==1}:
-        show_skill_one:
-            speed: .5
-            loops: -1
+# show_player:
+#     mode_skill_shot_started{current_player.number==1}:
+#         P2_altFlash:
+#             show_tokens:
+#                 txt: " SKILL  "
+#                 txt2: "  SHOT  "
+#             priority: 1000
+#             key: skillflash
+#             speed: 1
+#             loops: -1
 
-    mode_skill_shot_started{current_player.number==2}: 
-        show_skill_two:
-            speed: .5
-            loops: -1
+#     mode_skill_shot_started{current_player.number==2}: 
+#         P2_altFlash:
+#             show_tokens:
+#                 txt: " SKILL  "
+#                 txt2: "  SHOT  "
+#             priority: 1000
+#             key: skillflash
+#             speed: 1
+#             loops: -1
+
 
     
-#############################################################
-# SHOWS
-#############################################################
+# #############################################################
+# # SHOWS
+# #############################################################
 
-shows:
-    show_skill_one:
+# shows:
 
-    - time: 0
-      segment_displays:
-        lowerseg:
-            text: " "
-            priority: 1000
-            transition:
-                type: push
-                direction: left
-                text: "SKILL SHOT"
+#     show_skill_one:
+#         - duration: .75
+#           segment_displays:
+#             lowerseg:
+#                 text: "  SKILL  "
+#                 priority: 1000
+#         - duration: .75 
+#           segment_displays:
+#             lowerseg:
+#                 text: "  SHOT  "
+#                 priority: 1000
 
 
-    show_skill_two:
-    - time: 0
-      segment_displays:
-        upperseg:
-            text: " "
-            priority: 1000
-            transition:
-                type: push
-                direction: left
-                text: "SKILL SHOT"
+
+#     show_skill_two:
+#         - duration: .75
+#           segment_displays:
+#             upperseg:
+#                 text: "  SKILL  "
+#                 priority: 1000
+#         - duration: .75 
+#           segment_displays:
+#             upperseg:
+#                 text: "  SHOT  "
+#                 priority: 1000
  

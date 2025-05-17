@@ -3,12 +3,10 @@
 
 mode:
     priority: 500
-    start_events: game_ending     #### only start counting if you have bonus
+    start_events: game_ending     
     game_mode: false
     stop_events: timer_endofgame_complete              
     use_wait_queue: true
-
- 
 
 #############################################################
 # TIMERS  
@@ -27,10 +25,10 @@ timers:
 #############################################################
 
 show_player:
-    mode_endofgame_started{player[0].score < machine.score1_value and players[1].score < machine.score1_value}:
+    mode_endofgame_started{not (machine.player1_score >= machine.score1_value or machine.player2_score >= machine.score1_value)}:
         deathmarch:
             loops: 0
-    mode_endofgame_started{player[0].score >= machine.score1_value or players[1].score >= machine.score1_value}:
+    mode_endofgame_started{machine.player1_score >= machine.score1_value or machine.player2_score >= machine.score1_value}:
         sh_knock3times:
             loops: 0
 

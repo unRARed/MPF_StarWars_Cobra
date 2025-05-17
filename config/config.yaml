@@ -269,5 +269,5 @@ light_player:
 #############################################################
 score_queues:
     score:
-        chimes: None, c_bell, c_chime_3, c_chime_2, c_chime_1, None
+        chimes: None, None, c_chime_3, c_chime_2, c_chime_1, None
         delay: 150ms

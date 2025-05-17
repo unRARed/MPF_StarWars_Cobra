@@ -197,6 +197,9 @@
     lowerseg:
       flashing: off
       text: ""
+  
+  lights:
+    gi_bg: on
 
 - duration: 4
   segment_displays:

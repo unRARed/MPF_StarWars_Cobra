@@ -35,12 +35,12 @@ show_player:
 
     logicblock_super_spins_complete{current_player.number==1}:
         show_ss_one:
-            speed: .5
+            speed: 1
             loops: 0
 
     logicblock_super_spins_complete{current_player.number==2}: 
         show_ss_two:
-            speed: .5
+            speed: 1
             loops: 0
 
 #############################################################
