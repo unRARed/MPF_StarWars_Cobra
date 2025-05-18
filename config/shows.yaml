@@ -65,7 +65,12 @@ shows:
             bipseg:
                 text: (txt)
 
- 
+    spinner_counter:
+        - duration: -1
+          segment_displays:
+            bipseg:
+              text: (txt)
+
  
     show_flash_off:
     - duration: .25

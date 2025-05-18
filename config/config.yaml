@@ -200,7 +200,7 @@ timed_switches:
 spinners:
     left_spinner:
         switch: s_spinner
-        active_ms: 1500ms
+        active_ms: 1200ms
 
 #############################################################
 # PLAYERS:  play shows, lights, coils on events
@@ -283,4 +283,4 @@ light_player:
 score_queues:
     score:
         chimes: None, None, c_chime_3, c_chime_2, c_chime_1, None
-        delay: 150ms
+        delay: 125ms

@@ -425,6 +425,16 @@ timers:
 
 show_player:
 
+    spinner_left_spinner_hit:
+        spinner_counter:
+            show_tokens:
+                txt: (hits)
+            priority: 1000
+            key: spinnercount
+    
+    spinner_left_spinner_inactive:
+        spinnercount: stop
+
 ###################################
 ########  SCORE DISPLAY SHOWS
 ###################################
@@ -464,36 +474,38 @@ show_player:
             priority: 2
             speed: 2
 
-    mode_skill_shot_stopped:
+    mode_skill_shot_stopped{game.num_players == 1}:
         skillflash: stop
-        
-    mode_skill_shot_stopped{player==2}:
-        P1_score:
-            show_tokens:
-                txt: "{(players[0].score):0>2,d}"
-            key: p1score
 
-    mode_skill_shot_stopped{player==1 and game.num_players == 2}:
+    mode_skill_shot_stopped{current_player.number==1 and game.num_players == 2}:
+        skillflash: stop
         P2_score:
             show_tokens:
                 txt: "{(players[1].score):0>2,d}"
             key: p2score
 
-    player_added{num==2}:                                       #####puts player 2 score on display when player is added
+    mode_skill_shot_stopped{current_player.number==2}:
+        skillflash: stop
+        P1_score:
+            show_tokens:
+                txt: "{(players[0].score):0>2,d}"
+            key: p1score
+
+    player_added{num==2}:                                #####puts player 2 score on display when player is added
         P2_score:
             show_tokens:
                 txt: "{(players[1].score):0>2,d}"
             key: p2scoreadd
             priority: 3
     
-    player_score{player_num==1 and value>0}:                    #####updates player 1 score whenever a score event happens
+    player_score{player_num==1 and value>0}:             #####updates player 1 score whenever a score event happens
         scoreFlash: stop
         P1_score:
             show_tokens:
                 txt: "{(players[0].score):0>2,d}"
             key: p1score
 
-    player_score{player_num==2 and value>0}:                    #####updates player 2 score whenever a score event happens
+    player_score{player_num==2 and value>0}:             #####updates player 2 score whenever a score event happens
         scoreFlash: stop
         P2_score:
             show_tokens:
