@@ -6,34 +6,34 @@
 
 shows:
 
-    P1_score:
-        - duration: -1
-          segment_displays:
-            upperseg:
-                text: (txt)
-    P2_score:
-        - duration: -1
-          segment_displays:
-            lowerseg:
-                text: (txt)
-    P1_scoreFlash:
-        - duration: 0.75
-          segment_displays:
-            upperseg:
-                text: (txt)
-        - duration: 0.5
-          segment_displays:
-            upperseg:
-                text: "        "
-    P2_scoreFlash:
-        - duration: 0.75
-          segment_displays:
-            lowerseg:
-                text: (txt)
-        - duration: 0.5
-          segment_displays:
-            lowerseg:
-                text: "        "
+    # P1_score:
+    #     - duration: -1
+    #       segment_displays:
+    #         upperseg:
+    #             text: (txt)
+    # P2_score:
+    #     - duration: -1
+    #       segment_displays:
+    #         lowerseg:
+    #             text: (txt)
+    # P1_scoreFlash:
+    #     - duration: 0.75
+    #       segment_displays:
+    #         upperseg:
+    #             text: (txt)
+    #     - duration: 0.5
+    #       segment_displays:
+    #         upperseg:
+    #             text: "        "
+    # P2_scoreFlash:
+    #     - duration: 0.75
+    #       segment_displays:
+    #         lowerseg:
+    #             text: (txt)
+    #     - duration: 0.5
+    #       segment_displays:
+    #         lowerseg:
+    #             text: "        "
 
     P1_altFlash:
         - duration: .75
@@ -59,11 +59,44 @@ shows:
                 text: (txt2)
                 priority: 1000
 
-    bip_display:
-        - duration: -1
+    P1_triFlash:
+        - duration: .75
           segment_displays:
-            bipseg:
+            upperseg:
                 text: (txt)
+                priority: 1000
+        - duration: .75 
+          segment_displays:
+            upperseg:
+                text: (txt2)
+                priority: 1000
+        - duration: .75 
+          segment_displays:
+            upperseg:
+                text: (txt3)
+                priority: 1000
+    P2_triFlash:
+        - duration: .75
+          segment_displays:
+            lowerseg:
+                text: (txt)
+                priority: 1000
+        - duration: .75 
+          segment_displays:
+            lowerseg:
+                text: (txt2)
+                priority: 1000
+        - duration: .75 
+          segment_displays:
+            upperseg:
+                text: (txt3)
+                priority: 1000
+
+    # bip_display:
+    #     - duration: -1
+    #       segment_displays:
+    #         bipseg:
+    #             text: (txt)
 
     spinner_counter:
         - duration: -1

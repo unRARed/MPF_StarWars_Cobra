@@ -40,18 +40,18 @@ coils:
         default_pulse_ms: 15
     c_shooter:
         number: 0-0-4
-        default_pulse_ms: 10
+        default_pulse_ms: 15
     c_left_flipper:
         number: 0-0-5
         allow_enable: true
         default_pulse_power: 0.75
-        default_pulse_ms: 17
+        default_pulse_ms: 15
         default_hold_power: 0.5
     c_right_flipper:
         number: 0-0-6
         allow_enable: true
         default_pulse_power: 0.75
-        default_pulse_ms: 17
+        default_pulse_ms: 15
         default_hold_power: 0.55
 
         

@@ -6,6 +6,7 @@ mode:
         - right_inlane_hit
     stop_events:
         - timer_spinner_timer_complete
+        - timer_spinner_timer_stopped
     priority: 300
 
 #############################################################
@@ -24,8 +25,10 @@ timers:
             - event: right_inlane_hit
               action: restart
             - event: spinner_left_spinner_hit
-              action: add
-              value: 2
+              action: pause
+              value: 0
+            - event: spinner_left_spinner_inactive
+              action: stop
             - event: mode_spinnertimer_started
               action: start
  

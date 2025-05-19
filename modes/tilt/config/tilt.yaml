@@ -11,49 +11,49 @@ tilt:
 
 
 
-show_player:
-    tilt_warning_1: 
-        P1_scoreFlash:
-            show_tokens:
-                txt: "DANGER "
-            key: tiltFlash
-            priority: 100000
-            speed: 3
-            loops: 3
+# show_player:
+#     tilt_warning_1: 
+#         P1_scoreFlash:
+#             show_tokens:
+#                 txt: "DANGER "
+#             key: tiltFlash
+#             priority: 100000
+#             speed: 3
+#             loops: 3
       
 
-    tilt_warning_2: 
-        P1_scoreFlash:
-            show_tokens:
-                txt: "DANGER "
-            key: tiltFlash
-            priority: 100000
-            speed: 3
-            loops: 3
-        P2_scoreFlash:
-            show_tokens:
-                txt: " DANGER"
-            key: tiltFlash
-            priority: 100000
-            speed: 3
-            loops: 3    
-    tilt:
-        P1_scoreFlash:
-            show_tokens:
-                txt: "TILT    "
-            key: tiltFlash
-            priority: 100000
-            speed: 3
+#     tilt_warning_2: 
+#         P1_scoreFlash:
+#             show_tokens:
+#                 txt: "DANGER "
+#             key: tiltFlash
+#             priority: 100000
+#             speed: 3
+#             loops: 3
+#         P2_scoreFlash:
+#             show_tokens:
+#                 txt: " DANGER"
+#             key: tiltFlash
+#             priority: 100000
+#             speed: 3
+#             loops: 3    
+#     tilt:
+#         P1_scoreFlash:
+#             show_tokens:
+#                 txt: "TILT    "
+#             key: tiltFlash
+#             priority: 100000
+#             speed: 3
           
-        P2_scoreFlash:
-            show_tokens:
-                txt: "    TILT"
-            key: tiltFlash
-            priority: 100000
-            speed: 3
+#         P2_scoreFlash:
+#             show_tokens:
+#                 txt: "    TILT"
+#             key: tiltFlash
+#             priority: 100000
+#             speed: 3
             
-    tilt_clear:
-        tiltFlash: stop
+#     tilt_clear:
+#         tiltFlash: stop
 
 light_player:
     tilt:

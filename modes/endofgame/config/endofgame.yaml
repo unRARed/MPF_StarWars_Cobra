@@ -39,18 +39,18 @@ show_player:
     mode_endofgame_started{players[0].score >= machine.score1_value or players[1].score >= machine.score1_value}:
         sh_knock3times:
             loops: 0
-    mode_endofgame_started:
-        P1_scoreFlash:
-            show_tokens:
-                txt: "{(players[0].score):0>2,d}"
-            priority: 10
-            speed: 2
-    mode_endofgame_started{game.num_players==2}:
-        P2_scoreFlash:
-            show_tokens:
-                txt: "{(players[1].score):0>2,d}"
-            priority: 10
-            speed: 2
+    # mode_endofgame_started:
+    #     P1_scoreFlash:
+    #         show_tokens:
+    #             txt: "{(players[0].score):0>2,d}"
+    #         priority: 10
+    #         speed: 2
+    # mode_endofgame_started{game.num_players==2}:
+    #     P2_scoreFlash:
+    #         show_tokens:
+    #             txt: "{(players[1].score):0>2,d}"
+    #         priority: 10
+    #         speed: 2
 
 ###############################################################################################
 #                                        SHOWS                                               #

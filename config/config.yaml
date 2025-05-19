@@ -246,14 +246,6 @@ show_player:
             key: goflash
             action: stop
 
-    ball_started:
-        bip_display:
-            show_tokens:
-                txt: "{(players[0].ball):>2,d}"
-            key: bipdisplay
-    
-    game_ending:
-        bipdisplay: stop
 
 light_player:
     mode_attract_started:
@@ -273,7 +265,7 @@ light_player:
         gi_pf: on
     game_started:
         l_bg_bip: on
-    game_ending:
+    game_will_end:
         l_bg_bip: off
 
 
