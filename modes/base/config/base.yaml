@@ -234,7 +234,7 @@ counters:
             - training_6_lit_hit
 
         starting_count: 0         # no free bonus here!
-        count_complete_value: 39  # all bonus lights lit!
+        count_complete_value: 29  # all bonus lights lit!
         direction: up
         persist_state: false
         disable_on_complete: true

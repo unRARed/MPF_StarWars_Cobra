@@ -16,24 +16,24 @@ shows:
     #       segment_displays:
     #         lowerseg:
     #             text: (txt)
-    # P1_scoreFlash:
-    #     - duration: 0.75
-    #       segment_displays:
-    #         upperseg:
-    #             text: (txt)
-    #     - duration: 0.5
-    #       segment_displays:
-    #         upperseg:
-    #             text: "        "
-    # P2_scoreFlash:
-    #     - duration: 0.75
-    #       segment_displays:
-    #         lowerseg:
-    #             text: (txt)
-    #     - duration: 0.5
-    #       segment_displays:
-    #         lowerseg:
-    #             text: "        "
+    P1_scoreFlash:
+        - duration: 0.75
+          segment_displays:
+            upperseg:
+                text: (txt)
+        - duration: 0.5
+          segment_displays:
+            upperseg:
+                text: "        "
+    P2_scoreFlash:
+        - duration: 0.75
+          segment_displays:
+            lowerseg:
+                text: (txt)
+        - duration: 0.5
+          segment_displays:
+            lowerseg:
+                text: "        "
 
     P1_altFlash:
         - duration: .75
@@ -92,11 +92,11 @@ shows:
                 text: (txt3)
                 priority: 1000
 
-    # bip_display:
-    #     - duration: -1
-    #       segment_displays:
-    #         bipseg:
-    #             text: (txt)
+    bip_display:
+        - duration: -1
+          segment_displays:
+            bipseg:
+                text: (txt)
 
     spinner_counter:
         - duration: -1

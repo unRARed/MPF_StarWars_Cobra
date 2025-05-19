@@ -68,10 +68,6 @@ segment_displays:
 
 segment_display_player:
   game_started:
-    bipseg:
-      text: "{(current_player.ball):>2,d}"
-      key: bipdisplay
-      priority: 10
     upperseg:
       text: "{(players[0].score):0>2,d}"
       key: p1score
@@ -83,11 +79,6 @@ segment_display_player:
       key: p2score    
       priority: 10
 
-  game_will_end:
-    bipseg:
-      key: bipdisplay
-      action: remove
-       
   mode_skill_shot_started{current_player.number==1}:
     upperseg:
       action: flash
@@ -120,6 +111,16 @@ segment_display_player:
 ########  SCORE DISPLAY SHOWS
 ###################################
 show_player:
+
+    ball_started:
+        bip_display:
+            show_tokens:
+                txt: "{current_player.ball:d}"
+            key: bipdisplay
+            priority: 10
+    
+    ball_will_end:
+        bipdisplay: stop
 
     mode_skill_shot_started{current_player.number==1}:
         P2_altFlash:
