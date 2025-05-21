@@ -35,9 +35,9 @@ counters:
         count_complete_value: 3
         direction: up
         restart_events: reset_missions
-        persist_state: true
-        disable_on_complete: true
-        reset_on_complete: false
+        persist_state: True
+        disable_on_complete: True
+        reset_on_complete: False
 
 
 #############################################################
@@ -62,16 +62,15 @@ event_player:
 
 light_player:
     logicblock_escape_count_updated{value==1}: 
-        l_escape_1: on
+        escape1: on
     logicblock_escape_count_updated{value==2}: 
-        l_escape_2: on
+        escape2: on
     logicblock_escape_count_updated{value==3}: 
-        l_escape_3: on
+        escape3: on
 
     reset_missions:
-        l_escape_1: off
-        l_escape_2: off
-        l_escape_3: off
+        escapelights: off
+
 
 show_player:
     left_orbit_hit:

@@ -11,6 +11,7 @@ config:
     - displays.yaml
     - servos.yaml
     - shows.yaml
+    
 
 hardware:
     platform: opp
@@ -51,6 +52,7 @@ modes:
     - high_score
     - alderaan
     - alderaan_mb
+    - shutdown_computer
 
        
 game:
@@ -79,7 +81,7 @@ named_colors:
     color_bg_sw: [255,220,220]      # bright red
     color_pf_gi: [255,228,206]      # 5000K
     color_pf_inserts: [255,209,163] # 4000K
-    color_tilt_gi: [139,0,0]        # dark red
+    color_tilt_gi: [64,0,0]        # dark red
 
 playfields:
     playfield:
@@ -91,7 +93,7 @@ ball_devices:
     bd_trough:
         ball_switches: s_trough_1, s_trough_2, s_trough_3, s_trough_4, s_jam
         eject_coil: c_trough
-        debug: true
+        debug: True
         jam_switch: s_jam
         eject_coil_jam_pulse: 100ms
         eject_targets: bd_plunger
@@ -116,7 +118,7 @@ ball_devices:
         eject_targets: playfield
         eject_coil: c_shooter
         eject_timeouts: 3s
-        mechanical_eject: true
+        mechanical_eject: True
 
 #
 extra_ball_groups:
@@ -265,7 +267,7 @@ light_player:
         gi_pf: on
     game_started:
         l_bg_bip: on
-    game_will_end:
+    ball_will_end:
         l_bg_bip: off
 
 

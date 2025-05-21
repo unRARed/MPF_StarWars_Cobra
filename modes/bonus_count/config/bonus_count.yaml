@@ -5,7 +5,7 @@ mode:
     priority: 500
     start_events: ball_will_end{device.counters.swbonus.value>0}        #### only start counting if you have bonus
     stop_events: logicblock_bonusxCountDown_complete                  #### end when the last bonus and bonusX is paid out
-    use_wait_queue: true
+    use_wait_queue: True
 
 queue_relay_player:                                                     #### tell ball_ending to wait until done counting bonus
     ball_ending:     
@@ -21,9 +21,9 @@ timers:
         start_value: device.counters.swbonus.value          #### start with bonus earned. swbonus is the counter I used
         end_value: 0                                        
         direction: down   
-        start_running: false                          
+        start_running: False                          
         tick_interval: 200ms                        
-        # debug: true
+        # debug: True
         control_events:
             - action: start                             #### start after queue_relay_player event posts
               event: start_bonus_count
@@ -41,9 +41,9 @@ counters:
         starting_count: device.counters.bonusx.value    #### start with earned bonusX
         count_complete_value: 0
         direction: down
-        persist_state: false
-        disable_on_complete: true
-        reset_on_complete: false
+        persist_state: False
+        disable_on_complete: True
+        reset_on_complete: False
 
 
 
@@ -51,10 +51,17 @@ counters:
 # PLAYERS!!   
 #############################################################################
 
-event_player:                                           #### do the scoring - this uses score_queues for chimes
-    player_bonus_count_bonusCountDown_tick{value!=0}:                #### could use just score: as well if don't need the queue
-        score_bonus_thou: 
+# event_player:                                           #### do the scoring - this uses score_queues for chimes
+#     player_bonus_count_bonusCountDown_tick{value!=0}:                #### could use just score: as well if don't need the queue
+#         score_bonus_thou: 
 
+variable_player:
+    player_bonus_count_bonusCountDown_tick{value!=0}:
+        score: 1000
+
+coil_player:
+    player_bonus_count_bonusCountDown_tick{value!=0}:
+        c_chime_3: pulse
 
 #############################################################################
 # LIGHT PLAYER:         have you tried turning the lights off and on again?

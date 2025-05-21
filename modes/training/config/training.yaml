@@ -82,7 +82,7 @@ shot_groups:
 
 shot_profiles:
   p_train:
-    advance_on_hit: false
+    advance_on_hit: False
     states:
       - name: unlit
         show: "off"
@@ -100,9 +100,9 @@ counters:
         starting_count: 0        
         count_complete_value: 6  
         direction: up
-        persist_state: true
-        reset_on_complete: false
-        disable_on_complete: true
+        persist_state: True
+        reset_on_complete: False
+        disable_on_complete: True
         restart_events: reset_missions
 
 
@@ -136,25 +136,21 @@ light_player:
         l_train_6: on
 
     mode_training_started{devices.counters.swtraining.value>=1}: 
-        l_train_1: on
+        train1: on
     mode_training_started{devices.counters.swtraining.value>=2}: 
-        l_train_2: on
+        train2: on
     mode_training_started{devices.counters.swtraining.value>=3}: 
-        l_train_3: on
+        train3: on
     mode_training_started{devices.counters.swtraining.value>=4}: 
-        l_train_4: on
+        train4: on
     mode_training_started{devices.counters.swtraining.value>=5}: 
-        l_train_5: on
+        train5: on
     mode_training_started{devices.counters.swtraining.value>=6}: 
-        l_train_6: on
+        train6: on
     
     reset_missions:
-        l_train_1: off
-        l_train_2: off
-        l_train_3: off
-        l_train_4: off
-        l_train_5: off
-        l_train_6: off
+        traininglights: off
+
 
 show_player:
     train_lit_hit:

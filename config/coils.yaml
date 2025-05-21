@@ -25,7 +25,7 @@ coils:
     c_left_sling:
         number: 1-0-7
         default_pulse_power: 0.5
-        default_pulse_ms: 15
+        default_pulse_ms: 13
     c_top_gate:
         number: 1-0-0
         default_pulse_ms: 30
@@ -40,18 +40,18 @@ coils:
         default_pulse_ms: 15
     c_shooter:
         number: 0-0-4
-        default_pulse_ms: 15
+        default_pulse_ms: 10
     c_left_flipper:
         number: 0-0-5
-        allow_enable: true
+        allow_enable: True
         default_pulse_power: 0.5
-        default_pulse_ms: 15
+        default_pulse_ms: 10
         default_hold_power: 0.5
     c_right_flipper:
         number: 0-0-6
-        allow_enable: true
+        allow_enable: True
         default_pulse_power: 0.5
-        default_pulse_ms: 15
+        default_pulse_ms: 10
         default_hold_power: 0.55
 
         

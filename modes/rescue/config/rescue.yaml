@@ -78,7 +78,7 @@ event_player:
 
 state_machines:
     rescuemb:
-        persist_state: true
+        persist_state: True
         starting_state: drop_1_flashing
 
         states:

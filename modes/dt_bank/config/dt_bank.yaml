@@ -75,6 +75,6 @@ shots:
 
 shot_profiles:
     p_block:
-        block: true   #DON'T SCORE WHEN RESTORING DROP STATE
+        block: True   #DON'T SCORE WHEN RESTORING DROP STATE
         states:
             - name: restore1

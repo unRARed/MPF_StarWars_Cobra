@@ -41,7 +41,7 @@ shots:
 ball_saves:
     skill_shot_bs:
         balls_to_save: -1
-        auto_launch: true
+        auto_launch: True
 
 #############################################################
 # SHOT PROFILES
@@ -49,8 +49,8 @@ ball_saves:
 
 shot_profiles:
     sp_skill_shot:
-        block: false   #CLEAR PLANS LIGHT
-        advance_on_hit: false
+        block: False   #CLEAR PLANS LIGHT
+        advance_on_hit: False
         states:
             - name: unlit
               show: off

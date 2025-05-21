@@ -4,9 +4,9 @@
 mode:
     priority: 500
     start_events: game_ending     
-    game_mode: false
+    game_mode: False
     stop_events: timer_endofgame_complete              
-    use_wait_queue: true
+    use_wait_queue: True
 
 #############################################################
 # TIMERS  

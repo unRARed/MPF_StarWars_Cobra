@@ -28,9 +28,9 @@ counters:
         starting_count: 0
         count_complete_value: 25
         direction: up
-        persist_state: true
-        reset_on_complete: false
-        disable_on_complete: true
+        persist_state: True
+        reset_on_complete: False
+        disable_on_complete: True
         restart_events: ball_started{device.counters.super_droid.completed}
 
 

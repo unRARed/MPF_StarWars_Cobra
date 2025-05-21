@@ -14,7 +14,7 @@ mode:
 
 state_machines:
     aldeeranmb:
-        persist_state: true
+        persist_state: True
         starting_state: start
 
         states:

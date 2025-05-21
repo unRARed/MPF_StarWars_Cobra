@@ -64,17 +64,17 @@ lights:
         type: grbw
         previous: l_spinner
         default_on_color: color_pf_inserts
-        tags: inserts
+        tags: inserts, escapelights, escape3
     l_escape_2:
         type: grbw
         previous: l_escape_3
         default_on_color: color_pf_inserts
-        tags: inserts
+        tags: inserts, escapelights, escape3, escape2
     l_escape_1:
         type: grbw
         previous: l_escape_2
         default_on_color: color_pf_inserts
-        tags: inserts
+        tags: inserts, escapelights, escape2, escape3, escape1
     l_pf_gi6:
         type: grbw
         previous: l_escape_1
@@ -209,12 +209,12 @@ lights:
         type: grbw
         previous: l_advance_6
         default_on_color: color_pf_inserts
-        tags: inserts
+        tags: inserts, traininglights, train6
     l_train_5:
         type: grbw
         previous: l_train_6
         default_on_color: color_pf_inserts
-        tags: inserts
+        tags: inserts, traininglights, train6, train5
     l_advance_4:
         type: grbw
         previous: l_train_5
@@ -224,22 +224,22 @@ lights:
         type: grbw
         previous: l_advance_4
         default_on_color: color_pf_inserts
-        tags: inserts
+        tags: inserts, traininglights, train6, train5, train4
     l_train_3:
         type: grbw
         previous: l_train_4
         default_on_color: color_pf_inserts
-        tags: inserts
+        tags: inserts, traininglights, train6, train5, train4, train3
     l_train_2:
         type: grbw
         previous: l_train_3
         default_on_color: color_pf_inserts
-        tags: inserts
+        tags: inserts, traininglights, train6, train5, train4, train3, train2
     l_train_1:
         type: grbw
         previous: l_train_2
         default_on_color: color_pf_inserts
-        tags: inserts
+        tags: inserts, traininglights, train6, train5, train4, train3, train2, train1
     l_bonus_5x:
         type: grbw
         previous: l_train_1
