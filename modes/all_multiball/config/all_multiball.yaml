@@ -77,6 +77,10 @@ state_machines:
                 events_when_started: open_bash
             starwars_lock_ready:
                 label: both locks enabled
+            sw_deathstar_mb_enabled:
+                label: ds locked droid enabled
+            sw_droid_mb_enabled:
+                label: droid locked ds enabled
             starwars_mb_enabled:
                 label: starwars multiball can be started
             droid_running:
@@ -128,19 +132,19 @@ state_machines:
               events: deathstar_lock_enabled{device.ball_devices.bd_deathstar.balls==0}
             
             - source: starwars_lock_ready
-              target: deathstar_mb_enabled
+              target: sw_deathstar_mb_enabled
               events: mode_all_multiball_started{device.ball_devices.bd_deathstar.balls==1 and device.ball_devices.bd_droid.balls==0}
 
             - source: starwars_lock_ready
-              target: deathstar_mb_enabled
+              target: sw_deathstar_mb_enabled
               events: multiball_lock_deathstar_full
             
             - source: starwars_lock_ready
-              target: droid_mb_enabled
+              target: sw_droid_mb_enabled
               events: mode_all_multiball_started{device.ball_devices.bd_deathstar.balls==0 and device.ball_devices.bd_droid.balls==1}
 
             - source: starwars_lock_ready
-              target: droid_mb_enabled
+              target: sw_droid_mb_enabled
               events: multiball_lock_droid_full
             
             - source: starwars_lock_ready
@@ -151,11 +155,11 @@ state_machines:
               target: droid_lock_ready
               events: mode_all_multiball_started{device.ball_devices.bd_droid.balls == 0 and device.multiball_locks.deathstar.enabled==False}
 
-            - source: droid_mb_enabled
+            - source: sw_droid_mb_enabled
               target: starwars_lock_ready
-              events: mode_all_multiball_started{device.ball_devices.bd_droid.balls == 0 and device.multiball_locks.deathstar.enabled==True and device.ball_devices.bd_deathstar.balls==0}
+              events: mode_all_multiball_started{device.ball_devices.bd_droid.balls == 0 and device.ball_devices.bd_deathstar.balls==0}
 
-            - source: droid_mb_enabled
+            - source: sw_droid_mb_enabled
               target: starwars_mb_enabled
               events: mode_all_multiball_started{device.ball_devices.bd_deathstar.balls==1 and device.ball_devices.bd_droid.balls==1}
 
@@ -167,11 +171,11 @@ state_machines:
               target: deathstar_lock_ready
               events: mode_all_multiball_started{device.ball_devices.bd_deathstar.balls == 0 and device.multiball_locks.droid.enabled==False}
 
-            - source: deathstar_mb_enabled
+            - source: sw_deathstar_mb_enabled
               target: starwars_lock_ready
-              events: mode_all_multiball_started{device.ball_devices.bd_deathstar.balls==0 and device.multiball_locks.droid.enabled==True and device.ball_devices.bd_droid.balls==0}
+              events: mode_all_multiball_started{device.ball_devices.bd_deathstar.balls==0 and device.ball_devices.bd_droid.balls==0}
             
-            - source: deathstar_mb_enabled
+            - source: sw_deathstar_mb_enabled
               target: starwars_mb_enabled
               events: mode_all_multiball_started{device.ball_devices.bd_deathstar.balls==1 and device.ball_devices.bd_droid.balls==1}
 
@@ -184,11 +188,11 @@ state_machines:
               events: mode_all_multiball_started{device.ball_devices.bd_droid.balls == 0 and device.ball_devices.bd_deathstar.balls == 0}  
 
             - source: starwars_mb_enabled
-              target: deathstar_mb_enabled
+              target: sw_deathstar_mb_enabled
               events: mode_all_multiball_started{device.ball_devices.bd_droid.balls == 0 and device.ball_devices.bd_deathstar.balls==1}  
 
             - source: starwars_mb_enabled
-              target: droid_mb_enabled
+              target: sw_droid_mb_enabled
               events: mode_all_multiball_started{device.ball_devices.bd_deathstar.balls == 0 and device.ball_devices.bd_droid.balls==1} 
 
             - source: droid_lock_ready
@@ -199,14 +203,22 @@ state_machines:
               target: deathstar_mb_enabled
               events: multiball_lock_deathstar_full
             
-            - source: droid_mb_enabled
+            - source: sw_droid_mb_enabled
               target: starwars_mb_enabled
               events: multiball_lock_deathstar_full
 
-            - source: deathstar_mb_enabled
+            - source: sw_deathstar_mb_enabled
               target: starwars_mb_enabled
               events: multiball_lock_droid_full
-
+            
+            - source: droid_mb_enabled
+              target: sw_droid_mb_enabled
+              events: deathstar_lock_enabled
+            
+            - source: deathstar_mb_enabled
+              target: sw_deathstar_mb_enabled
+              events: droid_lock_enabled
+            
             - source: droid_mb_enabled
               target: droid_running
               events: ds_target_hit
