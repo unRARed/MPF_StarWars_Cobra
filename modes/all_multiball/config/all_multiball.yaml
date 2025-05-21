@@ -16,7 +16,9 @@ multiball_locks:
             - droid_lock_enabled
             - mode_skill_shot_stopped{device.state_machines.multiballs.state=="droid_lock_ready" and device.ball_devices.bd_droid.balls == 0}
             - mode_skill_shot_stopped{device.state_machines.multiballs.state=="droid_mb_enabled" and device.ball_devices.bd_droid.balls == 0}
+            - mode_skill_shot_stopped{device.state_machines.multiballs.state=="sw_droid_mb_enabled" and device.ball_devices.bd_droid.balls == 0}
             - mode_skill_shot_stopped{device.state_machines.multiballs.state=="starwars_mb_enabled" and device.ball_devices.bd_droid.balls == 0}
+            - mode_skill_shot_stopped{device.state_machines.multiballs.state=="starwars_lock_ready" and device.ball_devices.bd_deathstar.balls == 0}
         disable_events: 
             - droid_lock_disabled
     deathstar:
@@ -27,7 +29,9 @@ multiball_locks:
             - deathstar_lock_enabled
             - mode_skill_shot_stopped{device.state_machines.multiballs.state=="deathstar_lock_ready" and device.ball_devices.bd_deathstar.balls == 0}
             - mode_skill_shot_stopped{device.state_machines.multiballs.state=="deathstar_mb_enabled" and device.ball_devices.bd_deathstar.balls == 0}
+            - mode_skill_shot_stopped{device.state_machines.multiballs.state=="sw_deathstar_mb_enabled" and device.ball_devices.bd_deathstar.balls == 0}
             - mode_skill_shot_stopped{device.state_machines.multiballs.state=="starwars_mb_enabled" and device.ball_devices.bd_deathstar.balls == 0}
+            - mode_skill_shot_stopped{device.state_machines.multiballs.state=="starwars_lock_ready" and device.ball_devices.bd_deathstar.balls == 0}
         disable_events: 
             - deathstar_lock_disabled
 

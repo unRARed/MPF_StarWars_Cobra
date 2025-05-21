@@ -248,6 +248,9 @@ show_player:
             key: goflash
             action: stop
 
+    shutdown:
+        attractsegshow: stop
+        attractlightshow: stop
 
 light_player:
     mode_attract_started:
@@ -269,7 +272,31 @@ light_player:
         l_bg_bip: on
     ball_will_end:
         l_bg_bip: off
+    shutdown:
+        inserts:
+            color: off
+            priority: 1000000
+        gi_pf:
+            color: off
+            priority: 1000000
+        gi_bg:
+            color: off
+            priority: 1000000
+        bg_lights:
+            color: off
+            priority: 1000000
 
+segment_display_player:
+  shutdown:
+    upperseg:
+      text: ""
+      priority: 1000000
+    lowerseg:
+      text: ""
+      priority: 1000000
+    bipseg:
+      text: ""
+      priority: 1000000
 
 #############################################################
 # SCORE QUEUE:  early SS chime scoring

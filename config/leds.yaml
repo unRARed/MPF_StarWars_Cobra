@@ -408,6 +408,7 @@ lights:
         type: grb
         number: 3-0-90
         default_on_color: color_bg_gi
+        tags: bg_lights
     l_bg_r2d2:
         type: grb
         previous: l_bg_match
@@ -432,31 +433,32 @@ lights:
         type: grb
         previous: l_bg_obiwan
         default_on_color: color_bg_gi
+        tags: bg_lights
     l_bg_sw0:
         type: grb
         previous: l_bg_tilt
         default_on_color: color_bg_sw
-        tags: bg_sw
+        tags: bg_sw, bg_lights
     l_bg_sw1:
         type: grb
         previous: l_bg_sw0
         default_on_color: color_bg_sw
-        tags: bg_sw
+        tags: bg_sw, bg_lights
     l_bg_sw2:
         type: grb
         previous: l_bg_sw1
         default_on_color: color_bg_sw
-        tags: bg_sw
+        tags: bg_sw, bg_lights
     l_bg_sw3:
         type: grb
         previous: l_bg_sw2
         default_on_color: color_bg_sw
-        tags: bg_sw
+        tags: bg_sw, bg_lights
     l_bg_sw4:
         type: grb
         previous: l_bg_sw3
         default_on_color: color_bg_sw
-        tags: bg_sw
+        tags: bg_sw, bg_lights
     l_bg_leia0:
         type: grb
         previous: l_bg_sw4
@@ -476,6 +478,7 @@ lights:
         type: grb
         previous: l_bg_leia2
         default_on_color: color_bg_gi
+        tags: bg_lights
     l_bg_chewie:
         type: grb
         previous: l_bg_gameover
@@ -505,9 +508,10 @@ lights:
         type: grb
         previous: l_bg_luke2
         default_on_color: color_bg_gi
-        tags: shootagain
+        tags: shootagain, bg_lights
     l_bg_bip:
         type: grb
         previous: l_bg_shootagain
         default_on_color: color_bg_gi
+        tags: bg_lights
 
