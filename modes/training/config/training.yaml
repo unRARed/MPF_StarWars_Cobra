@@ -40,7 +40,7 @@ shots:
         profile: p_train
         advance_events: 
             - mode_training_started{current_player.ball==1}
-            - reset_missions
+            - train_unlit_complete
         show_tokens:
             led: l_advance_5
     training_6:

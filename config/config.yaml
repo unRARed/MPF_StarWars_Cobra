@@ -52,7 +52,7 @@ modes:
     - high_score
     - alderaan
     - alderaan_mb
-    - shutdown_computer
+    # - shutdown_computer
 
        
 game:
@@ -227,6 +227,24 @@ show_player:
             key: exballflash
             action: stop
 
+    open_bash:
+        flash_color:
+            key: bashflash
+            priority: 1000
+            speed: 2
+            show_tokens:
+                led: dsflash
+                color: darkred
+
+    close_bash:
+        flash_color:
+            key: bashflash
+            action: stop
+    ball_ending:
+        flash_color:
+            key: bashflash
+            action: stop
+
     mode_attract_started:
         sw_lights0:
             loops: -1
@@ -270,7 +288,7 @@ light_player:
         gi_pf: on
     game_started:
         l_bg_bip: on
-    ball_will_end:
+    game_will_end:
         l_bg_bip: off
     shutdown:
         inserts:
@@ -285,6 +303,7 @@ light_player:
         bg_lights:
             color: off
             priority: 1000000
+
 
 segment_display_player:
   shutdown:

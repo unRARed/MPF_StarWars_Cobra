@@ -11,11 +11,6 @@ combo_switches:
     switches_2: s_start
     hold_time: 5s
     events_when_both: shutdown_host_computer
-  closempf_hold:
-    switches_1: s_right_flipper
-    switches_2: s_start
-    hold_time: 5s
-    events_when_both: shutdown_mpf
 
 show_player:
   shutdown_host_computer:
@@ -36,30 +31,10 @@ light_player:
     gi_bg:
       color: off
       priority: 1000000
-  shutdown_mpf:
-    inserts:
-      color: off
-      priority: 1000000
-    gi_pf:
-      color: off
-      priority: 1000000
-    gi_bg:
-      color: off
-      priority: 1000000
 
 
 segment_display_player:
   shutdown_host_computer:
-    upperseg:
-      text: ""
-      priority: 1000000
-    lowerseg:
-      text: ""
-      priority: 1000000
-    bipseg:
-      text: ""
-      priority: 1000000
-  shutdown_mpf:
     upperseg:
       text: ""
       priority: 1000000

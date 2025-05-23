@@ -44,20 +44,25 @@ lights:
         type: grbw
         previous: l_pf_gi3
         default_on_color: color_pf_gi
-        tags: gi_pf
+        tags: gi_pf, dsflash
     l_portal:
         type: grbw
         previous: l_pf_gi4
         default_on_color: color_pf_inserts
-        tags: inserts
+        tags: inserts, dsflash
     l_pf_gi5:
         type: grbw
         previous: l_portal
         default_on_color: color_pf_gi
+        tags: gi_pf, dsflash
+    l_pf_gi16:
+        type: grbw
+        previous: l_pf_gi5
+        default_on_color: color_pf_gi
         tags: gi_pf
     l_spinner:
         type: grbw
-        previous: l_pf_gi5
+        previous: l_pf_gi16
         default_on_color: color_pf_inserts
         tags: inserts
     l_escape_3:
@@ -383,11 +388,7 @@ lights:
 
 
     
-    # l_pf_gi16:
-    #     type: grbw
-    #     previous: l_pf_gi15
-    #     default_on_color: color_pf_gi
-    #     tags: gi_pf
+   
     # l_pf_gi17:
     #     type: grbw
     #     previous: l_pf_gi16
