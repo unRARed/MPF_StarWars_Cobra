@@ -288,7 +288,7 @@ light_player:
         gi_pf: on
     game_started:
         l_bg_bip: on
-    game_will_end:
+    game_ending:
         l_bg_bip: off
     shutdown:
         inserts:

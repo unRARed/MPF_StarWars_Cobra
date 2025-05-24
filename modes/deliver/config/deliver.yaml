@@ -57,11 +57,11 @@ shot_groups:
 
 event_player:
     plans_lit_hit:
-        score_2hund
+        - score_2hund
     plans_unlit_hit:
-        score_hund
+        - score_hund
     plans_lit_complete{device.multiballs.droid_mball.balls_added_live > 0}:      #super jackpot during Droid MB
-        super_jackpot:
+        - super_jackpot
 
 
 show_player:

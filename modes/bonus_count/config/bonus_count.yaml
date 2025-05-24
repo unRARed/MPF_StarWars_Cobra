@@ -51,16 +51,13 @@ counters:
 # PLAYERS!!   
 #############################################################################
 
-# event_player:                                           #### do the scoring - this uses score_queues for chimes
-#     player_bonus_count_bonusCountDown_tick{value!=0}:                #### could use just score: as well if don't need the queue
-#         score_bonus_thou: 
 
 variable_player:
-    player_bonus_count_bonusCountDown_tick{value!=0}:
+    player_bonus_count_bonusCountDown_tick{value!=device.counters.swbonus.value}:
         score: 1000
 
 coil_player:
-    player_bonus_count_bonusCountDown_tick{value!=0}:
+    player_bonus_count_bonusCountDown_tick{value!=device.counters.swbonus.value}:
         c_chime_3: pulse
 
 #############################################################################

@@ -49,28 +49,28 @@ shot_groups:
 
 event_player:
     drop_1_lit_hit:
-        score_2hund:
+        - score_2hund
     drop_2_lit_hit:
-        score_2hund:
+        - score_2hund
     drop_3_lit_hit:
-        score_2hund:
+        - score_2hund
     drop_4_lit_hit:
-        score_2hund:
+        - score_2hund
     drop_5_lit_hit:
-        score_2hund:
+        - score_2hund
     drop_1_unlit_hit:
-        score_hund:
+        - score_hund
     drop_2_unlit_hit:
-        score_hund:
+        - score_hund
     drop_3_unlit_hit:
-        score_hund:
+        - score_hund
     drop_4_unlit_hit:
-        score_hund:
+        - score_hund
     drop_5_unlit_hit:
-        score_hund:
+        - score_hund
 
     drop_target_bank_dt_bank_rescue_down{device.multiballs.leia_insta_mb.balls_added_live > 0}:      #super jackpot during LEIA MB
-        super_jackpot:
+        - super_jackpot
 
 #############################################################
 # STATE MACHINE   for sequential hit of targets

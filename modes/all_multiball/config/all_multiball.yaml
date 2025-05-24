@@ -234,6 +234,14 @@ state_machines:
             - source: starwars_mb_enabled
               target: starwars_running
               events: ds_target_hit
+            
+            - source: sw_droid_mb_enabled
+              target: droid_running
+              events: ds_target_hit
+
+            - source: sw_deathstar_mb_enabled
+              target: deathstar_running
+              events: ds_target_hit
 
             - source: droid_running
               target: start

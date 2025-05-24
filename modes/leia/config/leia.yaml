@@ -59,11 +59,11 @@ shot_groups:
 
 event_player:
     leia_unlit_hit:
-        score_2hund:
+        - score_2hund
     leia_lit_hit:
-        score_hund:
+        - score_hund
     leia_lit_complete{device.multiballs.rescue_insta_mb.balls_added_live > 0}:      #super jackpot during Rescue MB
-        super_jackpot:
+        - super_jackpot
 
 #############################################################
 # MULTIBALL the whole point of this mode

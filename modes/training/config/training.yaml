@@ -113,8 +113,8 @@ counters:
 event_player:
     train_lit_hit: score_2hund
     train_unlit_hit: score_hund
-    logicblock_swtraining_count_complete{device.multiballs.starwars_mball.balls_added_live > 0}:       #superjackpot during starwars multiball
-        super_jackpot:
+    logicblock_swtraining_count_complete{device.multiballs.starwars_mball.balls_added_live > 0}: super_jackpot      #superjackpot during starwars multiball
+        
 
 #############################################################
 # LIGHT PLAYER:  light it up on events

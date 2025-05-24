@@ -16,13 +16,13 @@ sequence_shots:
         switch_sequence: 
             - s_ds_loop
             - s_advance_6
-        sequence_timeout: 3s
+        sequence_timeout: 2s
 
     right_orbit:
         switch_sequence:
             - s_advance_6 
             - s_ds_loop 
-        sequence_timeout: 3s
+        sequence_timeout: 2s
 
 #############################################################
 # COUNTERS track left orbits for Escape mission
@@ -46,15 +46,15 @@ counters:
 
 event_player:
     left_orbit_hit{device.multiballs.leia_insta_mb.balls_added_live == 0 and device.multiballs.rescue_insta_mb.balls_added_live == 0 and device.multiballs.deathstar_mball.balls_added_live == 0 and device.multiballs.starwars_mball.balls_added_live == 0}:
-        score_thou: 
+        - score_thou
     right_orbit_hit{device.multiballs.greedo_insta_mb.balls_added_live == 0 and device.multiballs.droid_mball.balls_added_live == 0 and device.multiballs.starwars_mball.balls_added_live == 0}:
-        score_thou: 
+        - score_thou 
     left_orbit_hit{device.multiballs.leia_insta_mb.balls_added_live > 0 or device.multiballs.rescue_insta_mb.balls_added_live > 0 or device.multiballs.deathstar_mball.balls_added_live > 0 or device.multiballs.starwars_mball.balls_added_live > 0}:      #jackpot during LEIA, Rescue, deathstar or starwars MB
-        jackpot:
+        - jackpot
     right_orbit_hit{device.multiballs.greedo_insta_mb.balls_added_live > 0 or device.multiballs.droid_mball.balls_added_live > 0 or device.multiballs.starwars_mball.balls_added_live > 0}:        #jackpot during droid, starwars or greedo MB
-        jackpot:
+        - jackpot
     logicblock_escape_count_complete{device.multiballs.deathstar_mball.balls_added_live > 0}:       #superjackpot during deathstar multiball
-        super_jackpot:
+        - super_jackpot
 
 #############################################################
 # PLAYERS:  play shows, lights, coils on events
