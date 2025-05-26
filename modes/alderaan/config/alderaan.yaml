@@ -30,9 +30,6 @@ state_machines:
             escape_complete:
                 label: third step to alderaan
             
-            deliver_complete:
-                label: start alderaan
-
             success:
                 label: completed in order
                 events_when_started: start_alderaan_mb, close_bash, close_ds
@@ -55,7 +52,7 @@ state_machines:
               events: logicblock_escape_count_complete
 
             - source: escape_complete
-              target: deliver_complete
+              target: success
               events: plans_unlit_complete
             
             - source: start

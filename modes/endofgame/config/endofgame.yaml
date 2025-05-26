@@ -14,7 +14,7 @@ mode:
 
 timers:
     endofgame:                   
-        start_value: 5          
+        start_value: 6          
         end_value: 0                                        
         direction: down                             
         tick_interval: 1s                        
@@ -33,24 +33,13 @@ event_player:
 #############################################################
 
 show_player:
-    timer_endofgame_tick{ticks == 3}:
+    timer_endofgame_tick{ticks == 5}:
         deathmarch:
             loops: 0
-    mode_endofgame_started{players[0].score >= machine.score1_value or players[1].score >= machine.score1_value}:
+    timer_endofgame_tick{ticks == 1 and (players[0].score >= machine.score1_value or players[1].score >= machine.score1_value)}:
         sh_knock3times:
             loops: 0
-    # mode_endofgame_started:
-    #     P1_scoreFlash:
-    #         show_tokens:
-    #             txt: "{(players[0].score):0>2,d}"
-    #         priority: 10
-    #         speed: 2
-    # mode_endofgame_started{game.num_players==2}:
-    #     P2_scoreFlash:
-    #         show_tokens:
-    #             txt: "{(players[1].score):0>2,d}"
-    #         priority: 10
-    #         speed: 2
+
 
 ###############################################################################################
 #                                        SHOWS                                               #

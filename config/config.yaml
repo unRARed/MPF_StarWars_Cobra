@@ -52,7 +52,7 @@ modes:
     - high_score
     - alderaan
     - alderaan_mb
-    # - shutdown_computer
+    - shutdown_computer
 
        
 game:
@@ -75,18 +75,24 @@ light_settings:
     color_correction_profiles:
         NeoSeg_white:
             whitepoint: [.45, .45, .45]
+        ccp_dimmerinserts:
+            whitepoint: [.75, .75, .75]
+
 
 named_colors:
     color_bg_gi: [255,219,186]      # 4500K
     color_bg_sw: [255,220,220]      # bright red
     color_pf_gi: [255,228,206]      # 5000K
     color_pf_inserts: [255,209,163] # 4000K
-    color_tilt_gi: [64,0,0]        # dark red
+    color_tilt_gi: [64,0,0]         # very dark red
+    color_bash_flash: [255,0,0]     # red
 
 playfields:
     playfield:
         default_source_device: bd_plunger
         tags: default
+        enable_ball_search: True
+        ball_search_timeout: 15s
 
 #
 ball_devices:
@@ -102,16 +108,19 @@ ball_devices:
         confirm_eject_type: switch
         eject_timeouts: 500ms
         tags: drain, home, trough
+        ball_search_order: 0
 
     bd_deathstar:
         eject_coil: c_ds_lock
         ball_switches: s_ds_lock
         eject_timeouts: 1s
+        ball_search_order: 0
 
     bd_droid:
         eject_coil: c_droid_lock
         ball_switches: s_droid_lock
         eject_timeouts: 500ms
+        ball_search_order: 0
     
     bd_plunger:
         ball_switches: s_shooter
@@ -119,6 +128,7 @@ ball_devices:
         eject_coil: c_shooter
         eject_timeouts: 3s
         mechanical_eject: True
+        ball_search_order: 0
 
 #
 extra_ball_groups:
@@ -131,22 +141,27 @@ drop_targets:
         switch: s_rescue_5
         knockdown_coil: c_rescue_5
         knockdown_events: knock_5
+        ball_search_order: 0
     dt_4:
         switch: s_rescue_4
         knockdown_coil: c_rescue_4
         knockdown_events: knock_4
+        ball_search_order: 0
     dt_3:
         switch: s_rescue_3
         knockdown_coil: c_rescue_3
         knockdown_events: knock_3
+        ball_search_order: 0
     dt_2:
         switch: s_rescue_2
         knockdown_coil: c_rescue_2
         knockdown_events: knock_2
+        ball_search_order: 0
     dt_1:
         switch: s_rescue_1
         knockdown_coil: c_rescue_1
         knockdown_events: knock_1
+        ball_search_order: 0
 
     dt_greedo:
         switch: s_greedo
@@ -154,6 +169,7 @@ drop_targets:
         knockdown_coil: c_greedo_down
         reset_events: left_inlane_hit
         knockdown_events: timer_greedo_timer_stopped, ball_starting
+        ball_search_order: 0
  
 drop_target_banks:
     dt_bank_rescue:
@@ -162,6 +178,7 @@ drop_target_banks:
         reset_on_complete: 2s
         reset_events:
             - ball_starting{game.num_players>1 or current_player.ball == 1} 
+            - reset_missions
             
 #
 flippers:
@@ -185,8 +202,9 @@ diverters:
         enable_events: ball_starting
         activate_events: 
             - right_loop_hit{device.achievements.deliver.state == "completed" and device.servos.servo_ds.position == 0.44}
-            - s_shooter_inactive
+            - s_shooter_inactive{device.servos.servo_ds.position == 0.44}
         activation_time: 2sec
+        deactivate_events: open_ds
 
 
 timed_switches:
@@ -221,6 +239,7 @@ show_player:
             key: exballflash
             show_tokens:
                 led: shootagain
+            speed: 2
 
     mode_skill_shot_stopped:
         flash:
@@ -234,7 +253,7 @@ show_player:
             speed: 2
             show_tokens:
                 led: dsflash
-                color: darkred
+                color: color_bash_flash
 
     close_bash:
         flash_color:
@@ -260,6 +279,7 @@ show_player:
             key: goflash
             show_tokens: 
                 led: l_bg_gameover
+            speed: 1.5
     
     mode_attract_stopped:
         flash:
@@ -288,7 +308,7 @@ light_player:
         gi_pf: on
     game_started:
         l_bg_bip: on
-    game_ending:
+    game_will_end:
         l_bg_bip: off
     shutdown:
         inserts:

@@ -3,7 +3,7 @@
 
 mode:
     priority: 500
-    start_events: ball_will_end{device.counters.swbonus.value>0}        #### only start counting if you have bonus
+    start_events: ball_will_end{device.counters.swbonus.value>0 and not tilt}        #### only start counting if you have bonus and have not tilted
     stop_events: logicblock_bonusxCountDown_complete                  #### end when the last bonus and bonusX is paid out
     use_wait_queue: True
 

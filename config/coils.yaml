@@ -128,16 +128,19 @@ coils:
             - award_skill
             - jackpot
             - super_jackpot
+            - ds_target_hit
         disable_events: shutdown
 
 autofire_coils:
   slingshot:
     coil: c_left_sling
     switch: s_left_sling
+    ball_search_order: 0
   left_pop:
     coil: c_pop_1
     switch: s_pop_1
   right_pop:
     coil: c_pop_2
     switch: s_pop_2
+
 

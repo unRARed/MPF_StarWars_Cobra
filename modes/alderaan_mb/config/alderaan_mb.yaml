@@ -3,7 +3,7 @@
 
 mode:
     start_events: start_alderaan_mb
-    stop_events: multiball_alderaan_insta_mb_ended
+    stop_events: multiball_alderaan_mball_ended
        
     priority: 2000
 
@@ -12,8 +12,8 @@ mode:
 #############################################################  
 
 multiballs:
-    alderaan_insta_mb:
-        ball_count: 2
+    alderaan_mball:
+        ball_count: 1
         ball_count_type: add
         shoot_again: 10s
         start_events: mode_alderaan_mb_started
@@ -23,14 +23,23 @@ multiballs:
 #############################################################
 
 show_player:
-    multiball_alderaan_insta_mb_started:
+    multiball_alderaan_mball_started:
         flash:
             key: alderaan
             speed: 4
             show_tokens: 
                 led: shootagain
-    multiball_alderaan_insta_mb_shoot_again_ended:
+
+    multiball_alderaan_mball_shoot_again_ended:
         flash:
             key: alderaan
             action: stop
 
+    mode_alderaan_mb_started:
+        flash:
+            key: alderaanflash
+            speed: 4
+            show_tokens: 
+                led: alderaanlights        
+    multiball_alderaan_mball_ended:
+        alderaanflash: stop

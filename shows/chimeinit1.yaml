@@ -1,31 +1,31 @@
 #show_version=6
-- time: 20ms 
-  coils:
-    c_chime_2: pulse
-- time: 400ms
-  coils:
-    c_chime_2: pulse
-- time: 680ms
-  coils:
-    c_chime_3: pulse
-- time: 810ms
-  coils:
-    c_chime_1: pulse
-- time: 990ms
-  coils:
-    c_chime_3: pulse
-- time: 1130ms
-  coils:
-    c_chime_1: pulse
-- time: 1260ms
+- time: 1020ms 
   coils:
     c_chime_2: pulse
 - time: 1400ms
   coils:
+    c_chime_2: pulse
+- time: 1680ms
+  coils:
     c_chime_3: pulse
-- time: 1650ms
+- time: 1810ms
   coils:
     c_chime_1: pulse
-- time: 1780ms
+- time: 1990ms
+  coils:
+    c_chime_3: pulse
+- time: 2130ms
+  coils:
+    c_chime_1: pulse
+- time: 2260ms
+  coils:
+    c_chime_2: pulse
+- time: 2400ms
+  coils:
+    c_chime_3: pulse
+- time: 2650ms
+  coils:
+    c_chime_1: pulse
+- time: 2780ms
   coils:
     c_chime_3: pulse

@@ -10,37 +10,39 @@ combo_switches:
     switches_1: s_left_flipper
     switches_2: s_start
     hold_time: 5s
-    events_when_both: shutdown_host_computer
+    events_when_both: 
+      shutdown
+      shutdown_host_computer
 
-show_player:
-  shutdown_host_computer:
-    attractsegshow: stop
-    attractlightshow: stop
-  shutdown_mpf:
-    attractsegshow: stop
-    attractlightshow: stop
+# show_player:
+#   shutdown_host_computer:
+#     attractsegshow: stop
+#     attractlightshow: stop
+#   shutdown_mpf:
+#     attractsegshow: stop
+#     attractlightshow: stop
 
-light_player:
-  shutdown_host_computer:
-    inserts:
-      color: off
-      priority: 1000000
-    gi_pf:
-      color: off
-      priority: 1000000
-    gi_bg:
-      color: off
-      priority: 1000000
+# light_player:
+#   shutdown_host_computer:
+#     inserts:
+#       color: off
+#       priority: 1000000
+#     gi_pf:
+#       color: off
+#       priority: 1000000
+#     gi_bg:
+#       color: off
+#       priority: 1000000
 
 
-segment_display_player:
-  shutdown_host_computer:
-    upperseg:
-      text: ""
-      priority: 1000000
-    lowerseg:
-      text: ""
-      priority: 1000000
-    bipseg:
-      text: ""
-      priority: 1000000
+# segment_display_player:
+#   shutdown_host_computer:
+#     upperseg:
+#       text: ""
+#       priority: 1000000
+#     lowerseg:
+#       text: ""
+#       priority: 1000000
+#     bipseg:
+#       text: ""
+#       priority: 1000000

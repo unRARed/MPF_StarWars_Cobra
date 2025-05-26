@@ -119,7 +119,7 @@ show_player:
                 txt: "{(players[0].ball):>2,d}"
             priority: 10
 
-    ball_will_end:
+    game_will_end:
         bipdisplay: stop
 
     mode_skill_shot_started{current_player.number==1}:

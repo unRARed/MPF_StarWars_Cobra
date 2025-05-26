@@ -67,7 +67,7 @@ shot_groups:
         rotate_events:
             - dingwalls_hit
             - left_sling_hit
-            - train_lit_hit
+            - train_hit
         enable_events:
             - ball_started
         disable_events:
@@ -123,17 +123,17 @@ event_player:
 
 light_player:
     logicblock_swtraining_updated{value==1}: 
-        l_train_1: on
+        train1: on
     logicblock_swtraining_updated{value==2}: 
-        l_train_2: on
+        train2: on
     logicblock_swtraining_updated{value==3}: 
-        l_train_3: on
+        train3: on
     logicblock_swtraining_updated{value==4}: 
-        l_train_4: on
+        train4: on
     logicblock_swtraining_updated{value==5}: 
-        l_train_5: on
+        train5: on
     logicblock_swtraining_updated{value==6}: 
-        l_train_6: on
+        train6: on
 
     mode_training_started{devices.counters.swtraining.value>=1}: 
         train1: on

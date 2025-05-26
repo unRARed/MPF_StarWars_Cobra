@@ -11,6 +11,9 @@ servos:
     reset_position: 0.15
     reset_events: ball_ending, machine_reset_phase_3, game_starting
     number: 3-0-8 
+    include_in_ball_search: True
+    ball_search_min: 0.6375
+    ball_search_max: 0.15
 
   servo_ds:           #####servo controlling death star lock diverter
     servo_min: 0.196
@@ -22,17 +25,26 @@ servos:
     reset_position: 0.44
     reset_events: ball_will_end, machine_reset_phase_3, game_starting
     number: 3-0-9 
+    include_in_ball_search: True
+    ball_search_min: 0.44
+    ball_search_max: 0.3
 
 event_player:
 
   ball_started{(device.state_machines.multiballs.state=="sw_droid_mb_enabled" or device.state_machines.multiballs.state=="droid_mb_enabled") and device.ball_devices.bd_droid.balls == 1}:
     open_bash
-
   ball_started{(device.state_machines.multiballs.state=="sw_deathstar_mb_enabled" or device.state_machines.multiballs.state=="deathstar_mb_enabled") and device.ball_devices.bd_deathstar.balls == 1}:
     open_bash
-
   ball_started{device.state_machines.multiballs.state=="starwars_mb_enabled" and (device.ball_devices.bd_deathstar.balls == 1 or device.ball_devices.bd_droid.balls == 1)}:
     open_bash
+
+  mode_alderaan_mb_stopped{(device.state_machines.multiballs.state=="sw_droid_mb_enabled" or device.state_machines.multiballs.state=="droid_mb_enabled") and device.ball_devices.bd_droid.balls == 1}:
+    open_bash
+  mode_alderaan_mb_stopped{(device.state_machines.multiballs.state=="sw_deathstar_mb_enabled" or device.state_machines.multiballs.state=="deathstar_mb_enabled") and device.ball_devices.bd_deathstar.balls == 1}:
+    open_bash
+  mode_alderaan_mb_stopped{device.state_machines.multiballs.state=="starwars_mb_enabled" and (device.ball_devices.bd_deathstar.balls == 1 or device.ball_devices.bd_droid.balls == 1)}:
+    open_bash
+
 
   balldevice_bd_deathstar_ejecting_ball:
     open_ds
@@ -42,12 +54,26 @@ event_player:
     open_ds
   mode_skill_shot_stopped{device.state_machines.multiballs.state=="starwars_mb_enabled" and device.ball_devices.bd_deathstar.balls == 0}:
     open_ds
-  
+ 
   mode_skill_shot_stopped{device.state_machines.multiballs.state=="starwars_lock_ready" and device.ball_devices.bd_deathstar.balls == 0}:
     open_ds
   mode_skill_shot_stopped{device.state_machines.multiballs.state=="sw_deathstar_mb_enabled" and device.ball_devices.bd_deathstar.balls == 0}:
     open_ds
   mode_skill_shot_stopped{device.state_machines.multiballs.state=="sw_droid_mb_enabled" and device.ball_devices.bd_deathstar.balls == 0}:
+    open_ds
+
+  mode_alderaan_mb_stopped{device.state_machines.multiballs.state=="deathstar_lock_ready" and device.ball_devices.bd_deathstar.balls == 0}:
+    open_ds
+  mode_alderaan_mb_stopped{device.state_machines.multiballs.state=="deathstar_mb_enabled" and device.ball_devices.bd_deathstar.balls == 0}:
+    open_ds
+  mode_alderaan_mb_stopped{device.state_machines.multiballs.state=="starwars_mb_enabled" and device.ball_devices.bd_deathstar.balls == 0}:
+    open_ds
+ 
+  mode_alderaan_mb_stopped{device.state_machines.multiballs.state=="starwars_lock_ready" and device.ball_devices.bd_deathstar.balls == 0}:
+    open_ds
+  mode_alderaan_mb_stopped{device.state_machines.multiballs.state=="sw_deathstar_mb_enabled" and device.ball_devices.bd_deathstar.balls == 0}:
+    open_ds
+  mode_alderaan_mb_stopped{device.state_machines.multiballs.state=="sw_droid_mb_enabled" and device.ball_devices.bd_deathstar.balls == 0}:
     open_ds
 
   deathstar_lock_enabled{device.ball_devices.bd_deathstar.balls == 0}:

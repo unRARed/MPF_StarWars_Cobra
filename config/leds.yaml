@@ -9,7 +9,7 @@ lights:
         type: grbw
         start_channel: 0-0-0
         default_on_color: color_pf_inserts
-        tags: inserts
+        tags: inserts, alderaanlights
     l_pf_gi1:
         type: grbw
         previous: l_plans_3
@@ -24,7 +24,7 @@ lights:
         type: grbw
         previous: l_pf_gi15
         default_on_color: color_pf_inserts
-        tags: inserts
+        tags: inserts, alderaanlights
     l_pf_gi2:
         type: grbw
         previous: l_plans_2
@@ -34,7 +34,7 @@ lights:
         type: grbw
         previous: l_pf_gi2
         default_on_color: color_pf_inserts
-        tags: inserts
+        tags: inserts, alderaanlights
     l_pf_gi3:
         type: grbw
         previous: l_plans_1
@@ -64,7 +64,7 @@ lights:
         type: grbw
         previous: l_pf_gi16
         default_on_color: color_pf_inserts
-        tags: inserts
+        tags: inserts, alderaanlights
     l_escape_3:
         type: grbw
         previous: l_spinner
@@ -94,22 +94,22 @@ lights:
         type: grbw
         previous: l_pf_gi7
         default_on_color: color_pf_gi
-        tags: inserts
+        tags: inserts, alderaanlights
     l_leia_3:
         type: grbw
         previous: l_leia_4
         default_on_color: color_pf_gi
-        tags: inserts
+        tags: inserts, alderaanlights
     l_leia_2:
         type: grbw
         previous: l_leia_3
         default_on_color: color_pf_gi
-        tags: inserts
+        tags: inserts, alderaanlights
     l_leia_1:
         type: grbw
         previous: l_leia_2
         default_on_color: color_pf_gi
-        tags: inserts
+        tags: inserts, alderaanlights
     l_pf_gi8:
         type: grbw
         previous: l_leia_1
@@ -119,27 +119,32 @@ lights:
         type: grbw
         previous: l_pf_gi8
         default_on_color: color_pf_inserts
-        tags: inserts
+        color_correction_profile: ccp_dimmerinserts
+        tags: inserts, alderaanlights
     l_rescue_4:
         type: grbw
         previous: l_rescue_5
         default_on_color: color_pf_inserts
-        tags: inserts
+        color_correction_profile: ccp_dimmerinserts
+        tags: inserts, alderaanlights
     l_rescue_3:
         type: grbw
         previous: l_rescue_4
         default_on_color: color_pf_inserts
-        tags: inserts
+        color_correction_profile: ccp_dimmerinserts
+        tags: inserts, alderaanlights
     l_rescue_2:
         type: grbw
         previous: l_rescue_3
         default_on_color: color_pf_inserts
-        tags: inserts
+        color_correction_profile: ccp_dimmerinserts
+        tags: inserts, alderaanlights
     l_rescue_1:
         type: grbw
         previous: l_rescue_2
         default_on_color: color_pf_inserts
-        tags: inserts
+        color_correction_profile: ccp_dimmerinserts
+        tags: inserts, alderaanlights
     l_greedo_1:
         type: grbw
         previous: l_rescue_1
@@ -149,17 +154,17 @@ lights:
         type: grbw
         previous: l_greedo_1
         default_on_color: color_pf_inserts
-        tags: inserts
+        tags: inserts, advancelights, alderaanlights
     l_advance_2:
         type: grbw
         previous: l_advance_1
         default_on_color: color_pf_inserts
-        tags: inserts
+        tags: inserts, dsflash, advancelights, alderaanlights
     l_advance_3:
         type: grbw
         previous: l_advance_2
         default_on_color: color_pf_inserts
-        tags: inserts
+        tags: inserts, advancelights, alderaanlights
     l_shoot_first:
         type: grbw
         previous: l_advance_3
@@ -179,12 +184,12 @@ lights:
         type: grbw
         previous: l_greedo_3
         default_on_color: color_pf_inserts
-        tags: gi_pf
+        tags: gi_pf, alderaanlights
     l_rebal_pop:
         type: grbw
         previous: l_droid_pop
         default_on_color: color_pf_inserts
-        tags: gi_pf
+        tags: gi_pf, alderaanlights
     l_pf_gi9:
         type: grbw
         previous: l_rebal_pop
@@ -199,17 +204,17 @@ lights:
         type: grbw
         previous: l_pf_gi10
         default_on_color: color_pf_inserts
-        tags: inserts
+        tags: inserts, alderaanlights
     l_advance_5:
         type: grbw
         previous: l_droid_lock
         default_on_color: color_pf_inserts
-        tags: inserts
+        tags: inserts, advancelights, alderaanlights
     l_advance_6:
         type: grbw
         previous: l_advance_5
         default_on_color: color_pf_inserts
-        tags: inserts
+        tags: inserts, advancelights, alderaanlights
     l_train_6:
         type: grbw
         previous: l_advance_6
@@ -219,31 +224,37 @@ lights:
         type: grbw
         previous: l_train_6
         default_on_color: color_pf_inserts
+        color_correction_profile: ccp_dimmerinserts
         tags: inserts, traininglights, train6, train5
     l_advance_4:
         type: grbw
         previous: l_train_5
         default_on_color: color_pf_inserts
-        tags: inserts
+        color_correction_profile: ccp_dimmerinserts
+        tags: inserts, advancelights, alderaanlights
     l_train_4:
         type: grbw
         previous: l_advance_4
         default_on_color: color_pf_inserts
+        color_correction_profile: ccp_dimmerinserts
         tags: inserts, traininglights, train6, train5, train4
     l_train_3:
         type: grbw
         previous: l_train_4
         default_on_color: color_pf_inserts
+        color_correction_profile: ccp_dimmerinserts
         tags: inserts, traininglights, train6, train5, train4, train3
     l_train_2:
         type: grbw
         previous: l_train_3
         default_on_color: color_pf_inserts
+        color_correction_profile: ccp_dimmerinserts
         tags: inserts, traininglights, train6, train5, train4, train3, train2
     l_train_1:
         type: grbw
         previous: l_train_2
         default_on_color: color_pf_inserts
+        color_correction_profile: ccp_dimmerinserts
         tags: inserts, traininglights, train6, train5, train4, train3, train2, train1
     l_bonus_5x:
         type: grbw
@@ -259,12 +270,12 @@ lights:
         type: grbw
         previous: l_pf_gi11
         default_on_color: color_pf_inserts
-        tags: inserts
+        tags: inserts, alderaanlights
     l_l_outlane:
         type: grbw
         previous: l_l_inlane
         default_on_color: color_pf_inserts
-        tags: inserts
+        tags: inserts, alderaanlights
     l_pf_gi12:
         type: grbw
         previous: l_l_outlane
@@ -374,12 +385,12 @@ lights:
         type: grbw
         previous: l_pf_gi13
         default_on_color: color_pf_inserts
-        tags: inserts
+        tags: inserts, alderaanlights
     l_r_outlane:
         type: grbw
         previous: l_r_inlane
         default_on_color: color_pf_inserts
-        tags: inserts
+        tags: inserts, alderaanlights
     l_pf_gi14:
         type: grbw
         previous: l_r_outlane

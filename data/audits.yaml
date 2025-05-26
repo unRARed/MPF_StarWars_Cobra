@@ -1,46 +1,42 @@
 events:
   game_ended: 9
-  game_started: 66
+  game_started: 68
 missing_switches:
-  s_advance_1: 7
-  s_advance_2: 7
-  s_advance_3: 7
-  s_advance_4: 2
-  s_advance_5: 2
-  s_advance_6: 2
-  s_dingwalls: 3
-  s_droid_lock: 4
-  s_ds_lock: 5
-  s_ds_loop: 6
-  s_ds_target: 5
-  s_jam: 64
-  s_l_inlane: 26
-  s_l_outlane: 64
-  s_left_flipper: 39
-  s_left_sling: 64
-  s_leia_1: 64
-  s_leia_2: 64
-  s_leia_3: 64
-  s_leia_4: 51
-  s_plans_2: 1
-  s_plans_3: 1
-  s_pop_1: 37
-  s_pop_2: 56
-  s_r_inlane: 18
-  s_r_outlane: 23
-  s_rescue_1: 1
-  s_rescue_2: 1
-  s_rescue_3: 1
-  s_rescue_4: 1
-  s_rescue_5: 1
-  s_right_flipper: 51
-  s_spinner: 3
-  s_start: 11
-  s_tilt_bob: 34
-  s_trough_1: 1
-  s_trough_2: 7
-  s_trough_3: 51
-  s_trough_4: 51
+  s_advance_1: 9
+  s_advance_2: 9
+  s_advance_3: 9
+  s_advance_4: 4
+  s_advance_5: 4
+  s_advance_6: 4
+  s_dingwalls: 5
+  s_droid_lock: 6
+  s_ds_lock: 7
+  s_ds_loop: 8
+  s_ds_target: 7
+  s_jam: 66
+  s_l_inlane: 28
+  s_l_outlane: 66
+  s_left_flipper: 41
+  s_left_sling: 66
+  s_leia_1: 66
+  s_leia_2: 66
+  s_leia_3: 66
+  s_leia_4: 53
+  s_pop_1: 39
+  s_pop_2: 58
+  s_r_inlane: 20
+  s_r_outlane: 25
+  s_rescue_1: 3
+  s_rescue_2: 3
+  s_rescue_3: 3
+  s_rescue_4: 3
+  s_rescue_5: 3
+  s_right_flipper: 53
+  s_spinner: 5
+  s_start: 13
+  s_trough_2: 9
+  s_trough_3: 53
+  s_trough_4: 53
 player:
   score:
     average: 39486
@@ -74,9 +70,9 @@ shots:
   leia_2: 69
   leia_3: 78
   leia_4: 51
-  plans_1: 417
-  plans_2: 439
-  plans_3: 467
+  plans_1: 418
+  plans_2: 440
+  plans_3: 468
   pop_1: 652
   pop_2: 526
   r_drop_1: 5
@@ -93,7 +89,7 @@ shots:
   skill_m: 16
   skill_r: 6
   skill_shot_l: 123
-  skill_shot_m: 227
+  skill_shot_m: 228
   skill_shot_r: 203
   training_1: 299
   training_2: 378
@@ -113,7 +109,7 @@ switches:
   s_ds_lock: 96
   s_ds_loop: 481
   s_ds_target: 134
-  s_greedo: 628
+  s_greedo: 630
   s_jam: 0
   s_l_inlane: 409
   s_l_outlane: 95
@@ -123,9 +119,9 @@ switches:
   s_leia_2: 71
   s_leia_3: 79
   s_leia_4: 52
-  s_plans_1: 515
-  s_plans_2: 574
-  s_plans_3: 533
+  s_plans_1: 516
+  s_plans_2: 575
+  s_plans_3: 534
   s_pop_1: 657
   s_pop_2: 535
   s_r_inlane: 184
@@ -136,11 +132,11 @@ switches:
   s_rescue_4: 259
   s_rescue_5: 261
   s_right_flipper: 2366
-  s_shooter: 2104
+  s_shooter: 2110
   s_spinner: 4059
   s_start: 53
-  s_tilt_bob: 56
-  s_trough_1: 635
+  s_tilt_bob: 59
+  s_trough_1: 636
   s_trough_2: 374
   s_trough_3: 273
   s_trough_4: 201
