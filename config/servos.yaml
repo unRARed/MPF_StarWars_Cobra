@@ -7,13 +7,13 @@ servos:
     speed_limit: 160
     positions:          ##### percentages along range of 0.196(500µs=0) to 0.98(2500µs=1)
       0.6375: open_bash     ## 800µs  I believe open==down
-      0.15: close_bash   ## 1775µs  and close==up, but I may be wrong :)
-    reset_position: 0.15
+      0.18: close_bash   ## 1775µs  and close==up, but I may be wrong :)
+    reset_position: 0.18
     reset_events: ball_ending, machine_reset_phase_3, game_starting
     number: 3-0-8 
     include_in_ball_search: True
     ball_search_min: 0.6375
-    ball_search_max: 0.15
+    ball_search_max: 0.18
 
   servo_ds:           #####servo controlling death star lock diverter
     servo_min: 0.196

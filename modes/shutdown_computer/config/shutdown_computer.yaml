@@ -12,37 +12,6 @@ combo_switches:
     hold_time: 5s
     events_when_both: 
       shutdown
-      shutdown_host_computer
-
-# show_player:
-#   shutdown_host_computer:
-#     attractsegshow: stop
-#     attractlightshow: stop
-#   shutdown_mpf:
-#     attractsegshow: stop
-#     attractlightshow: stop
-
-# light_player:
-#   shutdown_host_computer:
-#     inserts:
-#       color: off
-#       priority: 1000000
-#     gi_pf:
-#       color: off
-#       priority: 1000000
-#     gi_bg:
-#       color: off
-#       priority: 1000000
+      # shutdown_host_computer
 
 
-# segment_display_player:
-#   shutdown_host_computer:
-#     upperseg:
-#       text: ""
-#       priority: 1000000
-#     lowerseg:
-#       text: ""
-#       priority: 1000000
-#     bipseg:
-#       text: ""
-#       priority: 1000000

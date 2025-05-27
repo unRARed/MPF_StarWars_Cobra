@@ -304,12 +304,17 @@ light_player:
         inserts: off
     tilt:
         gi_pf: color_tilt_gi
+        l_bg_tilt: on
     tilt_clear:
         gi_pf: on
+        l_bg_tilt: off
     game_started:
         l_bg_bip: on
+        l_bg_match: off
     game_will_end:
         l_bg_bip: off
+    game_ended:
+        l_bg_match: on
     shutdown:
         inserts:
             color: off

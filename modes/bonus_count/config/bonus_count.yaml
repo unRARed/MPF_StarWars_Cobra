@@ -22,10 +22,10 @@ timers:
         end_value: 0                                        
         direction: down   
         start_running: False                          
-        tick_interval: 200ms                        
+        tick_interval: 180ms                        
         # debug: True
         control_events:
-            - action: start                             #### start after queue_relay_player event posts
+            - action: start                                 #### start after queue_relay_player event posts
               event: start_bonus_count
             - action: restart 
               event: logicblock_bonusxCountDown_updated{value!=0}       #### run through again if still have bonusX
@@ -81,11 +81,11 @@ light_player:                                           #### changes lights base
         l_bonus_5x: on
 
 
-    player_bonus_count_bonusCountDown_tick{value>9 and value<20}:    #### light appropriate bonus light based on timer 'tick'
-        l_bonus_10: on                                  #### this could probably be automated more with shows and tokens or code
-                                                        #### my bonus is setup to max out at 39 so that is what this is setup for
-    player_bonus_count_bonusCountDown_tick{value>19}:                #### should be fairly easy to add more, or use less
-        l_bonus_20: on                                  #### bonus of 39 has lights for 20, 10 and 9 lit
+    player_bonus_count_bonusCountDown_tick{value>9 and value<20}:   #### light appropriate bonus light based on timer 'tick'
+        l_bonus_10: on                                              #### this could probably be automated more with shows and tokens or code
+                                                                    #### my bonus is setup to max out at 39 so that is what this is setup for
+    player_bonus_count_bonusCountDown_tick{value>19}:               #### should be fairly easy to add more, or use less
+        l_bonus_20: on                                              #### bonus of 39 has lights for 20, 10 and 9 lit
 
     player_bonus_count_bonusCountDown_tick{value>29}:
         l_bonus_10: on
