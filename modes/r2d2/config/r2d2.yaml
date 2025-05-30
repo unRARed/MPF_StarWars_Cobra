@@ -33,7 +33,3 @@ counters:
         disable_on_complete: True
         restart_events: ball_started{device.counters.super_droid.completed}
 
-
-
-
-

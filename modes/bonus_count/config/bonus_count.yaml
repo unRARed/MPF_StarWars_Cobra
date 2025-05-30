@@ -22,14 +22,19 @@ timers:
         end_value: 0                                        
         direction: down   
         start_running: False                          
-        tick_interval: 180ms                        
-        # debug: True
+        tick_interval: current_player.tickint
         control_events:
             - action: start                                 #### start after queue_relay_player event posts
               event: start_bonus_count
             - action: restart 
               event: logicblock_bonusxCountDown_updated{value!=0}       #### run through again if still have bonusX
-  
+            - action: set_tick_interval 
+              event: player_tickint
+              value: current_player.tickint
+            - action: set_tick_interval 
+              event: start_bonus_count
+              value: 0.200
+
 #######################################################################
 # COUNTERS       
 #######################################################################
@@ -55,6 +60,22 @@ counters:
 variable_player:
     player_bonus_count_bonusCountDown_tick{value!=device.counters.swbonus.value}:
         score: 1000
+    logicblock_bonusxCountDown_hit{hits==1}:
+        tickint:
+            float: 0.180
+            action: set
+    logicblock_bonusxCountDown_hit{hits==2}:
+        tickint:
+            float: 0.160
+            action: set
+    logicblock_bonusxCountDown_hit{hits==3}:
+        tickint:
+            float: 0.140
+            action: set
+    logicblock_bonusxCountDown_hit{hits==4}:
+        tickint:
+            float: 0.125
+            action: set
 
 coil_player:
     player_bonus_count_bonusCountDown_tick{value!=device.counters.swbonus.value}:

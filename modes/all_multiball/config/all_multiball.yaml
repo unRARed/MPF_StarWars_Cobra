@@ -13,7 +13,7 @@ multiball_locks:
         lock_devices: bd_droid
         locked_ball_counting_strategy: physical_only
         enable_events: 
-            - droid_lock_enabled
+            - droid_lock_enabled{device.state_machines.multiballs.state != "droid_running" and device.state_machines.multiballs.state != "deathstar_running" and device.state_machines.multiballs.state!="starwars_running" and device.state_machines.multiballs.state!="deathstar_destroyed"}
             - mode_skill_shot_stopped{device.state_machines.multiballs.state=="droid_lock_ready" and device.ball_devices.bd_droid.balls == 0}
             - mode_skill_shot_stopped{device.state_machines.multiballs.state=="droid_mb_enabled" and device.ball_devices.bd_droid.balls == 0}
             - mode_skill_shot_stopped{device.state_machines.multiballs.state=="sw_droid_mb_enabled" and device.ball_devices.bd_droid.balls == 0}
@@ -37,7 +37,7 @@ multiball_locks:
         lock_devices: bd_deathstar
         locked_ball_counting_strategy: physical_only
         enable_events: 
-            - deathstar_lock_enabled
+            - deathstar_lock_enabled{device.state_machines.multiballs.state != "droid_running" and device.state_machines.multiballs.state != "deathstar_running" and device.state_machines.multiballs.state!="starwars_running" and device.state_machines.multiballs.state!="deathstar_destroyed"}
             - mode_skill_shot_stopped{device.state_machines.multiballs.state=="deathstar_lock_ready" and device.ball_devices.bd_deathstar.balls == 0}
             - mode_skill_shot_stopped{device.state_machines.multiballs.state=="deathstar_mb_enabled" and device.ball_devices.bd_deathstar.balls == 0}
             - mode_skill_shot_stopped{device.state_machines.multiballs.state=="sw_deathstar_mb_enabled" and device.ball_devices.bd_deathstar.balls == 0}
@@ -73,7 +73,7 @@ multiballs:
         shoot_again: 10s
         ball_locks: bd_deathstar
         start_events: start_deathstar_multiball
-    starwars_mball:    #### multiball when both deathstar and droid are locked
+    starwars_mball:                             #### multiball when both deathstar and droid are locked
         ball_count: 2
         ball_count_type: add
         shoot_again: 10s
@@ -114,16 +114,16 @@ state_machines:
             droid_running:
                 label: droid multiball running
                 events_when_started: start_droid_multiball, reset_missions, close_bash, close_ds, deathstar_lock_disabled, droid_lock_disabled
+                events_when_stopped: reset_missions
             deathstar_running:
                 label: deathstar multiball running
                 events_when_started: start_deathstar_multiball, reset_missions, close_bash, droid_lock_disabled, deathstar_lock_disabled
+                events_when_stopped: reset_missions
             starwars_running:
                 label: starwars multiball running
                 events_when_started: start_starwars_multiball, reset_missions, droid_lock_disabled, deathstar_lock_disabled
-                events_when_stopped: close_bash
-            deathstar_destroyed:
-                label: extra ball awarded
-                events_when_started: close_bash
+                events_when_stopped: close_bash, reset_missions
+
                 
     
         transitions:
@@ -271,13 +271,13 @@ state_machines:
               target: start
               events: multiball_starwars_mball_ended
             
-            - source: starwars_running
-              target: deathstar_destroyed
-              events: ds_target_hit
+            # - source: starwars_running
+            #   target: deathstar_destroyed
+            #   events: ds_target_hit
             
-            - source: deathstar_destroyed
-              target: start
-              events: multiball_starwars_mball_ended
+            # - source: deathstar_destroyed
+            #   target: start
+            #   events: multiball_starwars_mball_ended
 
             
 

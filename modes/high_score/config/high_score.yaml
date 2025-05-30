@@ -3,11 +3,28 @@
 
 high_score:
   _overwrite: True
+  award_slide_display_time: 1s
   categories: 
     score:
       - CHAMP
 
   defaults:
     score:
-      - RIF: 100000
+      - RIF: 10000
 
+show_player:
+  high_score_award_display:
+    sh_knock3times:
+       loops: 0
+
+shows:
+  sh_knock3times:
+    - time: 0
+      coils:
+        c_knocker
+    - time: 200ms
+      coils:
+        c_knocker
+    - time: 400ms
+      coils:
+        c_knocker

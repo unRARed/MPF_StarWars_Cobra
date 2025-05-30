@@ -21,7 +21,7 @@ hardware:
 
 opp:
     ports: COM3, COM4, COM5 # these are the COM ports for the Cobrapin board
-
+    poll_hz: 100
 
 virtual_platform_start_active_switches:
     - s_trough_1
@@ -65,6 +65,9 @@ player_vars:
     initials:
         value_type: str
         initial_value: RIF
+    tickint:
+        value_type: float
+        initial_value: 0.200
         
 machine:
   balls_installed: 4
@@ -77,6 +80,8 @@ light_settings:
             whitepoint: [.45, .45, .45]
         ccp_dimmerinserts:
             whitepoint: [.75, .75, .75]
+        ccp_dimmerbg:
+            whitepoint: [.75, .75, .75]
 
 
 named_colors:
@@ -84,7 +89,7 @@ named_colors:
     color_bg_sw: [255,220,220]      # bright red
     color_pf_gi: [255,228,206]      # 5000K
     color_pf_inserts: [255,209,163] # 4000K
-    color_tilt_gi: [64,0,0]         # very dark red
+    color_tilt_gi: [139,0,0]         # dark red
     color_bash_flash: [255,0,0]     # red
 
 playfields:
@@ -99,7 +104,7 @@ ball_devices:
     bd_trough:
         ball_switches: s_trough_1, s_trough_2, s_trough_3, s_trough_4, s_jam
         eject_coil: c_trough
-        debug: True
+        debug: False
         jam_switch: s_jam
         eject_coil_jam_pulse: 100ms
         eject_targets: bd_plunger

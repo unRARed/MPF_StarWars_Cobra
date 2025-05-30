@@ -12,12 +12,12 @@ coils:
     c_greedo_up:
         number: 1-0-3
         default_pulse_ms: 40
-        pulse_events: left_inlane_hit
+        pulse_events: left_inlane_hit{not device.timers.greedo_timer.running}
         disable_events: shutdown
     c_greedo_down:
         number: 1-0-4
         default_pulse_ms: 10
-        pulse_events: mode_greedotimer_stopping, ball_starting
+        pulse_events: mode_greedotimer_stopping{device.switches.s_greedo.state==inactive}, ball_starting
         disable_events: shutdown
     c_pop_1:
         number: 1-0-5
@@ -69,7 +69,7 @@ coils:
         
     c_drop_reset:                         ### main board J6
         number: 0-0-14
-        default_pulse_power: 0.75
+        default_pulse_power: 1
         default_pulse_ms: 100
         disable_events: shutdown
     c_rescue_1:                     ### knockdown coil

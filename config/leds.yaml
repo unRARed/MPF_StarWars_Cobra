@@ -183,12 +183,12 @@ lights:
     l_droid_pop:
         type: grbw
         previous: l_greedo_3
-        default_on_color: color_pf_inserts
+        default_on_color: color_pf_gi
         tags: gi_pf, alderaanlights
     l_rebal_pop:
         type: grbw
         previous: l_droid_pop
-        default_on_color: color_pf_inserts
+        default_on_color: color_pf_gi
         tags: gi_pf, alderaanlights
     l_pf_gi9:
         type: grbw
@@ -279,6 +279,7 @@ lights:
     l_pf_gi12:
         type: grbw
         previous: l_l_outlane
+        color_correction_profile: ccp_dimmerinserts
         default_on_color: color_pf_gi
         tags: gi_pf
     l_bonus_4x:
@@ -390,6 +391,7 @@ lights:
         type: grbw
         previous: l_r_inlane
         default_on_color: color_pf_inserts
+        color_correction_profile: ccp_dimmerinserts
         tags: inserts, alderaanlights
     l_pf_gi14:
         type: grbw
@@ -420,6 +422,7 @@ lights:
         type: grb
         number: 3-0-90
         default_on_color: color_bg_gi
+        color_correction_profile: ccp_dimmerbg
         tags: bg_lights
     l_bg_r2d2:
         type: grb

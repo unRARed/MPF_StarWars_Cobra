@@ -36,23 +36,3 @@ show_player:
     timer_endofgame_tick{ticks == 5}:
         deathmarch:
             loops: 0
-    timer_endofgame_tick{ticks == 1 and (players[0].score >= machine.score1_value or players[1].score >= machine.score1_value)}:
-        sh_knock3times:
-            loops: 0
-
-
-###############################################################################################
-#                                        SHOWS                                               #
-###############################################################################################
-
-shows:
-  sh_knock3times:
-    - time: 0
-      coils:
-        c_knocker
-    - time: 200ms
-      coils:
-        c_knocker
-    - time: 400ms
-      coils:
-        c_knocker

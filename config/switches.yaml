@@ -5,8 +5,10 @@ switches:
 
     s_left_flipper:             ### main board J1
         number: 0-0-1
+        tags: left_flipper
     s_right_flipper:
         number: 0-0-2
+        tags: right_flipper
     s_start:
         number: 0-0-8
         tags: start
@@ -35,6 +37,7 @@ switches:
     s_advance_6:
         number: 0-0-26
         type: NC
+        debounce: quick
         tags: skill_cancel
     s_rescue_1:
         number: 0-0-27
@@ -79,9 +82,11 @@ switches:
         tags: skill_cancel
     s_pop_1:
         number: 1-0-28
+        debounce: quick
         tags: skill_cancel
     s_pop_2:
         number: 1-0-29
+        debounce: quick
         tags: skill_cancel
     s_droid_lock:
         number: 1-0-30
@@ -129,6 +134,7 @@ switches:
         tags: skill_cancel
     s_ds_loop:
         number: 3-0-30
+        debounce: quick
         type: NC
         tags: skill_cancel
 

@@ -88,7 +88,7 @@ shows:
                 priority: 1000
         - duration: .75 
           segment_displays:
-            upperseg:
+            lowerseg:
                 text: (txt3)
                 priority: 1000
 

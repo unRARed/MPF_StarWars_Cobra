@@ -95,6 +95,8 @@ event_player:
         score_5hund
     droid_lock_hit:
         score_hund
+    extra_ball_hit:
+        close_bash
     
 
     spinner_left_spinner_hit{mode.spinnertimer.active==True and device.counters.super_spins.completed and hits %2 != 0}: score_2thou        ##queue scoring on spinner hits.. chimes
@@ -286,6 +288,16 @@ light_player:
     start_greedo_mb:
         l_shoot_first: on
 
+    left_outlane_hit{game.balls_in_play==1}:
+        l_r_outlane: on
+    
+    right_outlane_hit{game.balls_in_play==1}:
+        l_l_outlane: on
+
+    mode_skill_shot_stopped:
+        l_r_outlane: off
+        l_l_outlane: off
+
     logicblock_swbonus_updated{value>19}:
         l_bonus_20: on
     logicblock_swbonus_updated{value>9 and value<20}:
@@ -294,6 +306,8 @@ light_player:
         l_bonus_10: on
     logicblock_swbonus_updated{value>19 and value<30}:
         l_bonus_10: off
+    logicblock_swbonus_updated{value == 20}:
+        l_bonus_9: off
     logicblock_swbonus_updated{value == 10}:
         l_bonus_9: off
     logicblock_swbonus_updated{value % 10 == 9}:
@@ -343,39 +357,43 @@ achievements:
     train:
         start_enabled: True
         start_events: ball_started, achievement_train_state_enabled
-        reset_events: reset_missions
+        reset_events: reset_missions, multiball_starwars_mball_ended, multiball_deathstar_mball_ended, multiball_droid_mball_ended
         show_tokens:
             led: l_train
         show_when_completed: on
         show_when_enabled: off
         complete_events: logicblock_swtraining_complete
+        
     rescue:
         start_enabled: True
         start_events: ball_started, achievement_rescue_state_enabled
-        reset_events: reset_missions
+        reset_events: reset_missions, multiball_starwars_mball_ended, multiball_deathstar_mball_ended, multiball_droid_mball_ended
         show_tokens:
             led: l_rescue
         show_when_completed: on
         show_when_enabled: off
         complete_events: drop_target_bank_dt_bank_rescue_down
+        
     escape:
         start_enabled: True
         start_events: ball_started, achievement_escape_state_enabled
-        reset_events: reset_missions
+        reset_events: reset_missions, multiball_starwars_mball_ended, multiball_deathstar_mball_ended, multiball_droid_mball_ended
         show_tokens:
             led: l_escape
         show_when_completed: on
         show_when_enabled: off
         complete_events: logicblock_escape_count_complete
+        
     deliver:
         start_enabled: True
         start_events: ball_started, achievement_deliver_state_enabled
-        reset_events: reset_missions
+        reset_events: reset_missions, multiball_starwars_mball_ended, multiball_deathstar_mball_ended, multiball_droid_mball_ended
         show_tokens:
             led: l_deliver
         show_when_completed: on
         show_when_enabled: off
         complete_events: plans_unlit_complete
+        
 
 
 #############################################################
@@ -391,6 +409,7 @@ achievement_groups:
         events_when_all_completed:
             - deathstar_lock_enabled
         disable_events:
+            - multiball_starwars_mball_ended
             # - deathstar_lock_enabled
         # enable_while_no_achievement_started: False
         enable_events:
@@ -403,6 +422,7 @@ achievement_groups:
         events_when_all_completed:
             - droid_lock_enabled
         disable_events:
+            - multiball_starwars_mball_ended
             # - droid_lock_enabled
         # enable_while_no_achievement_started: False
         enable_events:
@@ -415,6 +435,7 @@ achievement_groups:
         events_when_all_completed:
             - droid_lock_enabled
         disable_events:
+            - multiball_starwars_mball_ended
             # - droid_lock_enabled
         # enable_while_no_achievement_started: False
         enable_events:
@@ -427,6 +448,7 @@ achievement_groups:
         events_when_all_completed:
             - droid_lock_enabled
         disable_events:
+            - multiball_starwars_mball_ended
             # - droid_lock_enabled
         # enable_while_no_achievement_started: False
         enable_events:
@@ -449,6 +471,6 @@ timers:
               action: restart
             - event: ball_save_skill_bs_enabled
               action: restart
-        debug: True
+        debug: False
 
     
