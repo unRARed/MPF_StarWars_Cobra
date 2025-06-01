@@ -27,7 +27,7 @@ timers:
         start_value: 8          
         end_value: 0                                        
         direction: down                             
-        tick_interval: 200ms                        
+        tick_interval: 150ms                        
         control_events:
             - action: start 
               event: start_dt_restore

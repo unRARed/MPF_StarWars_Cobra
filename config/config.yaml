@@ -3,6 +3,7 @@
 
 mpf:
     report_crashes: never
+    default_light_hw_update_hz: 30
 
 config:
     - leds.yaml
@@ -180,7 +181,7 @@ drop_target_banks:
     dt_bank_rescue:
         drop_targets: dt_1, dt_2, dt_3, dt_4, dt_5
         reset_coil: c_drop_reset
-        reset_on_complete: 2s
+        reset_on_complete: 1.5s
         reset_events:
             - ball_starting{game.num_players>1 or current_player.ball == 1} 
             - reset_missions
