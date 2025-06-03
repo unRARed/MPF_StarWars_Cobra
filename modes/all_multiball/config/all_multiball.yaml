@@ -319,18 +319,20 @@ show_player:
             action: stop
 
     deathstar_lock_enabled{device.ball_devices.bd_deathstar.balls == 0 and device.state_machines.multiballs.state != "droid_running" and device.state_machines.multiballs.state != "deathstar_running" and device.state_machines.multiballs.state!="starwars_running"}: 
-        flash:
+        flash_color:
             key: ds_flash
             speed: 4
             show_tokens:
                 led: l_spinner 
+                color: red
 
     mode_skill_shot_stopped{device.multiball_locks.deathstar.enabled==True and device.ball_devices.bd_deathstar.balls == 0}: 
-        flash:
+        flash_color:
             key: ds_flash
             speed: 4
             show_tokens:
                 led: l_spinner 
+                color: red
 
     multiball_lock_deathstar_full:
         flash:
@@ -343,6 +345,11 @@ show_player:
             speed: 2
             show_tokens: 
                 led: shootagain
+    
+    start_droid_multiball:
+        flash:
+            key: ds_flash
+            action: stop
 
     multiball_droid_mball_shoot_again_ended:
         flash:
@@ -366,6 +373,11 @@ show_player:
             key: dsmb
             show_tokens: 
                 led: shootagain
+
+    start_deathstar_multiball:
+        flash:
+            key: droid_flash
+            action: stop
     
     multiball_deathstar_mball_shoot_again_ended:
         flash:

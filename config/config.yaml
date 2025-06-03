@@ -75,7 +75,6 @@ machine:
   min_balls: 4
 
 light_settings:
-    default_fade_ms: 200
     color_correction_profiles:
         NeoSeg_white:
             whitepoint: [.45, .45, .45]
