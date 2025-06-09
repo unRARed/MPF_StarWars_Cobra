@@ -30,12 +30,12 @@
     upperseg:
       flashing: off
 
-      text: "{machine.player1_score:d}"
+      text: "{machine.player1_score:0>2,d}"
 
     lowerseg:
       flashing: off
 
-      text:  "{machine.player2_score:d}"
+      text:  "{machine.player2_score:0>2,d}"
 
 - duration: 500ms
   segment_displays:
@@ -79,7 +79,7 @@
     lowerseg:
       flashing: off
 
-      text:  "{machine.score1_value:d}"
+      text:  "{machine.score1_value:0>2,d}"
 
 - duration: 500ms
   segment_displays:
@@ -103,10 +103,23 @@
 
       text: "   LUKE "
   
-  lights:
-    gi_bg: off
-    bg_luke: on
-    l_bg_obiwan: on
+  shows:
+    on:
+      priority: 2000
+      key: attract_on
+      show_tokens: 
+        lights: bg_luke, l_bg_obiwan
+    flash:
+      speed: 2
+      priority: 2000
+      key: attractflash
+      show_tokens:
+        lights: advancelights
+    off:
+      priority: 1000
+      key: attractoff
+      show_tokens:
+        lights: gi_bg, gi_pf, inserts
 
 - duration: 500ms
   segment_displays:
@@ -117,6 +130,14 @@
     lowerseg:
       flashing: off
       text: ""
+
+  shows:
+    flash:
+      key: attractflash
+      action: stop
+    on:
+      key: attract_on
+      action: stop
 
 - duration: 3
   segment_displays:
@@ -130,9 +151,18 @@
 
       text: "  LEIA  "
   
-  lights:
-    gi_bg: off
-    bg_leia: on
+  shows:
+    on:
+      priority: 2000
+      key: attract_on
+      show_tokens: 
+        lights: bg_leia
+    flash:
+      speed: 2
+      priority: 2000
+      key: attractflash
+      show_tokens:
+        lights: rescuelights
 
 - duration: 500ms
   segment_displays:
@@ -143,6 +173,14 @@
     lowerseg:
       flashing: off
       text: ""
+    
+  shows:
+    flash:
+      key: attractflash
+      action: stop
+    on:
+      key: attract_on
+      action: stop
 
 - duration: 3
   segment_displays:
@@ -154,12 +192,21 @@
     lowerseg:
       flashing: all
 
-      text: " DARTH "
+      text: "DEATHSTR"
   
-  lights:
-    gi_bg: off
-    l_bg_han: on
-    l_bg_chewie: on
+
+  shows:
+    on:
+      priority: 2000
+      key: attract_on
+      show_tokens: 
+        lights: l_bg_han, l_bg_chewie
+    flash:
+      speed: 2
+      priority: 2000
+      key: attractflash
+      show_tokens:
+        lights: escapelights
 
 - duration: 500ms
   segment_displays:
@@ -170,6 +217,14 @@
     lowerseg:
       flashing: off
       text: ""
+    
+  shows:
+    flash:
+      key: attractflash
+      action: stop
+    on:
+      key: attract_on
+      action: stop
 
 - duration: 3
   segment_displays:
@@ -183,10 +238,18 @@
 
       text: "  PLANS "
   
-  lights:
-    gi_bg: off
-    l_bg_r2d2: on
-    l_bg_c3p0: on
+  shows:
+    on:
+      priority: 2000
+      key: attract_on
+      show_tokens: 
+        lights: l_bg_c3p0, l_bg_r2d2
+    flash:
+      speed: 2
+      priority: 2000
+      key: attractflash
+      show_tokens:
+        lights: deliverlights
 
 - duration: 500ms
   segment_displays:
@@ -200,6 +263,18 @@
   
   lights:
     gi_bg: on
+    gi_pf: on
+
+  shows:
+    flash:
+      key: attractflash
+      action: stop
+    off:
+      key: attractoff
+      action: stop
+    on:
+      key: attract_on
+      action: stop
 
 - duration: 4
   segment_displays:

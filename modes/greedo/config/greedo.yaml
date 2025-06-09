@@ -89,7 +89,7 @@ multiballs:
         start_events: start_greedo_mb
 
 #############################################################
-# SHOW PLAYER:  set lights on events
+# PLAYERS:  do stuff on events
 #############################################################
 
 show_player:
@@ -103,3 +103,42 @@ show_player:
         flash:
             key: greedo
             action: stop
+
+    greedo_shot_you:
+        P1_scoreFlash:
+            show_tokens:
+                txt: " GREEDO "
+            key: greedoshotFlash
+            priority: 100000
+            speed: 3
+            loops: 5
+          
+        P2_scoreFlash:
+            show_tokens:
+                txt: "SHOT YOU"
+            key: greedoshotFlash2
+            priority: 100000
+            speed: 3
+            loops: 5
+
+light_player:
+    greedo_shot_you:
+        gi_pf: color_greedo_shot
+    ball_starting:
+        gi_pf: on
+
+
+#############################################################
+# COUNTER:  count how many times you miss Greedo, miss 3 times in a game you are dead
+#############################################################
+
+counters:
+    you_missed_greedo:
+        count_events: timer_greedo_timer_complete
+        count_complete_value: 3
+        persist_state: True
+        events_when_complete: greedo_shot_you
+        control_events:
+            - event: greedo_drop_hit
+              action: subtract
+              value: 1

@@ -10,7 +10,7 @@ lights:
         start_channel: 0-0-0
         default_on_color: color_pf_inserts
         fade_ms: 175
-        tags: inserts, alderaanlights
+        tags: inserts, alderaanlights, deliverlights
     l_pf_gi1:
         type: grbw
         previous: l_plans_3
@@ -28,7 +28,7 @@ lights:
         previous: l_pf_gi15
         default_on_color: color_pf_inserts
         fade_ms: 175
-        tags: inserts, alderaanlights
+        tags: inserts, alderaanlights, deliverlights
     l_pf_gi2:
         type: grbw
         previous: l_plans_2
@@ -40,7 +40,7 @@ lights:
         previous: l_pf_gi2
         default_on_color: color_pf_inserts
         fade_ms: 175
-        tags: inserts, alderaanlights
+        tags: inserts, alderaanlights, deliverlights
     l_pf_gi3:
         type: grbw
         previous: l_plans_1
@@ -143,35 +143,35 @@ lights:
         default_on_color: color_pf_inserts
         fade_ms: 175
         color_correction_profile: ccp_dimmerinserts
-        tags: inserts, alderaanlights
+        tags: inserts, alderaanlights, rescuelights
     l_rescue_4:
         type: grbw
         previous: l_rescue_5
         default_on_color: color_pf_inserts
         fade_ms: 175
         color_correction_profile: ccp_dimmerinserts
-        tags: inserts, alderaanlights
+        tags: inserts, alderaanlights, rescuelights
     l_rescue_3:
         type: grbw
         previous: l_rescue_4
         default_on_color: color_pf_inserts
         fade_ms: 175
         color_correction_profile: ccp_dimmerinserts
-        tags: inserts, alderaanlights
+        tags: inserts, alderaanlights, rescuelights
     l_rescue_2:
         type: grbw
         previous: l_rescue_3
         default_on_color: color_pf_inserts
         fade_ms: 175
         color_correction_profile: ccp_dimmerinserts
-        tags: inserts, alderaanlights
+        tags: inserts, alderaanlights, rescuelights
     l_rescue_1:
         type: grbw
         previous: l_rescue_2
         default_on_color: color_pf_inserts
         fade_ms: 175
         color_correction_profile: ccp_dimmerinserts
-        tags: inserts, alderaanlights
+        tags: inserts, alderaanlights, rescuelights
     l_greedo_1:
         type: grbw
         previous: l_rescue_1

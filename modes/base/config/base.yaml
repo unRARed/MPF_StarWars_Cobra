@@ -250,29 +250,7 @@ counters:
         reset_on_complete: False
         disable_on_complete: True
 
-    spincount:
-        count_events:
-            - spinner_left_spinner_hit
-        starting_count: 1
-        reset_events:
-            - spinner_left_spinner_inactive
 
-
-#############################################################
-# SHOW PLAYER:  play shows on events
-#############################################################
-
-show_player:
-
-    logicblock_spincount_updated{value>1}:
-        spinner_counter:
-            show_tokens:
-                txt: "{(value)}"
-            priority: 1000
-            key: spinnercount
-    
-    spinner_left_spinner_inactive:
-        spinnercount: stop
 
 #############################################################
 # LIGHT PLAYER:  set lights on events.. MISSON and BONUS LIGHTS

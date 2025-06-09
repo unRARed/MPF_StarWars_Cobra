@@ -73,6 +73,7 @@ switches:
         tags: skill_cancel
     s_l_inlane:
         number: 1-0-25
+        ignore_window_ms: 500
         tags: skill_cancel
     s_r_outlane:
         number: 1-0-26

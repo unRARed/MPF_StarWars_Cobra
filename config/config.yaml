@@ -43,6 +43,7 @@ modes:
     - escape
     - deliver
     - spinnertimer
+    - spinnercounter
     - all_multiball
     - dt_bank
     - r2d2
@@ -91,6 +92,7 @@ named_colors:
     color_pf_inserts: [255,209,163] # 4000K
     color_tilt_gi: [139,0,0]         # dark red
     color_bash_flash: [255,0,0]     # red
+    color_greedo_shot: [50,205,50]    #LimeGreen
 
 playfields:
     playfield:
@@ -104,16 +106,16 @@ ball_devices:
     bd_trough:
         ball_switches: s_trough_1, s_trough_2, s_trough_3, s_trough_4, s_jam
         eject_coil: c_trough
-        debug: False
+        debug: True
         jam_switch: s_jam
         eject_coil_jam_pulse: 100ms
         eject_targets: bd_plunger
-        entrance_count_delay: 300ms
+        entrance_count_delay: 500ms
         confirm_eject_switch: s_shooter
         confirm_eject_type: switch
-        eject_timeouts: 500ms
+        eject_timeouts: 3s
         tags: drain, home, trough
-        ball_search_order: 0
+        # ball_search_order: 0
 
     bd_deathstar:
         eject_coil: c_ds_lock
@@ -134,6 +136,7 @@ ball_devices:
         eject_timeouts: 3s
         mechanical_eject: True
         ball_search_order: 0
+        debug: True
 
 #
 extra_ball_groups:
@@ -190,9 +193,13 @@ flippers:
     left_flipper:
         main_coil: c_left_flipper
         activation_switch: s_left_flipper
+        disable_events: ball_will_end, greedo_shot_you
+        enable_events: ball_started
     right_flipper:
         main_coil: c_right_flipper
         activation_switch: s_right_flipper
+        disable_events: ball_will_end, greedo_shot_you
+        enable_events: ball_started
 
 #############################################################
 # DIVERTERS
@@ -259,14 +266,25 @@ show_player:
             show_tokens:
                 led: dsflash
                 color: color_bash_flash
+        off:
+            key: bashobi
+            priority: 1000
+            show_tokens:
+                leds: l_advance_1, l_advance_3
 
     close_bash:
         flash_color:
             key: bashflash
             action: stop
+        off:
+            key: bashobi
+            action: stop
     ball_ending:
         flash_color:
             key: bashflash
+            action: stop
+        off:
+            key: bashobi
             action: stop
 
     mode_attract_started:

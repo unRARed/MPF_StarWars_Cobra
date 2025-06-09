@@ -9,6 +9,7 @@
 show_player:
   mode_attract_started: 
     attract_seg_show:
+      priority: 1000
       speed: 1
       loops: -1
       key: attractsegshow
