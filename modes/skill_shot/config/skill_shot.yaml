@@ -91,6 +91,10 @@ event_player:
     skill_shot_lit_hit: 
         - award_skill
         - score_skill_shot_10k
+    drop_1_lit_hit:
+        - award_skill
+        - score_skill_shot_10k
+    
 
     
 

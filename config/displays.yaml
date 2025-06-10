@@ -122,11 +122,19 @@ show_player:
     game_will_end:
         bipdisplay: stop
 
+    player_added{num==2}:
+        P1_scoreFlash:
+            show_tokens:
+                txt: "P2 ADDED"
+            priority: 2000
+            speed: 2
+            loops: 5
+
     mode_skill_shot_started{current_player.number==1}:
         P2_altFlash:
             show_tokens:
-                txt: " SKILL  "
-                txt2: "  SHOT  "
+                txt: "P1 SKILL"
+                txt2: "P1  SHOT"
             priority: 1000
             key: skillflash
             speed: 1
@@ -135,8 +143,8 @@ show_player:
     mode_skill_shot_started{current_player.number==2}: 
         P1_altFlash:
             show_tokens:
-                txt: " SKILL  "
-                txt2: "  SHOT  "
+                txt: "P2 SKILL"
+                txt2: "P2  SHOT"
             priority: 1000
             key: skillflash
             speed: 1

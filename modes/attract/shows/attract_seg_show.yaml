@@ -13,6 +13,7 @@
    
   lights:
     gi_bg: on
+    gi_pf: on
   
 - duration: 500ms
   segment_displays:
@@ -29,12 +30,10 @@
   segment_displays:
     upperseg:
       flashing: off
-
       text: "{machine.player1_score:0>2,d}"
 
     lowerseg:
       flashing: off
-
       text:  "{machine.player2_score:0>2,d}"
 
 - duration: 500ms
@@ -51,12 +50,30 @@
   segment_displays:
     upperseg:
       flashing: all
+      text: " 1 OR 2 "
 
+    lowerseg:
+      flashing: all
+      text: "CAN PLAY"
+
+- duration: 500ms
+  segment_displays:
+    upperseg:
+      flashing: off
+      text: ""
+
+    lowerseg:
+      flashing: off
+      text: ""
+
+- duration: 3
+  segment_displays:
+    upperseg:
+      flashing: all
       text: "PRESS   "
 
     lowerseg:
       flashing: all
-
       text: "   START"
 
 - duration: 500ms
@@ -73,12 +90,10 @@
   segment_displays:
     upperseg:
       flashing: off
-
       text: "HI SCORE" #{machine.score1_name}"
 
     lowerseg:
       flashing: off
-
       text:  "{machine.score1_value:0>2,d}"
 
 - duration: 500ms
@@ -91,16 +106,14 @@
       flashing: off
       text: ""
 
-- duration: 3
+- duration: 4
   segment_displays:
     upperseg:
       flashing: all
-
       text: " TRAIN  "
 
     lowerseg:
       flashing: all
-
       text: "   LUKE "
   
   shows:
@@ -110,7 +123,7 @@
       show_tokens: 
         lights: bg_luke, l_bg_obiwan
     flash:
-      speed: 2
+      speed: 4
       priority: 2000
       key: attractflash
       show_tokens:
@@ -119,7 +132,7 @@
       priority: 1000
       key: attractoff
       show_tokens:
-        lights: gi_bg, gi_pf, inserts
+        lights: gi_bg, inserts
 
 - duration: 500ms
   segment_displays:
@@ -143,12 +156,10 @@
   segment_displays:
     upperseg:
       flashing: all
-
       text: " RESCUE "
 
     lowerseg:
       flashing: all
-
       text: "  LEIA  "
   
   shows:
@@ -158,7 +169,7 @@
       show_tokens: 
         lights: bg_leia
     flash:
-      speed: 2
+      speed: 4
       priority: 2000
       key: attractflash
       show_tokens:
@@ -186,12 +197,10 @@
   segment_displays:
     upperseg:
       flashing: all
-
       text: " ESCAPE "
 
     lowerseg:
       flashing: all
-
       text: "DEATHSTR"
   
 
@@ -202,7 +211,7 @@
       show_tokens: 
         lights: l_bg_han, l_bg_chewie
     flash:
-      speed: 2
+      speed: 4
       priority: 2000
       key: attractflash
       show_tokens:
@@ -230,12 +239,10 @@
   segment_displays:
     upperseg:
       flashing: all
-
       text: "DELIVER "
 
     lowerseg:
       flashing: all
-
       text: "  PLANS "
   
   shows:
@@ -245,7 +252,7 @@
       show_tokens: 
         lights: l_bg_c3p0, l_bg_r2d2
     flash:
-      speed: 2
+      speed: 4
       priority: 2000
       key: attractflash
       show_tokens:
@@ -261,10 +268,6 @@
       flashing: off
       text: ""
   
-  lights:
-    gi_bg: on
-    gi_pf: on
-
   shows:
     flash:
       key: attractflash
@@ -280,13 +283,31 @@
   segment_displays:
     upperseg:
       flashing: all
-
       text: "PRESS   "
 
     lowerseg:
       flashing: all
-
       text: "   START"
+
+- duration: 500ms
+  segment_displays:
+    upperseg:
+      flashing: off
+      text: ""
+
+    lowerseg:
+      flashing: off
+      text: ""
+
+- duration: 3
+  segment_displays:
+    upperseg:
+      flashing: all
+      text: " 1 OR 2 "
+
+    lowerseg:
+      flashing: all
+      text: "CAN PLAY"
 
 - duration: 500ms
   segment_displays:
@@ -302,12 +323,10 @@
   segment_displays:
     upperseg:
       flashing: off
-
       text: "MISSION "
 
     lowerseg:
       flashing: off
-
       text: "  PINBALL"
 
 - duration: 500ms
@@ -324,10 +343,8 @@
   segment_displays:
     upperseg:
       flashing: all
-
       text: "COBRAPIN"
 
     lowerseg:
       flashing: all
-
       text: " POWERED"

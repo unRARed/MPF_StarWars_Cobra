@@ -125,6 +125,7 @@ coils:
         default_pulse_power: 0.5
         default_pulse_ms: 25
         pulse_events: 
+            - player_added{num==2}
             - award_skill
             - jackpot
             - super_jackpot
@@ -136,11 +137,14 @@ autofire_coils:
     coil: c_left_sling
     switch: s_left_sling
     ball_search_order: 0
+    disable_events: shutdown, greedo_shot_you
   left_pop:
     coil: c_pop_1
     switch: s_pop_1
+    disable_events: shutdown, greedo_shot_you
   right_pop:
     coil: c_pop_2
     switch: s_pop_2
+    disable_events: shutdown, greedo_shot_you
 
 

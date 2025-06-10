@@ -111,7 +111,7 @@ show_player:
             key: greedoshotFlash
             priority: 100000
             speed: 3
-            loops: 5
+            loops: -1
           
         P2_scoreFlash:
             show_tokens:
@@ -119,12 +119,20 @@ show_player:
             key: greedoshotFlash2
             priority: 100000
             speed: 3
-            loops: 5
+            loops: -1
+    mode_greedo_started:
+        P1_scoreFlash:
+            key: greedoshotFlash
+            action: stop
+        P2_scoreFlash:
+            key: greedoshotFlash2
+            action: stop
+
 
 light_player:
     greedo_shot_you:
         gi_pf: color_greedo_shot
-    ball_starting:
+    mode_greedo_started:
         gi_pf: on
 
 
@@ -138,6 +146,8 @@ counters:
         count_complete_value: 3
         persist_state: True
         events_when_complete: greedo_shot_you
+        disable_on_complete: False
+        reset_on_complete: True
         control_events:
             - event: greedo_drop_hit
               action: subtract

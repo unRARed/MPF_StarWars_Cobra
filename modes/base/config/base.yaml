@@ -13,13 +13,13 @@ variable_player:
     reset_missions:             #### track how many times main multiballs started
         mission_count: 1        #### currently controls flipper rotate of top lanes
     spinner_left_spinner_hit{mode.spinnertimer.active==False and not device.counters.super_spins.completed and hits %2 == 0}:           ####direct spinner scoring on even hits, no chimes
-        score: 100 * game.balls_in_play
+        score: 100 * game.balls_in_play if game.balls_in_play>0 else 100
     spinner_left_spinner_hit{mode.spinnertimer.active==True and device.counters.super_spins.completed and hits %2 == 0}: 
-        score: 2000 * game.balls_in_play
+        score: 2000 * game.balls_in_play if game.balls_in_play>0 else 2000
     spinner_left_spinner_hit{mode.spinnertimer.active==False and device.counters.super_spins.completed and hits %2 == 0}: 
-        score: 1000 * game.balls_in_play
+        score: 1000 * game.balls_in_play if game.balls_in_play>0 else 1000
     spinner_left_spinner_hit{mode.spinnertimer.active==True and not device.counters.super_spins.completed and hits %2 == 0}: 
-        score: 1000 * game.balls_in_play
+        score: 1000 * game.balls_in_play if game.balls_in_play>0 else 1000
 
 
 #############################################################
@@ -28,37 +28,37 @@ variable_player:
 
 score_queue_player:
     score_ten{not mode.alderaan_mb.active}:
-        score: 10 * game.balls_in_play
+        score: 10 * game.balls_in_play if game.balls_in_play>0 else 10
     score_ten{mode.alderaan_mb.active}:
         score: 1000
     score_fifty{not mode.alderaan_mb.active}:
-        score: 50 * game.balls_in_play
+        score: 50 * game.balls_in_play if game.balls_in_play>0 else 50
     score_fifty{mode.alderaan_mb.active}:
         score: 1000
     score_hund{not mode.alderaan_mb.active}:
-        score: 100 * game.balls_in_play
+        score: 100 * game.balls_in_play if game.balls_in_play>0 else 100
     score_hund{mode.alderaan_mb.active}:
         score: 1000
     score_2hund{not mode.alderaan_mb.active}:
-        score: 200 * game.balls_in_play
+        score: 200 * game.balls_in_play if game.balls_in_play>0 else 200
     score_2hund{mode.alderaan_mb.active}:
         score: 1000
     score_5hund{not mode.alderaan_mb.active}:
-        score: 500 * game.balls_in_play
+        score: 500 * game.balls_in_play if game.balls_in_play>0 else 500
     score_5hund{mode.alderaan_mb.active}:
         score: 1000
     score_thou{not mode.alderaan_mb.active}:
-        score: 1000 * game.balls_in_play
+        score: 1000 * game.balls_in_play if game.balls_in_play>0 else 1000
     score_thou{mode.alderaan_mb.active}:
         score: 1000
     score_2thou{not mode.alderaan_mb.active}:
-        score: 2000 * game.balls_in_play
+        score: 2000 * game.balls_in_play if game.balls_in_play>0 else 2000
     score_2thou{mode.alderaan_mb.active}:
         score: 1000
     jackpot:
-        score: 5000 * game.balls_in_play
+        score: 5000 * game.balls_in_play if game.balls_in_play>0 else 5000
     super_jackpot:
-        score: 10000 * game.balls_in_play
+        score: 10000 * game.balls_in_play if game.balls_in_play>0 else 10000
     score_bonus_thou:
         score: 1000
     score_skill_shot_10k:

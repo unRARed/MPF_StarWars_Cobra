@@ -84,7 +84,6 @@ light_settings:
         ccp_dimmerbg:
             whitepoint: [.75, .75, .75]
 
-
 named_colors:
     color_bg_gi: [255,219,186]      # 4500K
     color_bg_sw: [255,220,220]      # bright red
@@ -92,7 +91,7 @@ named_colors:
     color_pf_inserts: [255,209,163] # 4000K
     color_tilt_gi: [139,0,0]         # dark red
     color_bash_flash: [255,0,0]     # red
-    color_greedo_shot: [50,205,50]    #LimeGreen
+    color_greedo_shot: [34,139,34]    #ForestGreen
 
 playfields:
     playfield:
@@ -100,8 +99,10 @@ playfields:
         tags: default
         enable_ball_search: True
         ball_search_timeout: 15s
+        ball_search_disable_events: mode_attract_started
+        ball_search_enable_events: mode_skill_shot_stopped
 
-#
+
 ball_devices:
     bd_trough:
         ball_switches: s_trough_1, s_trough_2, s_trough_3, s_trough_4, s_jam
@@ -193,12 +194,12 @@ flippers:
     left_flipper:
         main_coil: c_left_flipper
         activation_switch: s_left_flipper
-        disable_events: ball_will_end, greedo_shot_you
+        disable_events: ball_will_end, greedo_shot_you, shutdown
         enable_events: ball_started
     right_flipper:
         main_coil: c_right_flipper
         activation_switch: s_right_flipper
-        disable_events: ball_will_end, greedo_shot_you
+        disable_events: ball_will_end, greedo_shot_you, shutdown
         enable_events: ball_started
 
 #############################################################
