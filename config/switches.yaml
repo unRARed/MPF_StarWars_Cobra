@@ -26,7 +26,7 @@ switches:
         number: 0-0-18
         tags: skill_cancel
     s_advance_3:
-        number: 0-0-19
+        number: 0-0-11
         tags: skill_cancel
     s_advance_4:
         number: 0-0-24

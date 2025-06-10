@@ -132,7 +132,7 @@
       priority: 1000
       key: attractoff
       show_tokens:
-        lights: gi_bg, inserts
+        lights: gi_bg, inserts, gi_pf
 
 - duration: 500ms
   segment_displays:
@@ -278,6 +278,7 @@
     on:
       key: attract_on
       action: stop
+
 
 - duration: 4
   segment_displays:
