@@ -112,7 +112,6 @@ show_player:
             priority: 100000
             speed: 3
             loops: -1
-          
         P2_scoreFlash:
             show_tokens:
                 txt: "SHOT YOU"
@@ -120,12 +119,21 @@ show_player:
             priority: 100000
             speed: 3
             loops: -1
+        show_greedoshot:
+            key: greedoshotlights
+            priority: 5000
+            speed: 10
+            loops: 0
+
     mode_greedo_started:
         P1_scoreFlash:
             key: greedoshotFlash
             action: stop
         P2_scoreFlash:
             key: greedoshotFlash2
+            action: stop
+        show_greedoshot:
+            key: greedoshotlights
             action: stop
 
 
@@ -137,7 +145,8 @@ light_player:
 
 
 #############################################################
-# COUNTER:  count how many times you miss Greedo, miss 3 times in a game you are dead
+# COUNTER:  count how many times you miss Greedo, 
+#           miss 3 times in a game you are dead
 #############################################################
 
 counters:

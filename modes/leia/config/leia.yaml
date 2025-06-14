@@ -46,7 +46,7 @@ shot_groups:
             - leia_3
             - leia_4
         enable_events:
-            - ball_started
+            - mode_leia_started
         reset_events:
             - multiball_leia_insta_mb_started
         restart_events:

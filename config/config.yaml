@@ -12,7 +12,7 @@ config:
     - displays.yaml
     - servos.yaml
     - shows.yaml
-    
+    - auditor.yaml
 
 hardware:
     platform: opp

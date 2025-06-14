@@ -215,7 +215,7 @@
       priority: 2000
       key: attractflash
       show_tokens:
-        lights: escapelights
+        lights: escapelights, l_spinner
 
 - duration: 500ms
   segment_displays:

@@ -59,8 +59,6 @@ score_queue_player:
         score: 5000 * game.balls_in_play if game.balls_in_play>0 else 5000
     super_jackpot:
         score: 10000 * game.balls_in_play if game.balls_in_play>0 else 10000
-    score_bonus_thou:
-        score: 1000
     score_skill_shot_10k:
         score: 10000
 
@@ -97,14 +95,22 @@ event_player:
         score_hund
     extra_ball_hit:
         close_bash
-    
+    leias_hit:
+        score_hund
 
-    spinner_left_spinner_hit{mode.spinnertimer.active==True and device.counters.super_spins.completed and hits %2 != 0}: score_2thou        ##queue scoring on spinner hits.. chimes
-    spinner_left_spinner_hit{mode.spinnertimer.active==False and device.counters.super_spins.completed and hits %2 != 0}: score_thou 
-    spinner_left_spinner_hit{mode.spinnertimer.active==True and not device.counters.super_spins.completed and hits %2 != 0}: score_thou
-    spinner_left_spinner_hit{mode.spinnertimer.active==False and not device.counters.super_spins.completed and hits %2 != 0}: score_hund
+    spinner_left_spinner_hit{mode.spinnertimer.active==True and device.counters.super_spins.completed and hits %2 != 0}: 
+        score_2thou        ##queue scoring on spinner hits.. chimes
+    spinner_left_spinner_hit{mode.spinnertimer.active==False and device.counters.super_spins.completed and hits %2 != 0}: 
+        score_thou 
+    spinner_left_spinner_hit{mode.spinnertimer.active==True and not device.counters.super_spins.completed and hits %2 != 0}: 
+        score_thou
+    spinner_left_spinner_hit{mode.spinnertimer.active==False and not device.counters.super_spins.completed and hits %2 != 0}: 
+        score_hund
 
-
+    droid_lock_enabled{device.state_machines.tnm.state == "all_complete"}:
+        start_tnm
+    deathstar_lock_enabled{device.state_machines.tnm.state == "all_complete"}:
+        start_tnm
 
 #############################################################
 # SHOTS
@@ -117,6 +123,16 @@ shots:
     
     left_outlane:
         switch: s_l_outlane
+        advance_events: 
+            - right_outlane_hit{game.balls_in_play==1}
+        profile: p_noadvance
+        show_tokens:
+            led: l_l_outlane
+        reset_events: 
+            - start_droid_multiball
+            - start_deathstar_multiball
+            - start_starwars_multiball
+            - mode_base_started
     left_inlane:
         switch: s_l_inlane
         advance_events: mode_base_starting
@@ -125,6 +141,17 @@ shots:
             led: l_l_inlane
     right_outlane:
         switch: s_r_outlane
+        advance_events: 
+            - mode_base_started{current_player.ball==3 and current_player.mission_count==0 and device.state_machines.multiballs.state=="start"} 
+            - left_outlane_hit{game.balls_in_play==1}
+        profile: p_noadvance
+        show_tokens:
+            led: l_r_outlane
+        reset_events:
+            - start_droid_multiball
+            - start_deathstar_multiball
+            - start_starwars_multiball
+            - mode_base_started{not (current_player.ball==3 and current_player.mission_count==0 and device.state_machines.multiballs.state=="start")} 
     right_inlane:
         switch: s_r_inlane
         profile: p_noadvance
@@ -148,7 +175,20 @@ shots:
 
     droid_lock:
         switch: s_droid_lock
-  
+
+    leias:
+        switch: s_leia_1, s_leia_2, s_leia_3, s_leia_4
+
+
+#############################################################
+# EXTRA BALLS              
+#############################################################
+
+extra_balls:
+    pity_extra_ball:                    #pity extra ball on ball 3
+        award_events: outlanes_lit_hit
+        group: main
+
 #
 #############################################################
 # SHOT GROUPS
@@ -167,7 +207,20 @@ shot_groups:
             - ball_started
         disable_events:
             - ball_ending
-    
+
+    outlanes:
+        shots:
+            - left_outlane
+            - right_outlane
+        rotate_events:
+            - pop_1_hit
+            - pop_2_hit
+            - dingwalls_hit
+            - left_sling_hit
+        enable_events:
+            - ball_started
+        disable_events:
+            - ball_ending
     
 
 #############################################################
@@ -265,12 +318,6 @@ light_player:
 
     start_greedo_mb:
         l_shoot_first: on
-
-    left_outlane_hit{game.balls_in_play==1}:
-        l_r_outlane: on
-    
-    right_outlane_hit{game.balls_in_play==1}:
-        l_l_outlane: on
 
     mode_skill_shot_stopped:
         l_r_outlane: off
@@ -452,3 +499,77 @@ timers:
         debug: False
 
     
+#############################################################
+# STATE MACHINE       qualify That's No Moon multiball
+#############################################################
+
+state_machines:
+    tnm:
+        persist_state: True
+        states:
+            start:
+                label: no MB completed
+            ds_complete:
+                label: only ds mb completed
+            droid_complete:
+                label: only droid mb completed
+            sw_complete:
+                label: only sw mb completed
+            ds_droid_complete:
+                label: ds and droid mb completed
+            ds_sw_complete:
+                label: ds and sw mb completed
+            droid_sw_complete:
+                label: droid and sw mb completed
+            all_complete:
+                label: all mb completed
+                events_when_started: tnm_qualified
+
+        transitions:
+            - source: start
+              target: ds_complete
+              events: multiball_deathstar_mball_started
+
+            - source: start
+              target: droid_complete
+              events: multiball_droid_mball_started
+
+            - source: start
+              target: sw_complete
+              events: multiball_starwars_mball_started
+
+            - source: ds_complete
+              target: ds_droid_complete
+              events: multiball_droid_mball_started
+            
+            - source: ds_complete
+              target: ds_sw_complete
+              events: multiball_starwars_mball_started
+            
+            - source: droid_complete
+              target: ds_droid_complete
+              events: multiball_deathstar_mball_started
+
+            - source: droid_complete
+              target: droid_sw_complete
+              events: multiball_starwars_mball_started
+
+            - source: sw_complete
+              target: ds_sw_complete
+              events: multiball_deathstar_mball_started
+            
+            - source: sw_complete
+              target: droid_sw_complete
+              events: multiball_droid_mball_started
+            
+            - source: ds_droid_complete
+              target: all_complete
+              events: multiball_starwars_mball_started
+            
+            - source: ds_sw_complete
+              target: all_complete
+              events: multiball_droid_mball_started
+            
+            - source: droid_sw_complete
+              target: all_complete
+              events: multiball_deathstar_mball_started

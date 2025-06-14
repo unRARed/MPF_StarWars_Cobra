@@ -67,18 +67,21 @@ multiballs:
         shoot_again: 10s
         ball_locks: bd_droid
         start_events: start_droid_multiball
+        grace_period: 500ms
     deathstar_mball:
         ball_count: 1
         ball_count_type: add
         shoot_again: 10s
         ball_locks: bd_deathstar
         start_events: start_deathstar_multiball
+        grace_period: 500ms
     starwars_mball:                             #### multiball when both deathstar and droid are locked
         ball_count: 2
         ball_count_type: add
         shoot_again: 10s
         ball_locks: bd_droid, bd_deathstar
         start_events: start_starwars_multiball
+        grace_period: 500ms
 
 #############################################################
 # STATE MACHINE       control of multiballs
@@ -123,7 +126,8 @@ state_machines:
                 label: starwars multiball running
                 events_when_started: start_starwars_multiball, reset_missions, droid_lock_disabled, deathstar_lock_disabled
                 events_when_stopped: close_bash, reset_missions
-
+            game_over_man:
+                label: played all the stuff
                 
     
         transitions:
@@ -134,6 +138,18 @@ state_machines:
             - source: start
               target: droid_mb_enabled
               events: droid_lock_enabled{device.ball_devices.bd_droid.balls == 1}
+
+            - source: deathstar_mb_enabled
+              target: game_over_man
+              events: start_tnm
+
+            - source: droid_mb_enabled
+              target: game_over_man
+              events: start_tnm
+
+            - source: start
+              target: game_over_man
+              events: start_tnm
 
             - source: start
               target: droid_lock_ready

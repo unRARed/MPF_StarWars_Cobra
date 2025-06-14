@@ -20,6 +20,9 @@ timers:
         control_events:
             - action: start
               event: mode_greedotimer_started
+            - action: reset
+              event: left_inlane_hit
+              
 
 
 #############################################################

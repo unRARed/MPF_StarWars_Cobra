@@ -103,7 +103,9 @@ coils:
         number: 3-0-1
         default_pulse_power: 0.5
         default_pulse_ms: 30
-        pulse_events: knock
+        pulse_events: 
+            - knock
+            - player_added{num==2}
         disable_events: shutdown
     c_chime_1:
         number: 3-0-2
@@ -125,7 +127,6 @@ coils:
         default_pulse_power: 0.5
         default_pulse_ms: 25
         pulse_events: 
-            - player_added{num==2}
             - award_skill
             - jackpot
             - super_jackpot

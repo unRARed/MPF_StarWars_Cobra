@@ -1,0 +1,18 @@
+#config_version=6
+# STAR WARS
+
+auditor:
+  events: 
+    - game_started 
+    - game_ended
+    - player_added{num==2}
+    - multiball_droid_mball_started
+    - multiball_deathstar_mball_started
+    - multiball_starwars_mball_started
+    - multiball_alderaan_mball_started
+    - multiball_tnm_mball_started
+    - multiball_greedo_insta_mb_started
+    - multiball_leia_insta_mb_started
+    - multiball_rescue_insta_mb_started
+    - extra_ball_awarded
+
