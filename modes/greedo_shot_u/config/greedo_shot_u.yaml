@@ -1,0 +1,53 @@
+#config_version=6
+# STAR WARS
+
+mode:
+    start_events: 
+        - greedo_shot_you
+    stop_events:
+        - timer_greedo_shot_you_timer_complete
+    priority: 10000
+
+queue_relay_player:              #### tell ball_ending to wait until greedo show over
+    ball_ending:   
+        post: wait_for_greedo  
+        wait_for: timer_greedo_shot_you_timer_complete
+
+#############################################################
+# SHOW PLAYER       do greedo show
+#############################################################
+
+show_player:
+    mode_greedo_shot_u_started:
+        P1_scoreFlash:
+            show_tokens:
+                txt: " GREEDO "
+            key: greedoshotFlash
+            priority: 100000
+            speed: 3
+            loops: -1
+        P2_scoreFlash:
+            show_tokens:
+                txt: "SHOT YOU"
+            key: greedoshotFlash2
+            priority: 100000
+            speed: 3
+            loops: -1
+        show_greedoshot:
+            key: greedoshotlights
+            priority: 5000
+            speed: 5 #machine.greedo_blood_speed
+            loops: 0
+
+#############################################################
+# TIMERS  to delay ball ending
+#############################################################
+
+timers:
+    greedo_shot_you_timer:
+        start_value: 0
+        end_value: 10
+        direction: up
+        control_events:
+            - action: start
+              event: mode_greedo_shot_u_started

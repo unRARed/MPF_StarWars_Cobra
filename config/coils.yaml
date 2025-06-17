@@ -133,17 +133,17 @@ coils:
             - ds_target_hit
         disable_events: shutdown
     c_chime_0:
+        number: 3-0-0
+        default_pulse_power: 0.5
+        default_pulse_ms: 15
+        disable_events: shutdown
+    c_chime_4:
         number: 3-0-6
         default_pulse_power: 0.5
         default_pulse_ms: 25
         disable_events: shutdown
-    c_chime_4:
-        number: 3-0-7
-        default_pulse_power: 0.5
-        default_pulse_ms: 25
-        disable_events: shutdown
     c_chime_5:
-        number: 3-0-0
+        number: 3-0-7
         default_pulse_power: 0.5
         default_pulse_ms: 25
         disable_events: shutdown

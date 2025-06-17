@@ -104,27 +104,6 @@ show_player:
             key: greedo
             action: stop
 
-    greedo_shot_you:
-        P1_scoreFlash:
-            show_tokens:
-                txt: " GREEDO "
-            key: greedoshotFlash
-            priority: 100000
-            speed: 3
-            loops: -1
-        P2_scoreFlash:
-            show_tokens:
-                txt: "SHOT YOU"
-            key: greedoshotFlash2
-            priority: 100000
-            speed: 3
-            loops: -1
-        show_greedoshot:
-            key: greedoshotlights
-            priority: 5000
-            speed: 10
-            loops: 0
-
     mode_greedo_started:
         P1_scoreFlash:
             key: greedoshotFlash
@@ -135,7 +114,7 @@ show_player:
         show_greedoshot:
             key: greedoshotlights
             action: stop
-
+    
 
 light_player:
     greedo_shot_you:

@@ -37,6 +37,7 @@ modes:
     - bonus_count
     - greedo
     - greedotimer
+    - greedo_shot_u
     - training
     - rescue
     - leia
@@ -71,6 +72,14 @@ player_vars:
         value_type: float
         initial_value: 0.200
         
+# machine_vars:
+#     chime_speed:
+#         value_type: float
+#         initial_value: 1.5
+#     greedo_blood_speed:
+#         value_type: float
+#         initial_value: 5.0
+
 machine:
   balls_installed: 4
   min_balls: 4
@@ -241,11 +250,13 @@ spinners:
 
 show_player:
     player_added{num==1}: 
-        chimeinit1:
+        swtheme:
             loops: 0
+            speed: 0.95 #machine.chime_speed
     player_added{num==2}: 
-        chimeinit2:
+        swinit1:
             loops: 0
+            speed: 0.95 #machine.chime_speed
 
     extra_ball_awarded:
         flash:

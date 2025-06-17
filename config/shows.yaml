@@ -6,16 +6,6 @@
 
 shows:
 
-    # P1_score:
-    #     - duration: -1
-    #       segment_displays:
-    #         upperseg:
-    #             text: (txt)
-    # P2_score:
-    #     - duration: -1
-    #       segment_displays:
-    #         lowerseg:
-    #             text: (txt)
     P1_scoreFlash:
         - duration: 0.75
           segment_displays:
