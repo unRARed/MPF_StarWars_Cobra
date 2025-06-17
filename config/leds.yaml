@@ -52,25 +52,25 @@ lights:
         previous: l_pf_gi3
         default_on_color: color_pf_gi
         fade_ms: 175
-        tags: gi_pf, dsflash
+        tags: gi_pf, dsflash, dslights
     l_portal:
         type: grbw
         previous: l_pf_gi4
         default_on_color: color_pf_inserts
         fade_ms: 175
-        tags: inserts, dsflash
+        tags: inserts, dsflash, dslights
     l_pf_gi5:
         type: grbw
         previous: l_portal
         default_on_color: color_pf_gi
         fade_ms: 175
-        tags: gi_pf, dsflash
+        tags: gi_pf, dsflash, dslights
     l_pf_gi16:
         type: grbw
         previous: l_pf_gi5
         default_on_color: color_pf_gi
         fade_ms: 175
-        tags: gi_pf
+        tags: gi_pf, dslights
     l_spinner:
         type: grbw
         previous: l_pf_gi16
@@ -219,7 +219,7 @@ lights:
         previous: l_greedo_3
         default_on_color: color_pf_gi
         fade_ms: 175
-        tags: gi_pf, alderaanlights
+        tags: gi_pf, alderaanlights, droidlights
     l_rebal_pop:
         type: grbw
         previous: l_droid_pop
@@ -231,19 +231,19 @@ lights:
         previous: l_rebal_pop
         default_on_color: color_pf_gi
         fade_ms: 175
-        tags: gi_pf
+        tags: gi_pf, droidlights
     l_pf_gi10:
         type: grbw
         previous: l_pf_gi9
         default_on_color: color_pf_gi
         fade_ms: 175
-        tags: gi_pf
+        tags: gi_pf, droidlights
     l_droid_lock:
         type: grbw
         previous: l_pf_gi10
         default_on_color: color_pf_inserts
         fade_ms: 175
-        tags: inserts, alderaanlights
+        tags: inserts, alderaanlights, droidlights
     l_advance_5:
         type: grbw
         previous: l_droid_lock

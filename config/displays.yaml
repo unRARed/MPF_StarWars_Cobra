@@ -309,7 +309,7 @@ show_player:
             speed: 1
             loops: 6
 
-        flash:           #flashes greedo lights duration of multiball indicating what started and also super jackpots
+        flash:           #flashes greedo lights beginning of multiball indicating what started 
             key: greedomb
             show_tokens:
                 led: greedolights
@@ -337,7 +337,7 @@ show_player:
             speed: 1
             loops: 6
         
-        flash:          #flashes rescue lights duration of multiball indicating what started and also super jackpots
+        flash:          #flashes rescue lights beginning of multiball indicating what started
             key: leiamb
             show_tokens:
                 leds: leialights
@@ -365,7 +365,7 @@ show_player:
             speed: 1
             loops: 6
 
-        flash:          #flashes rescue lights duration of multiball indicating what started and also super jackpots
+        flash:          #flashes rescue lights beginning of multiball indicating what started
             key: rescuemb
             show_tokens:
                 leds: rescuelights
@@ -392,6 +392,14 @@ show_player:
             priority: 1000
             speed: 1
             loops: 6
+        
+        flash:          #flashes droid lights beginning of multiball indicating what started
+            key: droidmb
+            show_tokens:
+                leds: droidlights
+            speed: 4
+            priority: 1000
+            loops: 10
 
     multiball_deathstar_mball_started:
         P1_scoreFlash:
@@ -407,6 +415,14 @@ show_player:
             priority: 1000
             speed: 1
             loops: 6
+        
+        flash:          #flashes deathstar lights beginning of multiball indicating what started
+            key: dsmb
+            show_tokens:
+                leds: dslights
+            speed: 4
+            priority: 2000
+            loops: 10
 
     multiball_starwars_mball_started:
         P1_scoreFlash:
@@ -422,6 +438,14 @@ show_player:
             priority: 1000
             speed: 1
             loops: 6
+
+        flash:          #flashes deathstar and droid lights beginning of multiball indicating what started
+            key: swmb
+            show_tokens:
+                leds: dslights, droidlights
+            speed: 4
+            priority: 2000
+            loops: 10
 
     multiball_alderaan_mball_started{current_player.number==1}:
         P2_altFlash:
