@@ -477,20 +477,6 @@ lights:
 
 
     
-   
-    # l_pf_gi17:
-    #     type: grbw
-    #     previous: l_pf_gi16
-    #     default_on_color: color_pf_gi
-    #     tags: gi_pf
-    # l_pf_gi18:
-    #     type: grbw
-    #     previous: l_pf_gi17
-    #     default_on_color: color_pf_gi
-    #     tags: gi_pf
-
-
-#  CABINET LIGHTS  COBRAPIN NUMBERING  THERE ARE NONE
 
 
 # # BACKBOX LIGHTS  COBRAPIN NUMBERING OFF SATELLITE BOARD

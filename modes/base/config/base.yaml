@@ -132,7 +132,7 @@ shots:
             - start_droid_multiball
             - start_deathstar_multiball
             - start_starwars_multiball
-            - mode_base_started
+            - ball_started
     left_inlane:
         switch: s_l_inlane
         advance_events: mode_base_starting
@@ -142,7 +142,7 @@ shots:
     right_outlane:
         switch: s_r_outlane
         advance_events: 
-            - mode_base_started{current_player.ball==3 and current_player.mission_count==0 and device.state_machines.multiballs.state=="start"} 
+            - ball_started{is_extra_ball==False and current_player.ball==3 and current_player.mission_count==0 and device.state_machines.multiballs.state=="start"} 
             - left_outlane_hit{game.balls_in_play==1}
         profile: p_noadvance
         show_tokens:
@@ -151,7 +151,7 @@ shots:
             - start_droid_multiball
             - start_deathstar_multiball
             - start_starwars_multiball
-            - mode_base_started{not (current_player.ball==3 and current_player.mission_count==0 and device.state_machines.multiballs.state=="start")} 
+            - ball_started{not (is_extra_ball==False and current_player.ball==3 and current_player.mission_count==0 and device.state_machines.multiballs.state=="start")} 
     right_inlane:
         switch: s_r_inlane
         profile: p_noadvance
@@ -188,7 +188,8 @@ shots:
 extra_balls:
     pity_extra_ball:                    #pity extra ball on ball 3
         award_events: outlanes_lit_hit
-        group: main
+        group: pity
+
 
 #
 #############################################################
@@ -383,7 +384,7 @@ achievements:
     train:
         start_enabled: True
         start_events: ball_started, achievement_train_state_enabled
-        reset_events: reset_missions, multiball_starwars_mball_ended, multiball_deathstar_mball_ended, multiball_droid_mball_ended
+        reset_events: reset_missions  #, multiball_starwars_mball_ended, multiball_deathstar_mball_ended, multiball_droid_mball_ended
         show_tokens:
             led: l_train
         show_when_completed: on
@@ -393,7 +394,7 @@ achievements:
     rescue:
         start_enabled: True
         start_events: ball_started, achievement_rescue_state_enabled
-        reset_events: reset_missions, multiball_starwars_mball_ended, multiball_deathstar_mball_ended, multiball_droid_mball_ended
+        reset_events: reset_missions  #, multiball_starwars_mball_ended, multiball_deathstar_mball_ended, multiball_droid_mball_ended
         show_tokens:
             led: l_rescue
         show_when_completed: on
@@ -403,7 +404,7 @@ achievements:
     escape:
         start_enabled: True
         start_events: ball_started, achievement_escape_state_enabled
-        reset_events: reset_missions, multiball_starwars_mball_ended, multiball_deathstar_mball_ended, multiball_droid_mball_ended
+        reset_events: reset_missions  #, multiball_starwars_mball_ended, multiball_deathstar_mball_ended, multiball_droid_mball_ended
         show_tokens:
             led: l_escape
         show_when_completed: on
@@ -413,7 +414,7 @@ achievements:
     deliver:
         start_enabled: True
         start_events: ball_started, achievement_deliver_state_enabled
-        reset_events: reset_missions, multiball_starwars_mball_ended, multiball_deathstar_mball_ended, multiball_droid_mball_ended
+        reset_events: reset_missions  #, multiball_starwars_mball_ended, multiball_deathstar_mball_ended, multiball_droid_mball_ended
         show_tokens:
             led: l_deliver
         show_when_completed: on
@@ -507,6 +508,8 @@ timers:
 state_machines:
     tnm:
         persist_state: True
+        starting_state: start
+        
         states:
             start:
                 label: no MB completed
@@ -574,3 +577,275 @@ state_machines:
             - source: droid_sw_complete
               target: all_complete
               events: multiball_deathstar_mball_started
+
+###################################
+########  SCORE DISPLAY SHOWS
+###################################
+show_player:
+
+    logicblock_super_spins_complete{current_player.number==1}:
+        P2_triFlash:
+            show_tokens:
+                txt: " SUPER  "
+                txt2: "SPINNER "
+                txt3: "  ACTIVE "
+            priority: 1000
+            speed: 1
+            loops: 5
+
+    logicblock_super_spins_complete{current_player.number==2}:
+        P1_triFlash:
+            show_tokens:
+                txt: " SUPER  "
+                txt2: "SPINNER "
+                txt3: " ACTIVE "
+            priority: 1000
+            speed: 1
+            loops: 5
+
+    logicblock_super_droid_complete{current_player.number==1}:
+        P2_triFlash:
+            show_tokens:
+                txt: " SUPER  "
+                txt2: "  DROID "
+                txt3: " ACTIVE "
+            priority: 1000
+            speed: 1
+            loops: 5
+
+    logicblock_super_droid_complete{current_player.number==2}: 
+        P1_triFlash:
+            show_tokens:
+                txt: " SUPER  "
+                txt2: "  DROID "
+                txt3: " ACTIVE "
+            priority: 1000
+            speed: 1
+            loops: 5
+
+    jackpot{current_player.number==1}:
+        P2_scoreFlash:
+            show_tokens:
+                txt: "JACKPOT "
+            priority: 1000
+            speed: 1
+            loops: 5
+
+    jackpot{current_player.number==2}:
+        P1_scoreFlash:
+            show_tokens:
+                txt: "JACKPOT "
+            priority: 1000
+            speed: 1
+            loops: 5
+
+    super_jackpot{current_player.number==1}:
+        P2_altFlash:
+            show_tokens:
+                txt: " SUPER  "
+                txt2: " JACKPOT"
+            priority: 1000
+            speed: 1
+            loops: 5
+
+    super_jackpot{current_player.number==2}:
+        P1_altFlash:
+            show_tokens:
+                txt: " SUPER  "
+                txt2: " JACKPOT"
+            priority: 1000
+            speed: 1
+            loops: 5
+
+    extra_ball_awarded:
+        P1_scoreFlash:
+            show_tokens:
+                txt: " EXTRA  "
+            priority: 1000
+            speed: 1
+            loops: 5
+
+        P2_scoreFlash:
+            show_tokens:
+                txt3: "  BALL  "
+            priority: 1000
+            speed: 1
+            loops: 5
+  
+    multiball_greedo_insta_mb_started:
+        P1_scoreFlash:
+            show_tokens:
+                txt: "SHOOT1ST"
+            priority: 1000
+            speed: 1
+            loops: 5
+    
+        P2_scoreFlash:
+            show_tokens:
+                txt: "MULTIBAL"
+            priority: 1000
+            speed: 1
+            loops: 5
+
+        flash:           #flashes greedo lights beginning of multiball indicating what started 
+            key: greedomb
+            show_tokens:
+                led: greedolights
+            speed: 5
+            priority: 1000
+            loops: 10
+    
+    multiball_greedo_insta_mb_ended:
+        flash:
+            key: greedomb
+            action: stop
+
+    multiball_leia_insta_mb_started:
+        P1_scoreFlash:
+            show_tokens:
+                txt: "  LEIA  "
+            priority: 1000
+            speed: 1
+            loops: 6
+
+        P2_scoreFlash:
+            show_tokens:
+                txt: "MULTIBAL"
+            priority: 1000
+            speed: 1
+            loops: 6
+        
+        flash:          #flashes rescue lights beginning of multiball indicating what started
+            key: leiamb
+            show_tokens:
+                leds: leialights
+            speed: 5
+            priority: 1000
+            loops: 10
+    
+    multiball_leia_insta_mb_ended:
+        flash:
+            key: leiamb
+            action: stop
+    
+    multiball_rescue_insta_mb_started:
+        P1_scoreFlash:
+            show_tokens:
+                txt: " RESCUE "
+            priority: 1000
+            speed: 1
+            loops: 6
+
+        P2_scoreFlash:
+            show_tokens:
+                txt: "MULTIBAL"
+            priority: 1000
+            speed: 1
+            loops: 6
+
+        flash:          #flashes rescue lights beginning of multiball indicating what started
+            key: rescuemb
+            show_tokens:
+                leds: rescuelights
+            speed: 5
+            priority: 1000
+            loops: 10
+    
+    multiball_rescue_insta_mb_ended:
+        flash:
+            key: rescuemb
+            action: stop
+   
+    multiball_droid_mball_started:
+        P1_scoreFlash:
+            show_tokens:
+                txt: " DROID  "
+            priority: 1000
+            speed: 1
+            loops: 6
+    
+        P2_scoreFlash:
+            show_tokens:
+                txt: "MULTIBAL"
+            priority: 1000
+            speed: 1
+            loops: 6
+        
+        flash:          #flashes droid lights beginning of multiball indicating what started
+            key: droidmb
+            show_tokens:
+                leds: droidlights
+            speed: 5
+            priority: 1000
+            loops: 10
+
+    multiball_deathstar_mball_started:
+        P1_scoreFlash:
+            show_tokens:
+                txt: "DEATHSTR"
+            priority: 1000
+            speed: 1
+            loops: 6
+
+        P2_scoreFlash:
+            show_tokens:
+                txt: "MULTIBAL"
+            priority: 1000
+            speed: 1
+            loops: 6
+        
+        flash:          #flashes deathstar lights beginning of multiball indicating what started
+            key: dsmb
+            show_tokens:
+                leds: dslights
+            speed: 5
+            priority: 2000
+            loops: 10
+
+    multiball_starwars_mball_started:
+        P1_scoreFlash:
+            show_tokens:
+                txt: "STARWARS"
+            priority: 1000
+            speed: 1
+            loops: 6
+
+        P2_scoreFlash:
+            show_tokens:
+                txt: "MULTIBAL"
+            priority: 1000
+            speed: 1
+            loops: 6
+
+        flash:          #flashes deathstar and droid lights beginning of multiball indicating what started
+            key: swmb
+            show_tokens:
+                leds: dslights, droidlights
+            speed: 5
+            priority: 2000
+            loops: 10
+
+    multiball_alderaan_mball_started{current_player.number==1}:
+        P2_altFlash:
+            show_tokens:
+                txt: "ALDERAAN"
+                txt2: "BLOWITUP"
+            priority: 1000
+            key: alderaan
+            speed: 2
+            loops: -1
+
+    multiball_alderaan_mball_started{current_player.number==2}:
+        P1_altFlash:
+            show_tokens:
+                txt: "ALDERAAN"
+                txt2: "BLOWITUP"
+            priority: 1000
+            key: alderaan
+            speed: 2
+            loops: -1
+
+    multiball_alderaan_mball_ended:
+        alderaan: stop
+  
+

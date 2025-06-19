@@ -60,7 +60,7 @@
 - time: +125ms
   coils:
     c_chime_1: pulse
-- time: +250ms
-  coils:
-    c_chime_0: pulse
+# - time: +250ms
+#   coils:
+#     c_chime_0: pulse
 

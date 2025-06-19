@@ -1,0 +1,4463 @@
+#config_version=6
+# STAR WARS
+
+mode:
+    start_events: dingwalls_hit
+    stop_events: timer_tnm_light_show_stopped
+    priority: 70000
+
+
+timers:
+    tnm_light_show:
+        start_value: 0
+        end_value: 100
+        tick_interval: "0.100"
+        start_running: True
+
+light_player:
+    mode_tnm_attract_started:
+        inserts: off
+        gi_pf: off
+        gi_bg: off
+        bg_lights: off
+
+event_player:
+    timer_tnm_light_show_tick:
+        - twinkle_1
+        - twinkle_2
+        - twinkle_3
+        - twinkle_4
+        - twinkle_5
+
+random_event_player:
+    twinkle_1:
+        events:
+            - l_plans_3
+            - l_pf_gi1
+            - l_pf_gi15
+            - l_plans_2
+            - l_pf_gi2
+            - l_plans_1
+            - l_pf_gi3
+            - l_pf_gi4
+            - l_portal
+            - l_pf_gi5
+            - l_pf_gi16
+            - l_spinner
+            - l_escape_3
+            - l_escape_2
+            - l_escape_1
+            - l_pf_gi6
+            - l_pf_gi7
+            - l_leia_4
+            - l_leia_3
+            - l_leia_2
+            - l_leia_1
+            - l_pf_gi8
+            - l_rescue_5
+            - l_rescue_4
+            - l_rescue_3
+            - l_rescue_2
+            - l_rescue_1
+            - l_greedo_1
+            - l_advance_1
+            - l_advance_2
+            - l_advance_3
+            - l_shoot_first
+            - l_greedo_2
+            - l_greedo_3
+            - l_droid_pop
+            - l_rebal_pop
+            - l_pf_gi9
+            - l_pf_gi10
+            - l_droid_lock
+            - l_advance_5
+            - l_advance_6
+            - l_train_6
+            - l_train_5
+            - l_advance_4
+            - l_train_4
+            - l_train_3
+            - l_train_2
+            - l_train_1
+            - l_bonus_5x
+            - l_pf_gi11
+            - l_l_inlane
+            - l_l_outlane
+            - l_pf_gi12
+            - l_bonus_4x
+            - l_bonus_3x
+            - l_bonus_2x
+            - l_bonus_1
+            - l_bonus_2
+            - l_bonus_3
+            - l_bonus_4
+            - l_train
+            - l_rescue
+            - l_shootagain
+            - l_escape
+            - l_deliver
+            - l_bonus_5
+            - l_bonus_6
+            - l_bonus_7
+            - l_bonus_8
+            - l_bonus_9
+            - l_bonus_10
+            - l_bonus_20
+            - l_pf_gi13
+            - l_r_inlane
+            - l_r_outlane
+            - l_pf_gi14
+            - l_bg_match
+            - l_bg_r2d2
+            - l_bg_luke3
+            - l_bg_c3p0
+            - l_bg_obiwan
+            - l_bg_tilt
+            - l_bg_sw0
+            - l_bg_sw1
+            - l_bg_sw2
+            - l_bg_sw3
+            - l_bg_sw4
+            - l_bg_leia0
+            - l_bg_leia1
+            - l_bg_leia2
+            - l_bg_gameover
+            - l_bg_chewie
+            - l_bg_han
+            - l_bg_luke0
+            - l_bg_luke1
+            - l_bg_luke2
+            - l_bg_shootagain
+            - l_bg_bip
+
+    twinkle_2:
+        events:
+            - 2l_plans_3
+            - 2l_pf_gi1
+            - 2l_pf_gi15
+            - 2l_plans_2
+            - 2l_pf_gi2
+            - 2l_plans_1
+            - 2l_pf_gi3
+            - 2l_pf_gi4
+            - 2l_portal
+            - 2l_pf_gi5
+            - 2l_pf_gi16
+            - 2l_spinner
+            - 2l_escape_3
+            - 2l_escape_2
+            - 2l_escape_1
+            - 2l_pf_gi6
+            - 2l_pf_gi7
+            - 2l_leia_4
+            - 2l_leia_3
+            - 2l_leia_2
+            - 2l_leia_1
+            - 2l_pf_gi8
+            - 2l_rescue_5
+            - 2l_rescue_4
+            - 2l_rescue_3
+            - 2l_rescue_2
+            - 2l_rescue_1
+            - 2l_greedo_1
+            - 2l_advance_1
+            - 2l_advance_2
+            - 2l_advance_3
+            - 2l_shoot_first
+            - 2l_greedo_2
+            - 2l_greedo_3
+            - 2l_droid_pop
+            - 2l_rebal_pop
+            - 2l_pf_gi9
+            - 2l_pf_gi10
+            - 2l_droid_lock
+            - 2l_advance_5
+            - 2l_advance_6
+            - 2l_train_6
+            - 2l_train_5
+            - 2l_advance_4
+            - 2l_train_4
+            - 2l_train_3
+            - 2l_train_2
+            - 2l_train_1
+            - 2l_bonus_5x
+            - 2l_pf_gi11
+            - 2l_l_inlane
+            - 2l_l_outlane
+            - 2l_pf_gi12
+            - 2l_bonus_4x
+            - 2l_bonus_3x
+            - 2l_bonus_2x
+            - 2l_bonus_1
+            - 2l_bonus_2
+            - 2l_bonus_3
+            - 2l_bonus_4
+            - 2l_train
+            - 2l_rescue
+            - 2l_shootagain
+            - 2l_escape
+            - 2l_deliver
+            - 2l_bonus_5
+            - 2l_bonus_6
+            - 2l_bonus_7
+            - 2l_bonus_8
+            - 2l_bonus_9
+            - 2l_bonus_10
+            - 2l_bonus_20
+            - 2l_pf_gi13
+            - 2l_r_inlane
+            - 2l_r_outlane
+            - 2l_pf_gi14
+            - 2l_bg_match
+            - 2l_bg_r2d2
+            - 2l_bg_luke3
+            - 2l_bg_c3p0
+            - 2l_bg_obiwan
+            - 2l_bg_tilt
+            - 2l_bg_sw0
+            - 2l_bg_sw1
+            - 2l_bg_sw2
+            - 2l_bg_sw3
+            - 2l_bg_sw4
+            - 2l_bg_leia0
+            - 2l_bg_leia1
+            - 2l_bg_leia2
+            - 2l_bg_gameover
+            - 2l_bg_chewie
+            - 2l_bg_han
+            - 2l_bg_luke0
+            - 2l_bg_luke1
+            - 2l_bg_luke2
+            - 2l_bg_shootagain
+            - 2l_bg_bip
+
+    twinkle_3:
+        events:
+            - 3l_plans_3
+            - 3l_pf_gi1
+            - 3l_pf_gi15
+            - 3l_plans_2
+            - 3l_pf_gi2
+            - 3l_plans_1
+            - 3l_pf_gi3
+            - 3l_pf_gi4
+            - 3l_portal
+            - 3l_pf_gi5
+            - 3l_pf_gi16
+            - 3l_spinner
+            - 3l_escape_3
+            - 3l_escape_2
+            - 3l_escape_1
+            - 3l_pf_gi6
+            - 3l_pf_gi7
+            - 3l_leia_4
+            - 3l_leia_3
+            - 3l_leia_2
+            - 3l_leia_1
+            - 3l_pf_gi8
+            - 3l_rescue_5
+            - 3l_rescue_4
+            - 3l_rescue_3
+            - 3l_rescue_2
+            - 3l_rescue_1
+            - 3l_greedo_1
+            - 3l_advance_1
+            - 3l_advance_2
+            - 3l_advance_3
+            - 3l_shoot_first
+            - 3l_greedo_2
+            - 3l_greedo_3
+            - 3l_droid_pop
+            - 3l_rebal_pop
+            - 3l_pf_gi9
+            - 3l_pf_gi10
+            - 3l_droid_lock
+            - 3l_advance_5
+            - 3l_advance_6
+            - 3l_train_6
+            - 3l_train_5
+            - 3l_advance_4
+            - 3l_train_4
+            - 3l_train_3
+            - 3l_train_2
+            - 3l_train_1
+            - 3l_bonus_5x
+            - 3l_pf_gi11
+            - 3l_l_inlane
+            - 3l_l_outlane
+            - 3l_pf_gi12
+            - 3l_bonus_4x
+            - 3l_bonus_3x
+            - 3l_bonus_2x
+            - 3l_bonus_1
+            - 3l_bonus_2
+            - 3l_bonus_3
+            - 3l_bonus_4
+            - 3l_train
+            - 3l_rescue
+            - 3l_shootagain
+            - 3l_escape
+            - 3l_deliver
+            - 3l_bonus_5
+            - 3l_bonus_6
+            - 3l_bonus_7
+            - 3l_bonus_8
+            - 3l_bonus_9
+            - 3l_bonus_10
+            - 3l_bonus_20
+            - 3l_pf_gi13
+            - 3l_r_inlane
+            - 3l_r_outlane
+            - 3l_pf_gi14
+            - 3l_bg_match
+            - 3l_bg_r2d2
+            - 3l_bg_luke3
+            - 3l_bg_c3p0
+            - 3l_bg_obiwan
+            - 3l_bg_tilt
+            - 3l_bg_sw0
+            - 3l_bg_sw1
+            - 3l_bg_sw2
+            - 3l_bg_sw3
+            - 3l_bg_sw4
+            - 3l_bg_leia0
+            - 3l_bg_leia1
+            - 3l_bg_leia2
+            - 3l_bg_gameover
+            - 3l_bg_chewie
+            - 3l_bg_han
+            - 3l_bg_luke0
+            - 3l_bg_luke1
+            - 3l_bg_luke2
+            - 3l_bg_shootagain
+            - 3l_bg_bip
+
+    twinkle_4:
+        events:
+            - 4l_plans_3
+            - 4l_pf_gi1
+            - 4l_pf_gi15
+            - 4l_plans_2
+            - 4l_pf_gi2
+            - 4l_plans_1
+            - 4l_pf_gi3
+            - 4l_pf_gi4
+            - 4l_portal
+            - 4l_pf_gi5
+            - 4l_pf_gi16
+            - 4l_spinner
+            - 4l_escape_3
+            - 4l_escape_2
+            - 4l_escape_1
+            - 4l_pf_gi6
+            - 4l_pf_gi7
+            - 4l_leia_4
+            - 4l_leia_3
+            - 4l_leia_2
+            - 4l_leia_1
+            - 4l_pf_gi8
+            - 4l_rescue_5
+            - 4l_rescue_4
+            - 4l_rescue_3
+            - 4l_rescue_2
+            - 4l_rescue_1
+            - 4l_greedo_1
+            - 4l_advance_1
+            - 4l_advance_2
+            - 4l_advance_3
+            - 4l_shoot_first
+            - 4l_greedo_2
+            - 4l_greedo_3
+            - 4l_droid_pop
+            - 4l_rebal_pop
+            - 4l_pf_gi9
+            - 4l_pf_gi10
+            - 4l_droid_lock
+            - 4l_advance_5
+            - 4l_advance_6
+            - 4l_train_6
+            - 4l_train_5
+            - 4l_advance_4
+            - 4l_train_4
+            - 4l_train_3
+            - 4l_train_2
+            - 4l_train_1
+            - 4l_bonus_5x
+            - 4l_pf_gi11
+            - 4l_l_inlane
+            - 4l_l_outlane
+            - 4l_pf_gi12
+            - 4l_bonus_4x
+            - 4l_bonus_3x
+            - 4l_bonus_2x
+            - 4l_bonus_1
+            - 4l_bonus_2
+            - 4l_bonus_3
+            - 4l_bonus_4
+            - 4l_train
+            - 4l_rescue
+            - 4l_shootagain
+            - 4l_escape
+            - 4l_deliver
+            - 4l_bonus_5
+            - 4l_bonus_6
+            - 4l_bonus_7
+            - 4l_bonus_8
+            - 4l_bonus_9
+            - 4l_bonus_10
+            - 4l_bonus_20
+            - 4l_pf_gi13
+            - 4l_r_inlane
+            - 4l_r_outlane
+            - 4l_pf_gi14
+            - 4l_bg_match
+            - 4l_bg_r2d2
+            - 4l_bg_luke3
+            - 4l_bg_c3p0
+            - 4l_bg_obiwan
+            - 4l_bg_tilt
+            - 4l_bg_sw0
+            - 4l_bg_sw1
+            - 4l_bg_sw2
+            - 4l_bg_sw3
+            - 4l_bg_sw4
+            - 4l_bg_leia0
+            - 4l_bg_leia1
+            - 4l_bg_leia2
+            - 4l_bg_gameover
+            - 4l_bg_chewie
+            - 4l_bg_han
+            - 4l_bg_luke0
+            - 4l_bg_luke1
+            - 4l_bg_luke2
+            - 4l_bg_shootagain
+            - 4l_bg_bip
+
+    twinkle_5:
+        events:
+            - 5l_plans_3
+            - 5l_pf_gi1
+            - 5l_pf_gi15
+            - 5l_plans_2
+            - 5l_pf_gi2
+            - 5l_plans_1
+            - 5l_pf_gi3
+            - 5l_pf_gi4
+            - 5l_portal
+            - 5l_pf_gi5
+            - 5l_pf_gi16
+            - 5l_spinner
+            - 5l_escape_3
+            - 5l_escape_2
+            - 5l_escape_1
+            - 5l_pf_gi6
+            - 5l_pf_gi7
+            - 5l_leia_4
+            - 5l_leia_3
+            - 5l_leia_2
+            - 5l_leia_1
+            - 5l_pf_gi8
+            - 5l_rescue_5
+            - 5l_rescue_4
+            - 5l_rescue_3
+            - 5l_rescue_2
+            - 5l_rescue_1
+            - 5l_greedo_1
+            - 5l_advance_1
+            - 5l_advance_2
+            - 5l_advance_3
+            - 5l_shoot_first
+            - 5l_greedo_2
+            - 5l_greedo_3
+            - 5l_droid_pop
+            - 5l_rebal_pop
+            - 5l_pf_gi9
+            - 5l_pf_gi10
+            - 5l_droid_lock
+            - 5l_advance_5
+            - 5l_advance_6
+            - 5l_train_6
+            - 5l_train_5
+            - 5l_advance_4
+            - 5l_train_4
+            - 5l_train_3
+            - 5l_train_2
+            - 5l_train_1
+            - 5l_bonus_5x
+            - 5l_pf_gi11
+            - 5l_l_inlane
+            - 5l_l_outlane
+            - 5l_pf_gi12
+            - 5l_bonus_4x
+            - 5l_bonus_3x
+            - 5l_bonus_2x
+            - 5l_bonus_1
+            - 5l_bonus_2
+            - 5l_bonus_3
+            - 5l_bonus_4
+            - 5l_train
+            - 5l_rescue
+            - 5l_shootagain
+            - 5l_escape
+            - 5l_deliver
+            - 5l_bonus_5
+            - 5l_bonus_6
+            - 5l_bonus_7
+            - 5l_bonus_8
+            - 5l_bonus_9
+            - 5l_bonus_10
+            - 5l_bonus_20
+            - 5l_pf_gi13
+            - 5l_r_inlane
+            - 5l_r_outlane
+            - 5l_pf_gi14
+            - 5l_bg_match
+            - 5l_bg_r2d2
+            - 5l_bg_luke3
+            - 5l_bg_c3p0
+            - 5l_bg_obiwan
+            - 5l_bg_tilt
+            - 5l_bg_sw0
+            - 5l_bg_sw1
+            - 5l_bg_sw2
+            - 5l_bg_sw3
+            - 5l_bg_sw4
+            - 5l_bg_leia0
+            - 5l_bg_leia1
+            - 5l_bg_leia2
+            - 5l_bg_gameover
+            - 5l_bg_chewie
+            - 5l_bg_han
+            - 5l_bg_luke0
+            - 5l_bg_luke1
+            - 5l_bg_luke2
+            - 5l_bg_shootagain
+            - 5l_bg_bip
+
+show_player:
+
+    l_plans_3:
+        flash:
+            key: l_plans_3
+            show_tokens: 
+                led: l_plans_3
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_pf_gi1:
+        flash:
+            key: l_pf_gi1
+            show_tokens: 
+                led: l_pf_gi1
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_pf_gi15:
+        flash:
+            key: l_pf_gi15
+            show_tokens: 
+                led: l_pf_gi15
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_plans_2:
+        flash:
+            key: l_plans_2
+            show_tokens: 
+                led: l_plans_2
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_pf_gi2:
+        flash:
+            key: l_pf_gi2
+            show_tokens: 
+                led: l_pf_gi2
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_plans_1:
+        flash:
+            key: l_plans_1
+            show_tokens: 
+                led: l_plans_1
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_pf_gi3:
+        flash:
+            key: l_pf_gi3
+            show_tokens: 
+                led: l_pf_gi3
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_pf_gi4:
+        flash:
+            key: l_pf_gi4
+            show_tokens: 
+                led: l_pf_gi4
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_portal:
+        flash:
+            key: l_portal
+            show_tokens: 
+                led: l_portal
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_pf_gi5:
+        flash:
+            key: l_pf_gi5
+            show_tokens: 
+                led: l_pf_gi5
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_pf_gi16:
+        flash:
+            key: l_pf_gi16
+            show_tokens: 
+                led: l_pf_gi16
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_spinner:
+        flash:
+            key: l_spinner
+            show_tokens: 
+                led: l_spinner
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_escape_3:
+        flash:
+            key: l_escape_3
+            show_tokens: 
+                led: l_escape_3
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_escape_2:
+        flash:
+            key: l_escape_2
+            show_tokens: 
+                led: l_escape_2
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_escape_1:
+        flash:
+            key: l_escape_1
+            show_tokens: 
+                led: l_escape_1
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_pf_gi6:
+        flash:
+            key: l_pf_gi6
+            show_tokens: 
+                led: l_pf_gi6
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_pf_gi7:
+        flash:
+            key: l_pf_gi7
+            show_tokens: 
+                led: l_pf_gi7
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_leia_4:
+        flash:
+            key: l_leia_4
+            show_tokens: 
+                led: l_leia_4
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_leia_3:
+        flash:
+            key: l_leia_3
+            show_tokens: 
+                led: l_leia_3
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_leia_2:
+        flash:
+            key: l_leia_2
+            show_tokens: 
+                led: l_leia_2
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_leia_1:
+        flash:
+            key: l_leia_1
+            show_tokens: 
+                led: l_leia_1
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_pf_gi8:
+        flash:
+            key: l_pf_gi8
+            show_tokens: 
+                led: l_pf_gi8
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_rescue_5:
+        flash:
+            key: l_rescue_5
+            show_tokens: 
+                led: l_rescue_5
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_rescue_4:
+        flash:
+            key: l_rescue_4
+            show_tokens: 
+                led: l_rescue_4
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_rescue_3:
+        flash:
+            key: l_rescue_3
+            show_tokens: 
+                led: l_rescue_3
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_rescue_2:
+        flash:
+            key: l_rescue_2
+            show_tokens: 
+                led: l_rescue_2
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_rescue_1:
+        flash:
+            key: l_rescue_1
+            show_tokens: 
+                led: l_rescue_1
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_greedo_1:
+        flash:
+            key: l_greedo_1
+            show_tokens: 
+                led: l_greedo_1
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_advance_1:
+        flash:
+            key: l_advance_1
+            show_tokens: 
+                led: l_advance_1
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_advance_2:
+        flash:
+            key: l_advance_2
+            show_tokens: 
+                led: l_advance_2
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_advance_3:
+        flash:
+            key: l_advance_3
+            show_tokens: 
+                led: l_advance_3
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_shoot_first:
+        flash:
+            key: l_shoot_first
+            show_tokens: 
+                led: l_shoot_first
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_greedo_2:
+        flash:
+            key: l_greedo_2
+            show_tokens: 
+                led: l_greedo_2
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_greedo_3:
+        flash:
+            key: l_greedo_3
+            show_tokens: 
+                led: l_greedo_3
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_droid_pop:
+        flash:
+            key: l_droid_pop
+            show_tokens: 
+                led: l_droid_pop
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_rebal_pop:
+        flash:
+            key: l_rebal_pop
+            show_tokens: 
+                led: l_rebal_pop
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_pf_gi9:
+        flash:
+            key: l_pf_gi9
+            show_tokens: 
+                led: l_pf_gi9
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_pf_gi10:
+        flash:
+            key: l_pf_gi10
+            show_tokens: 
+                led: l_pf_gi10
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_droid_lock:
+        flash:
+            key: l_droid_lock
+            show_tokens: 
+                led: l_droid_lock
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_advance_5:
+        flash:
+            key: l_advance_5
+            show_tokens: 
+                led: l_advance_5
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_advance_6:
+        flash:
+            key: l_advance_6
+            show_tokens: 
+                led: l_advance_6
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_train_6:
+        flash:
+            key: l_train_6
+            show_tokens: 
+                led: l_train_6
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_train_5:
+        flash:
+            key: l_train_5
+            show_tokens: 
+                led: l_train_5
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_advance_4:
+        flash:
+            key: l_advance_4
+            show_tokens: 
+                led: l_advance_4
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_train_4:
+        flash:
+            key: l_train_4
+            show_tokens: 
+                led: l_train_4
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_train_3:
+        flash:
+            key: l_train_3
+            show_tokens: 
+                led: l_train_3
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_train_2:
+        flash:
+            key: l_train_2
+            show_tokens: 
+                led: l_train_2
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_train_1:
+        flash:
+            key: l_train_1
+            show_tokens: 
+                led: l_train_1
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_bonus_5x:
+        flash:
+            key: l_bonus_5x
+            show_tokens: 
+                led: l_bonus_5x
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_pf_gi11:
+        flash:
+            key: l_pf_gi11
+            show_tokens: 
+                led: l_pf_gi11
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_l_inlane:
+        flash:
+            key: l_l_inlane
+            show_tokens: 
+                led: l_l_inlane
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_l_outlane:
+        flash:
+            key: l_l_outlane
+            show_tokens: 
+                led: l_l_outlane
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_pf_gi12:
+        flash:
+            key: l_pf_gi12
+            show_tokens: 
+                led: l_pf_gi12
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_bonus_4x:
+        flash:
+            key: l_bonus_4x
+            show_tokens: 
+                led: l_bonus_4x
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_bonus_3x:
+        flash:
+            key: l_bonus_3x
+            show_tokens: 
+                led: l_bonus_3x
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_bonus_2x:
+        flash:
+            key: l_bonus_2x
+            show_tokens: 
+                led: l_bonus_2x
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_bonus_1:
+        flash:
+            key: l_bonus_1
+            show_tokens: 
+                led: l_bonus_1
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_bonus_2:
+        flash:
+            key: l_bonus_2
+            show_tokens: 
+                led: l_bonus_2
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_bonus_3:
+        flash:
+            key: l_bonus_3
+            show_tokens: 
+                led: l_bonus_3
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_bonus_4:
+        flash:
+            key: l_bonus_4
+            show_tokens: 
+                led: l_bonus_4
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_train:
+        flash:
+            key: l_train
+            show_tokens: 
+                led: l_train
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_rescue:
+        flash:
+            key: l_rescue
+            show_tokens: 
+                led: l_rescue
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_shootagain:
+        flash:
+            key: l_shootagain
+            show_tokens: 
+                led: l_shootagain
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_escape:
+        flash:
+            key: l_escape
+            show_tokens: 
+                led: l_escape
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_deliver:
+        flash:
+            key: l_deliver
+            show_tokens: 
+                led: l_deliver
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_bonus_5:
+        flash:
+            key: l_bonus_5
+            show_tokens: 
+                led: l_bonus_5
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_bonus_6:
+        flash:
+            key: l_bonus_6
+            show_tokens: 
+                led: l_bonus_6
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_bonus_7:
+        flash:
+            key: l_bonus_7
+            show_tokens: 
+                led: l_bonus_7
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_bonus_8:
+        flash:
+            key: l_bonus_8
+            show_tokens: 
+                led: l_bonus_8
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_bonus_9:
+        flash:
+            key: l_bonus_9
+            show_tokens: 
+                led: l_bonus_9
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_bonus_10:
+        flash:
+            key: l_bonus_10
+            show_tokens: 
+                led: l_bonus_10
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_bonus_20:
+        flash:
+            key: l_bonus_20
+            show_tokens: 
+                led: l_bonus_20
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_pf_gi13:
+        flash:
+            key: l_pf_gi13
+            show_tokens: 
+                led: l_pf_gi13
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_r_inlane:
+        flash:
+            key: l_r_inlane
+            show_tokens: 
+                led: l_r_inlane
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_r_outlane:
+        flash:
+            key: l_r_outlane
+            show_tokens: 
+                led: l_r_outlane
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_pf_gi14:
+        flash:
+            key: l_pf_gi14
+            show_tokens: 
+                led: l_pf_gi14
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_bg_match:
+        flash:
+            key: l_bg_match
+            show_tokens: 
+                led: l_bg_match
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_bg_r2d2:
+        flash:
+            key: l_bg_r2d2
+            show_tokens: 
+                led: l_bg_r2d2
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_bg_luke3:
+        flash:
+            key: l_bg_luke3
+            show_tokens: 
+                led: l_bg_luke3
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_bg_c3p0:
+        flash:
+            key: l_bg_c3p0
+            show_tokens: 
+                led: l_bg_c3p0
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_bg_obiwan:
+        flash:
+            key: l_bg_obiwan
+            show_tokens: 
+                led: l_bg_obiwan
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_bg_tilt:
+        flash:
+            key: l_bg_tilt
+            show_tokens: 
+                led: l_bg_tilt
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_bg_sw0:
+        flash:
+            key: l_bg_sw0
+            show_tokens: 
+                led: l_bg_sw0
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_bg_sw1:
+        flash:
+            key: l_bg_sw1
+            show_tokens: 
+                led: l_bg_sw1
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_bg_sw2:
+        flash:
+            key: l_bg_sw2
+            show_tokens: 
+                led: l_bg_sw2
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_bg_sw3:
+        flash:
+            key: l_bg_sw3
+            show_tokens: 
+                led: l_bg_sw3
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_bg_sw4:
+        flash:
+            key: l_bg_sw4
+            show_tokens: 
+                led: l_bg_sw4
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_bg_leia0:
+        flash:
+            key: l_bg_leia0
+            show_tokens: 
+                led: l_bg_leia0
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_bg_leia1:
+        flash:
+            key: l_bg_leia1
+            show_tokens: 
+                led: l_bg_leia1
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_bg_leia2:
+        flash:
+            key: l_bg_leia2
+            show_tokens: 
+                led: l_bg_leia2
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_bg_gameover:
+        flash:
+            key: l_bg_gameover
+            show_tokens: 
+                led: l_bg_gameover
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_bg_chewie:
+        flash:
+            key: l_bg_chewie
+            show_tokens: 
+                led: l_bg_chewie
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_bg_han:
+        flash:
+            key: l_bg_han
+            show_tokens: 
+                led: l_bg_han
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_bg_luke0:
+        flash:
+            key: l_bg_luke0
+            show_tokens: 
+                led: l_bg_luke0
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_bg_luke1:
+        flash:
+            key: l_bg_luke1
+            show_tokens: 
+                led: l_bg_luke1
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_bg_luke2:
+        flash:
+            key: l_bg_luke2
+            show_tokens: 
+                led: l_bg_luke2
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_bg_shootagain:
+        flash:
+            key: l_bg_shootagain
+            show_tokens: 
+                led: l_bg_shootagain
+            speed: 3
+            loops: 0
+            priority: 80000
+    l_bg_bip:
+        flash:
+            key: l_bg_bip
+            show_tokens: 
+                led: l_bg_bip
+            speed: 3
+            loops: 0
+            priority: 80000
+
+    2l_plans_3:
+        flash:
+            key: 2l_plans_3
+            show_tokens: 
+                led: l_plans_3
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_pf_gi1:
+        flash:
+            key: 2l_pf_gi1
+            show_tokens: 
+                led: l_pf_gi1
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_pf_gi15:
+        flash:
+            key: 2l_pf_gi15
+            show_tokens: 
+                led: l_pf_gi15
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_plans_2:
+        flash:
+            key: 2l_plans_2
+            show_tokens: 
+                led: l_plans_2
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_pf_gi2:
+        flash:
+            key: 2l_pf_gi2
+            show_tokens: 
+                led: l_pf_gi2
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_plans_1:
+        flash:
+            key: 2l_plans_1
+            show_tokens: 
+                led: l_plans_1
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_pf_gi3:
+        flash:
+            key: 2l_pf_gi3
+            show_tokens: 
+                led: l_pf_gi3
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_pf_gi4:
+        flash:
+            key: 2l_pf_gi4
+            show_tokens: 
+                led: l_pf_gi4
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_portal:
+        flash:
+            key: 2l_portal
+            show_tokens: 
+                led: l_portal
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_pf_gi5:
+        flash:
+            key: 2l_pf_gi5
+            show_tokens: 
+                led: l_pf_gi5
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_pf_gi16:
+        flash:
+            key: 2l_pf_gi16
+            show_tokens: 
+                led: l_pf_gi16
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_spinner:
+        flash:
+            key: 2l_spinner
+            show_tokens: 
+                led: l_spinner
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_escape_3:
+        flash:
+            key: 2l_escape_3
+            show_tokens: 
+                led: l_escape_3
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_escape_2:
+        flash:
+            key: 2l_escape_2
+            show_tokens: 
+                led: l_escape_2
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_escape_1:
+        flash:
+            key: 2l_escape_1
+            show_tokens: 
+                led: l_escape_1
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_pf_gi6:
+        flash:
+            key: 2l_pf_gi6
+            show_tokens: 
+                led: l_pf_gi6
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_pf_gi7:
+        flash:
+            key: 2l_pf_gi7
+            show_tokens: 
+                led: l_pf_gi7
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_leia_4:
+        flash:
+            key: 2l_leia_4
+            show_tokens: 
+                led: l_leia_4
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_leia_3:
+        flash:
+            key: 2l_leia_3
+            show_tokens: 
+                led: l_leia_3
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_leia_2:
+        flash:
+            key: 2l_leia_2
+            show_tokens: 
+                led: l_leia_2
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_leia_1:
+        flash:
+            key: 2l_leia_1
+            show_tokens: 
+                led: l_leia_1
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_pf_gi8:
+        flash:
+            key: 2l_pf_gi8
+            show_tokens: 
+                led: l_pf_gi8
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_rescue_5:
+        flash:
+            key: 2l_rescue_5
+            show_tokens: 
+                led: l_rescue_5
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_rescue_4:
+        flash:
+            key: 2l_rescue_4
+            show_tokens: 
+                led: l_rescue_4
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_rescue_3:
+        flash:
+            key: 2l_rescue_3
+            show_tokens: 
+                led: l_rescue_3
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_rescue_2:
+        flash:
+            key: 2l_rescue_2
+            show_tokens: 
+                led: l_rescue_2
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_rescue_1:
+        flash:
+            key: 2l_rescue_1
+            show_tokens: 
+                led: l_rescue_1
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_greedo_1:
+        flash:
+            key: 2l_greedo_1
+            show_tokens: 
+                led: l_greedo_1
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_advance_1:
+        flash:
+            key: 2l_advance_1
+            show_tokens: 
+                led: l_advance_1
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_advance_2:
+        flash:
+            key: 2l_advance_2
+            show_tokens: 
+                led: l_advance_2
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_advance_3:
+        flash:
+            key: 2l_advance_3
+            show_tokens: 
+                led: l_advance_3
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_shoot_first:
+        flash:
+            key: 2l_shoot_first
+            show_tokens: 
+                led: l_shoot_first
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_greedo_2:
+        flash:
+            key: 2l_greedo_2
+            show_tokens: 
+                led: l_greedo_2
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_greedo_3:
+        flash:
+            key: 2l_greedo_3
+            show_tokens: 
+                led: l_greedo_3
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_droid_pop:
+        flash:
+            key: 2l_droid_pop
+            show_tokens: 
+                led: l_droid_pop
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_rebal_pop:
+        flash:
+            key: 2l_rebal_pop
+            show_tokens: 
+                led: l_rebal_pop
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_pf_gi9:
+        flash:
+            key: 2l_pf_gi9
+            show_tokens: 
+                led: l_pf_gi9
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_pf_gi10:
+        flash:
+            key: 2l_pf_gi10
+            show_tokens: 
+                led: l_pf_gi10
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_droid_lock:
+        flash:
+            key: 2l_droid_lock
+            show_tokens: 
+                led: l_droid_lock
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_advance_5:
+        flash:
+            key: 2l_advance_5
+            show_tokens: 
+                led: l_advance_5
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_advance_6:
+        flash:
+            key: 2l_advance_6
+            show_tokens: 
+                led: l_advance_6
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_train_6:
+        flash:
+            key: 2l_train_6
+            show_tokens: 
+                led: l_train_6
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_train_5:
+        flash:
+            key: 2l_train_5
+            show_tokens: 
+                led: l_train_5
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_advance_4:
+        flash:
+            key: 2l_advance_4
+            show_tokens: 
+                led: l_advance_4
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_train_4:
+        flash:
+            key: 2l_train_4
+            show_tokens: 
+                led: l_train_4
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_train_3:
+        flash:
+            key: 2l_train_3
+            show_tokens: 
+                led: l_train_3
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_train_2:
+        flash:
+            key: 2l_train_2
+            show_tokens: 
+                led: l_train_2
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_train_1:
+        flash:
+            key: 2l_train_1
+            show_tokens: 
+                led: l_train_1
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_bonus_5x:
+        flash:
+            key: 2l_bonus_5x
+            show_tokens: 
+                led: l_bonus_5x
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_pf_gi11:
+        flash:
+            key: 2l_pf_gi11
+            show_tokens: 
+                led: l_pf_gi11
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_l_inlane:
+        flash:
+            key: 2l_l_inlane
+            show_tokens: 
+                led: l_l_inlane
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_l_outlane:
+        flash:
+            key: 2l_l_outlane
+            show_tokens: 
+                led: l_l_outlane
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_pf_gi12:
+        flash:
+            key: 2l_pf_gi12
+            show_tokens: 
+                led: l_pf_gi12
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_bonus_4x:
+        flash:
+            key: 2l_bonus_4x
+            show_tokens: 
+                led: l_bonus_4x
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_bonus_3x:
+        flash:
+            key: 2l_bonus_3x
+            show_tokens: 
+                led: l_bonus_3x
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_bonus_2x:
+        flash:
+            key: 2l_bonus_2x
+            show_tokens: 
+                led: l_bonus_2x
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_bonus_1:
+        flash:
+            key: 2l_bonus_1
+            show_tokens: 
+                led: l_bonus_1
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_bonus_2:
+        flash:
+            key: 2l_bonus_2
+            show_tokens: 
+                led: l_bonus_2
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_bonus_3:
+        flash:
+            key: 2l_bonus_3
+            show_tokens: 
+                led: l_bonus_3
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_bonus_4:
+        flash:
+            key: 2l_bonus_4
+            show_tokens: 
+                led: l_bonus_4
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_train:
+        flash:
+            key: 2l_train
+            show_tokens: 
+                led: l_train
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_rescue:
+        flash:
+            key: 2l_rescue
+            show_tokens: 
+                led: l_rescue
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_shootagain:
+        flash:
+            key: 2l_shootagain
+            show_tokens: 
+                led: l_shootagain
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_escape:
+        flash:
+            key: 2l_escape
+            show_tokens: 
+                led: l_escape
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_deliver:
+        flash:
+            key: 2l_deliver
+            show_tokens: 
+                led: l_deliver
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_bonus_5:
+        flash:
+            key: 2l_bonus_5
+            show_tokens: 
+                led: l_bonus_5
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_bonus_6:
+        flash:
+            key: 2l_bonus_6
+            show_tokens: 
+                led: l_bonus_6
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_bonus_7:
+        flash:
+            key: 2l_bonus_7
+            show_tokens: 
+                led: l_bonus_7
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_bonus_8:
+        flash:
+            key: 2l_bonus_8
+            show_tokens: 
+                led: l_bonus_8
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_bonus_9:
+        flash:
+            key: 2l_bonus_9
+            show_tokens: 
+                led: l_bonus_9
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_bonus_10:
+        flash:
+            key: 2l_bonus_10
+            show_tokens: 
+                led: l_bonus_10
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_bonus_20:
+        flash:
+            key: 2l_bonus_20
+            show_tokens: 
+                led: l_bonus_20
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_pf_gi13:
+        flash:
+            key: 2l_pf_gi13
+            show_tokens: 
+                led: l_pf_gi13
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_r_inlane:
+        flash:
+            key: 2l_r_inlane
+            show_tokens: 
+                led: l_r_inlane
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_r_outlane:
+        flash:
+            key: 2l_r_outlane
+            show_tokens: 
+                led: l_r_outlane
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_pf_gi14:
+        flash:
+            key: 2l_pf_gi14
+            show_tokens: 
+                led: l_pf_gi14
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_bg_match:
+        flash:
+            key: 2l_bg_match
+            show_tokens: 
+                led: l_bg_match
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_bg_r2d2:
+        flash:
+            key: 2l_bg_r2d2
+            show_tokens: 
+                led: l_bg_r2d2
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_bg_luke3:
+        flash:
+            key: 2l_bg_luke3
+            show_tokens: 
+                led: l_bg_luke3
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_bg_c3p0:
+        flash:
+            key: 2l_bg_c3p0
+            show_tokens: 
+                led: l_bg_c3p0
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_bg_obiwan:
+        flash:
+            key: 2l_bg_obiwan
+            show_tokens: 
+                led: l_bg_obiwan
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_bg_tilt:
+        flash:
+            key: 2l_bg_tilt
+            show_tokens: 
+                led: l_bg_tilt
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_bg_sw0:
+        flash:
+            key: 2l_bg_sw0
+            show_tokens: 
+                led: l_bg_sw0
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_bg_sw1:
+        flash:
+            key: 2l_bg_sw1
+            show_tokens: 
+                led: l_bg_sw1
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_bg_sw2:
+        flash:
+            key: 2l_bg_sw2
+            show_tokens: 
+                led: l_bg_sw2
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_bg_sw3:
+        flash:
+            key: 2l_bg_sw3
+            show_tokens: 
+                led: l_bg_sw3
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_bg_sw4:
+        flash:
+            key: 2l_bg_sw4
+            show_tokens: 
+                led: l_bg_sw4
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_bg_leia0:
+        flash:
+            key: 2l_bg_leia0
+            show_tokens: 
+                led: l_bg_leia0
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_bg_leia1:
+        flash:
+            key: 2l_bg_leia1
+            show_tokens: 
+                led: l_bg_leia1
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_bg_leia2:
+        flash:
+            key: 2l_bg_leia2
+            show_tokens: 
+                led: l_bg_leia2
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_bg_gameover:
+        flash:
+            key: 2l_bg_gameover
+            show_tokens: 
+                led: l_bg_gameover
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_bg_chewie:
+        flash:
+            key: 2l_bg_chewie
+            show_tokens: 
+                led: l_bg_chewie
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_bg_han:
+        flash:
+            key: 2l_bg_han
+            show_tokens: 
+                led: l_bg_han
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_bg_luke0:
+        flash:
+            key: 2l_bg_luke0
+            show_tokens: 
+                led: l_bg_luke0
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_bg_luke1:
+        flash:
+            key: 2l_bg_luke1
+            show_tokens: 
+                led: l_bg_luke1
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_bg_luke2:
+        flash:
+            key: 2l_bg_luke2
+            show_tokens: 
+                led: l_bg_luke2
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_bg_shootagain:
+        flash:
+            key: 2l_bg_shootagain
+            show_tokens: 
+                led: l_bg_shootagain
+            speed: 3.5
+            loops: 0
+            priority: 80000
+    2l_bg_bip:
+        flash:
+            key: 2l_bg_bip
+            show_tokens: 
+                led: l_bg_bip
+            speed: 3.5
+            loops: 0
+            priority: 80000
+
+    3l_plans_3:
+        flash:
+            key: 3l_plans_3
+            show_tokens: 
+                led: l_plans_3
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_pf_gi1:
+        flash:
+            key: 3l_pf_gi1
+            show_tokens: 
+                led: l_pf_gi1
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_pf_gi15:
+        flash:
+            key: 3l_pf_gi15
+            show_tokens: 
+                led: l_pf_gi15
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_plans_2:
+        flash:
+            key: 3l_plans_2
+            show_tokens: 
+                led: l_plans_2
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_pf_gi2:
+        flash:
+            key: 3l_pf_gi2
+            show_tokens: 
+                led: l_pf_gi2
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_plans_1:
+        flash:
+            key: 3l_plans_1
+            show_tokens: 
+                led: l_plans_1
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_pf_gi3:
+        flash:
+            key: 3l_pf_gi3
+            show_tokens: 
+                led: l_pf_gi3
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_pf_gi4:
+        flash:
+            key: 3l_pf_gi4
+            show_tokens: 
+                led: l_pf_gi4
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_portal:
+        flash:
+            key: 3l_portal
+            show_tokens: 
+                led: l_portal
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_pf_gi5:
+        flash:
+            key: 3l_pf_gi5
+            show_tokens: 
+                led: l_pf_gi5
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_pf_gi16:
+        flash:
+            key: 3l_pf_gi16
+            show_tokens: 
+                led: l_pf_gi16
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_spinner:
+        flash:
+            key: 3l_spinner
+            show_tokens: 
+                led: l_spinner
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_escape_3:
+        flash:
+            key: 3l_escape_3
+            show_tokens: 
+                led: l_escape_3
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_escape_2:
+        flash:
+            key: 3l_escape_2
+            show_tokens: 
+                led: l_escape_2
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_escape_1:
+        flash:
+            key: 3l_escape_1
+            show_tokens: 
+                led: l_escape_1
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_pf_gi6:
+        flash:
+            key: 3l_pf_gi6
+            show_tokens: 
+                led: l_pf_gi6
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_pf_gi7:
+        flash:
+            key: 3l_pf_gi7
+            show_tokens: 
+                led: l_pf_gi7
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_leia_4:
+        flash:
+            key: 3l_leia_4
+            show_tokens: 
+                led: l_leia_4
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_leia_3:
+        flash:
+            key: 3l_leia_3
+            show_tokens: 
+                led: l_leia_3
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_leia_2:
+        flash:
+            key: 3l_leia_2
+            show_tokens: 
+                led: l_leia_2
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_leia_1:
+        flash:
+            key: 3l_leia_1
+            show_tokens: 
+                led: l_leia_1
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_pf_gi8:
+        flash:
+            key: 3l_pf_gi8
+            show_tokens: 
+                led: l_pf_gi8
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_rescue_5:
+        flash:
+            key: 3l_rescue_5
+            show_tokens: 
+                led: l_rescue_5
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_rescue_4:
+        flash:
+            key: 3l_rescue_4
+            show_tokens: 
+                led: l_rescue_4
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_rescue_3:
+        flash:
+            key: 3l_rescue_3
+            show_tokens: 
+                led: l_rescue_3
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_rescue_2:
+        flash:
+            key: 3l_rescue_2
+            show_tokens: 
+                led: l_rescue_2
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_rescue_1:
+        flash:
+            key: 3l_rescue_1
+            show_tokens: 
+                led: l_rescue_1
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_greedo_1:
+        flash:
+            key: 3l_greedo_1
+            show_tokens: 
+                led: l_greedo_1
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_advance_1:
+        flash:
+            key: 3l_advance_1
+            show_tokens: 
+                led: l_advance_1
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_advance_2:
+        flash:
+            key: 3l_advance_2
+            show_tokens: 
+                led: l_advance_2
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_advance_3:
+        flash:
+            key: 3l_advance_3
+            show_tokens: 
+                led: l_advance_3
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_shoot_first:
+        flash:
+            key: 3l_shoot_first
+            show_tokens: 
+                led: l_shoot_first
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_greedo_2:
+        flash:
+            key: 3l_greedo_2
+            show_tokens: 
+                led: l_greedo_2
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_greedo_3:
+        flash:
+            key: 3l_greedo_3
+            show_tokens: 
+                led: l_greedo_3
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_droid_pop:
+        flash:
+            key: 3l_droid_pop
+            show_tokens: 
+                led: l_droid_pop
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_rebal_pop:
+        flash:
+            key: 3l_rebal_pop
+            show_tokens: 
+                led: l_rebal_pop
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_pf_gi9:
+        flash:
+            key: 3l_pf_gi9
+            show_tokens: 
+                led: l_pf_gi9
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_pf_gi10:
+        flash:
+            key: 3l_pf_gi10
+            show_tokens: 
+                led: l_pf_gi10
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_droid_lock:
+        flash:
+            key: 3l_droid_lock
+            show_tokens: 
+                led: l_droid_lock
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_advance_5:
+        flash:
+            key: 3l_advance_5
+            show_tokens: 
+                led: l_advance_5
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_advance_6:
+        flash:
+            key: 3l_advance_6
+            show_tokens: 
+                led: l_advance_6
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_train_6:
+        flash:
+            key: 3l_train_6
+            show_tokens: 
+                led: l_train_6
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_train_5:
+        flash:
+            key: 3l_train_5
+            show_tokens: 
+                led: l_train_5
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_advance_4:
+        flash:
+            key: 3l_advance_4
+            show_tokens: 
+                led: l_advance_4
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_train_4:
+        flash:
+            key: 3l_train_4
+            show_tokens: 
+                led: l_train_4
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_train_3:
+        flash:
+            key: 3l_train_3
+            show_tokens: 
+                led: l_train_3
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_train_2:
+        flash:
+            key: 3l_train_2
+            show_tokens: 
+                led: l_train_2
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_train_1:
+        flash:
+            key: 3l_train_1
+            show_tokens: 
+                led: l_train_1
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_bonus_5x:
+        flash:
+            key: 3l_bonus_5x
+            show_tokens: 
+                led: l_bonus_5x
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_pf_gi11:
+        flash:
+            key: 3l_pf_gi11
+            show_tokens: 
+                led: l_pf_gi11
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_l_inlane:
+        flash:
+            key: 3l_l_inlane
+            show_tokens: 
+                led: l_l_inlane
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_l_outlane:
+        flash:
+            key: 3l_l_outlane
+            show_tokens: 
+                led: l_l_outlane
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_pf_gi12:
+        flash:
+            key: 3l_pf_gi12
+            show_tokens: 
+                led: l_pf_gi12
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_bonus_4x:
+        flash:
+            key: 3l_bonus_4x
+            show_tokens: 
+                led: l_bonus_4x
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_bonus_3x:
+        flash:
+            key: 3l_bonus_3x
+            show_tokens: 
+                led: l_bonus_3x
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_bonus_2x:
+        flash:
+            key: 3l_bonus_2x
+            show_tokens: 
+                led: l_bonus_2x
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_bonus_1:
+        flash:
+            key: 3l_bonus_1
+            show_tokens: 
+                led: l_bonus_1
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_bonus_2:
+        flash:
+            key: 3l_bonus_2
+            show_tokens: 
+                led: l_bonus_2
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_bonus_3:
+        flash:
+            key: 3l_bonus_3
+            show_tokens: 
+                led: l_bonus_3
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_bonus_4:
+        flash:
+            key: 3l_bonus_4
+            show_tokens: 
+                led: l_bonus_4
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_train:
+        flash:
+            key: 3l_train
+            show_tokens: 
+                led: l_train
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_rescue:
+        flash:
+            key: 3l_rescue
+            show_tokens: 
+                led: l_rescue
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_shootagain:
+        flash:
+            key: 3l_shootagain
+            show_tokens: 
+                led: l_shootagain
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_escape:
+        flash:
+            key: 3l_escape
+            show_tokens: 
+                led: l_escape
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_deliver:
+        flash:
+            key: 3l_deliver
+            show_tokens: 
+                led: l_deliver
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_bonus_5:
+        flash:
+            key: 3l_bonus_5
+            show_tokens: 
+                led: l_bonus_5
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_bonus_6:
+        flash:
+            key: 3l_bonus_6
+            show_tokens: 
+                led: l_bonus_6
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_bonus_7:
+        flash:
+            key: 3l_bonus_7
+            show_tokens: 
+                led: l_bonus_7
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_bonus_8:
+        flash:
+            key: 3l_bonus_8
+            show_tokens: 
+                led: l_bonus_8
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_bonus_9:
+        flash:
+            key: 3l_bonus_9
+            show_tokens: 
+                led: l_bonus_9
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_bonus_10:
+        flash:
+            key: 3l_bonus_10
+            show_tokens: 
+                led: l_bonus_10
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_bonus_20:
+        flash:
+            key: 3l_bonus_20
+            show_tokens: 
+                led: l_bonus_20
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_pf_gi13:
+        flash:
+            key: 3l_pf_gi13
+            show_tokens: 
+                led: l_pf_gi13
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_r_inlane:
+        flash:
+            key: 3l_r_inlane
+            show_tokens: 
+                led: l_r_inlane
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_r_outlane:
+        flash:
+            key: 3l_r_outlane
+            show_tokens: 
+                led: l_r_outlane
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_pf_gi14:
+        flash:
+            key: 3l_pf_gi14
+            show_tokens: 
+                led: l_pf_gi14
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_bg_match:
+        flash:
+            key: 3l_bg_match
+            show_tokens: 
+                led: l_bg_match
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_bg_r2d2:
+        flash:
+            key: 3l_bg_r2d2
+            show_tokens: 
+                led: l_bg_r2d2
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_bg_luke3:
+        flash:
+            key: 3l_bg_luke3
+            show_tokens: 
+                led: l_bg_luke3
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_bg_c3p0:
+        flash:
+            key: 3l_bg_c3p0
+            show_tokens: 
+                led: l_bg_c3p0
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_bg_obiwan:
+        flash:
+            key: 3l_bg_obiwan
+            show_tokens: 
+                led: l_bg_obiwan
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_bg_tilt:
+        flash:
+            key: 3l_bg_tilt
+            show_tokens: 
+                led: l_bg_tilt
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_bg_sw0:
+        flash:
+            key: 3l_bg_sw0
+            show_tokens: 
+                led: l_bg_sw0
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_bg_sw1:
+        flash:
+            key: 3l_bg_sw1
+            show_tokens: 
+                led: l_bg_sw1
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_bg_sw2:
+        flash:
+            key: 3l_bg_sw2
+            show_tokens: 
+                led: l_bg_sw2
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_bg_sw3:
+        flash:
+            key: 3l_bg_sw3
+            show_tokens: 
+                led: l_bg_sw3
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_bg_sw4:
+        flash:
+            key: 3l_bg_sw4
+            show_tokens: 
+                led: l_bg_sw4
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_bg_leia0:
+        flash:
+            key: 3l_bg_leia0
+            show_tokens: 
+                led: l_bg_leia0
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_bg_leia1:
+        flash:
+            key: 3l_bg_leia1
+            show_tokens: 
+                led: l_bg_leia1
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_bg_leia2:
+        flash:
+            key: 3l_bg_leia2
+            show_tokens: 
+                led: l_bg_leia2
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_bg_gameover:
+        flash:
+            key: 3l_bg_gameover
+            show_tokens: 
+                led: l_bg_gameover
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_bg_chewie:
+        flash:
+            key: 3l_bg_chewie
+            show_tokens: 
+                led: l_bg_chewie
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_bg_han:
+        flash:
+            key: 3l_bg_han
+            show_tokens: 
+                led: l_bg_han
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_bg_luke0:
+        flash:
+            key: 3l_bg_luke0
+            show_tokens: 
+                led: l_bg_luke0
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_bg_luke1:
+        flash:
+            key: 3l_bg_luke1
+            show_tokens: 
+                led: l_bg_luke1
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_bg_luke2:
+        flash:
+            key: 3l_bg_luke2
+            show_tokens: 
+                led: l_bg_luke2
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_bg_shootagain:
+        flash:
+            key: 3l_bg_shootagain
+            show_tokens: 
+                led: l_bg_shootagain
+            speed: 4
+            loops: 0
+            priority: 80000
+    3l_bg_bip:
+        flash:
+            key: 3l_bg_bip
+            show_tokens: 
+                led: l_bg_bip
+            speed: 4
+            loops: 0
+            priority: 80000
+
+    4l_plans_3:
+        flash:
+            key: 4l_plans_3
+            show_tokens: 
+                led: l_plans_3
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_pf_gi1:
+        flash:
+            key: 4l_pf_gi1
+            show_tokens: 
+                led: l_pf_gi1
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_pf_gi15:
+        flash:
+            key: 4l_pf_gi15
+            show_tokens: 
+                led: l_pf_gi15
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_plans_2:
+        flash:
+            key: 4l_plans_2
+            show_tokens: 
+                led: l_plans_2
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_pf_gi2:
+        flash:
+            key: 4l_pf_gi2
+            show_tokens: 
+                led: l_pf_gi2
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_plans_1:
+        flash:
+            key: 4l_plans_1
+            show_tokens: 
+                led: l_plans_1
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_pf_gi3:
+        flash:
+            key: 4l_pf_gi3
+            show_tokens: 
+                led: l_pf_gi3
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_pf_gi4:
+        flash:
+            key: 4l_pf_gi4
+            show_tokens: 
+                led: l_pf_gi4
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_portal:
+        flash:
+            key: 4l_portal
+            show_tokens: 
+                led: l_portal
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_pf_gi5:
+        flash:
+            key: 4l_pf_gi5
+            show_tokens: 
+                led: l_pf_gi5
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_pf_gi16:
+        flash:
+            key: 4l_pf_gi16
+            show_tokens: 
+                led: l_pf_gi16
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_spinner:
+        flash:
+            key: 4l_spinner
+            show_tokens: 
+                led: l_spinner
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_escape_3:
+        flash:
+            key: 4l_escape_3
+            show_tokens: 
+                led: l_escape_3
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_escape_2:
+        flash:
+            key: 4l_escape_2
+            show_tokens: 
+                led: l_escape_2
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_escape_1:
+        flash:
+            key: 4l_escape_1
+            show_tokens: 
+                led: l_escape_1
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_pf_gi6:
+        flash:
+            key: 4l_pf_gi6
+            show_tokens: 
+                led: l_pf_gi6
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_pf_gi7:
+        flash:
+            key: 4l_pf_gi7
+            show_tokens: 
+                led: l_pf_gi7
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_leia_4:
+        flash:
+            key: 4l_leia_4
+            show_tokens: 
+                led: l_leia_4
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_leia_3:
+        flash:
+            key: 4l_leia_3
+            show_tokens: 
+                led: l_leia_3
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_leia_2:
+        flash:
+            key: 4l_leia_2
+            show_tokens: 
+                led: l_leia_2
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_leia_1:
+        flash:
+            key: 4l_leia_1
+            show_tokens: 
+                led: l_leia_1
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_pf_gi8:
+        flash:
+            key: 4l_pf_gi8
+            show_tokens: 
+                led: l_pf_gi8
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_rescue_5:
+        flash:
+            key: 4l_rescue_5
+            show_tokens: 
+                led: l_rescue_5
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_rescue_4:
+        flash:
+            key: 4l_rescue_4
+            show_tokens: 
+                led: l_rescue_4
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_rescue_3:
+        flash:
+            key: 4l_rescue_3
+            show_tokens: 
+                led: l_rescue_3
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_rescue_2:
+        flash:
+            key: 4l_rescue_2
+            show_tokens: 
+                led: l_rescue_2
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_rescue_1:
+        flash:
+            key: 4l_rescue_1
+            show_tokens: 
+                led: l_rescue_1
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_greedo_1:
+        flash:
+            key: 4l_greedo_1
+            show_tokens: 
+                led: l_greedo_1
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_advance_1:
+        flash:
+            key: 4l_advance_1
+            show_tokens: 
+                led: l_advance_1
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_advance_2:
+        flash:
+            key: 4l_advance_2
+            show_tokens: 
+                led: l_advance_2
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_advance_3:
+        flash:
+            key: 4l_advance_3
+            show_tokens: 
+                led: l_advance_3
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_shoot_first:
+        flash:
+            key: 4l_shoot_first
+            show_tokens: 
+                led: l_shoot_first
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_greedo_2:
+        flash:
+            key: 4l_greedo_2
+            show_tokens: 
+                led: l_greedo_2
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_greedo_3:
+        flash:
+            key: 4l_greedo_3
+            show_tokens: 
+                led: l_greedo_3
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_droid_pop:
+        flash:
+            key: 4l_droid_pop
+            show_tokens: 
+                led: l_droid_pop
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_rebal_pop:
+        flash:
+            key: 4l_rebal_pop
+            show_tokens: 
+                led: l_rebal_pop
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_pf_gi9:
+        flash:
+            key: 4l_pf_gi9
+            show_tokens: 
+                led: l_pf_gi9
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_pf_gi10:
+        flash:
+            key: 4l_pf_gi10
+            show_tokens: 
+                led: l_pf_gi10
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_droid_lock:
+        flash:
+            key: 4l_droid_lock
+            show_tokens: 
+                led: l_droid_lock
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_advance_5:
+        flash:
+            key: 4l_advance_5
+            show_tokens: 
+                led: l_advance_5
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_advance_6:
+        flash:
+            key: 4l_advance_6
+            show_tokens: 
+                led: l_advance_6
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_train_6:
+        flash:
+            key: 4l_train_6
+            show_tokens: 
+                led: l_train_6
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_train_5:
+        flash:
+            key: 4l_train_5
+            show_tokens: 
+                led: l_train_5
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_advance_4:
+        flash:
+            key: 4l_advance_4
+            show_tokens: 
+                led: l_advance_4
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_train_4:
+        flash:
+            key: 4l_train_4
+            show_tokens: 
+                led: l_train_4
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_train_3:
+        flash:
+            key: 4l_train_3
+            show_tokens: 
+                led: l_train_3
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_train_2:
+        flash:
+            key: 4l_train_2
+            show_tokens: 
+                led: l_train_2
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_train_1:
+        flash:
+            key: 4l_train_1
+            show_tokens: 
+                led: l_train_1
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_bonus_5x:
+        flash:
+            key: 4l_bonus_5x
+            show_tokens: 
+                led: l_bonus_5x
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_pf_gi11:
+        flash:
+            key: 4l_pf_gi11
+            show_tokens: 
+                led: l_pf_gi11
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_l_inlane:
+        flash:
+            key: 4l_l_inlane
+            show_tokens: 
+                led: l_l_inlane
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_l_outlane:
+        flash:
+            key: 4l_l_outlane
+            show_tokens: 
+                led: l_l_outlane
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_pf_gi12:
+        flash:
+            key: 4l_pf_gi12
+            show_tokens: 
+                led: l_pf_gi12
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_bonus_4x:
+        flash:
+            key: 4l_bonus_4x
+            show_tokens: 
+                led: l_bonus_4x
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_bonus_3x:
+        flash:
+            key: 4l_bonus_3x
+            show_tokens: 
+                led: l_bonus_3x
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_bonus_2x:
+        flash:
+            key: 4l_bonus_2x
+            show_tokens: 
+                led: l_bonus_2x
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_bonus_1:
+        flash:
+            key: 4l_bonus_1
+            show_tokens: 
+                led: l_bonus_1
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_bonus_2:
+        flash:
+            key: 4l_bonus_2
+            show_tokens: 
+                led: l_bonus_2
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_bonus_3:
+        flash:
+            key: 4l_bonus_3
+            show_tokens: 
+                led: l_bonus_3
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_bonus_4:
+        flash:
+            key: 4l_bonus_4
+            show_tokens: 
+                led: l_bonus_4
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_train:
+        flash:
+            key: 4l_train
+            show_tokens: 
+                led: l_train
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_rescue:
+        flash:
+            key: 4l_rescue
+            show_tokens: 
+                led: l_rescue
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_shootagain:
+        flash:
+            key: 4l_shootagain
+            show_tokens: 
+                led: l_shootagain
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_escape:
+        flash:
+            key: 4l_escape
+            show_tokens: 
+                led: l_escape
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_deliver:
+        flash:
+            key: 4l_deliver
+            show_tokens: 
+                led: l_deliver
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_bonus_5:
+        flash:
+            key: 4l_bonus_5
+            show_tokens: 
+                led: l_bonus_5
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_bonus_6:
+        flash:
+            key: 4l_bonus_6
+            show_tokens: 
+                led: l_bonus_6
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_bonus_7:
+        flash:
+            key: 4l_bonus_7
+            show_tokens: 
+                led: l_bonus_7
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_bonus_8:
+        flash:
+            key: 4l_bonus_8
+            show_tokens: 
+                led: l_bonus_8
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_bonus_9:
+        flash:
+            key: 4l_bonus_9
+            show_tokens: 
+                led: l_bonus_9
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_bonus_10:
+        flash:
+            key: 4l_bonus_10
+            show_tokens: 
+                led: l_bonus_10
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_bonus_20:
+        flash:
+            key: 4l_bonus_20
+            show_tokens: 
+                led: l_bonus_20
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_pf_gi13:
+        flash:
+            key: 4l_pf_gi13
+            show_tokens: 
+                led: l_pf_gi13
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_r_inlane:
+        flash:
+            key: 4l_r_inlane
+            show_tokens: 
+                led: l_r_inlane
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_r_outlane:
+        flash:
+            key: 4l_r_outlane
+            show_tokens: 
+                led: l_r_outlane
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_pf_gi14:
+        flash:
+            key: 4l_pf_gi14
+            show_tokens: 
+                led: l_pf_gi14
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_bg_match:
+        flash:
+            key: 4l_bg_match
+            show_tokens: 
+                led: l_bg_match
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_bg_r2d2:
+        flash:
+            key: 4l_bg_r2d2
+            show_tokens: 
+                led: l_bg_r2d2
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_bg_luke3:
+        flash:
+            key: 4l_bg_luke3
+            show_tokens: 
+                led: l_bg_luke3
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_bg_c3p0:
+        flash:
+            key: 4l_bg_c3p0
+            show_tokens: 
+                led: l_bg_c3p0
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_bg_obiwan:
+        flash:
+            key: 4l_bg_obiwan
+            show_tokens: 
+                led: l_bg_obiwan
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_bg_tilt:
+        flash:
+            key: 4l_bg_tilt
+            show_tokens: 
+                led: l_bg_tilt
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_bg_sw0:
+        flash:
+            key: 4l_bg_sw0
+            show_tokens: 
+                led: l_bg_sw0
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_bg_sw1:
+        flash:
+            key: 4l_bg_sw1
+            show_tokens: 
+                led: l_bg_sw1
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_bg_sw2:
+        flash:
+            key: 4l_bg_sw2
+            show_tokens: 
+                led: l_bg_sw2
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_bg_sw3:
+        flash:
+            key: 4l_bg_sw3
+            show_tokens: 
+                led: l_bg_sw3
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_bg_sw4:
+        flash:
+            key: 4l_bg_sw4
+            show_tokens: 
+                led: l_bg_sw4
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_bg_leia0:
+        flash:
+            key: 4l_bg_leia0
+            show_tokens: 
+                led: l_bg_leia0
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_bg_leia1:
+        flash:
+            key: 4l_bg_leia1
+            show_tokens: 
+                led: l_bg_leia1
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_bg_leia2:
+        flash:
+            key: 4l_bg_leia2
+            show_tokens: 
+                led: l_bg_leia2
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_bg_gameover:
+        flash:
+            key: 4l_bg_gameover
+            show_tokens: 
+                led: l_bg_gameover
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_bg_chewie:
+        flash:
+            key: 4l_bg_chewie
+            show_tokens: 
+                led: l_bg_chewie
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_bg_han:
+        flash:
+            key: 4l_bg_han
+            show_tokens: 
+                led: l_bg_han
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_bg_luke0:
+        flash:
+            key: 4l_bg_luke0
+            show_tokens: 
+                led: l_bg_luke0
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_bg_luke1:
+        flash:
+            key: 4l_bg_luke1
+            show_tokens: 
+                led: l_bg_luke1
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_bg_luke2:
+        flash:
+            key: 4l_bg_luke2
+            show_tokens: 
+                led: l_bg_luke2
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_bg_shootagain:
+        flash:
+            key: 4l_bg_shootagain
+            show_tokens: 
+                led: l_bg_shootagain
+            speed: 5
+            loops: 0
+            priority: 80000
+    4l_bg_bip:
+        flash:
+            key: 4l_bg_bip
+            show_tokens: 
+                led: l_bg_bip
+            speed: 5
+            loops: 0
+            priority: 80000
+
+    5l_plans_3:
+        flash:
+            key: 5l_plans_3
+            show_tokens: 
+                led: l_plans_3
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_pf_gi1:
+        flash:
+            key: 5l_pf_gi1
+            show_tokens: 
+                led: l_pf_gi1
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_pf_gi15:
+        flash:
+            key: 5l_pf_gi15
+            show_tokens: 
+                led: l_pf_gi15
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_plans_2:
+        flash:
+            key: 5l_plans_2
+            show_tokens: 
+                led: l_plans_2
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_pf_gi2:
+        flash:
+            key: 5l_pf_gi2
+            show_tokens: 
+                led: l_pf_gi2
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_plans_1:
+        flash:
+            key: 5l_plans_1
+            show_tokens: 
+                led: l_plans_1
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_pf_gi3:
+        flash:
+            key: 5l_pf_gi3
+            show_tokens: 
+                led: l_pf_gi3
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_pf_gi4:
+        flash:
+            key: 5l_pf_gi4
+            show_tokens: 
+                led: l_pf_gi4
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_portal:
+        flash:
+            key: 5l_portal
+            show_tokens: 
+                led: l_portal
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_pf_gi5:
+        flash:
+            key: 5l_pf_gi5
+            show_tokens: 
+                led: l_pf_gi5
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_pf_gi16:
+        flash:
+            key: 5l_pf_gi16
+            show_tokens: 
+                led: l_pf_gi16
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_spinner:
+        flash:
+            key: 5l_spinner
+            show_tokens: 
+                led: l_spinner
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_escape_3:
+        flash:
+            key: 5l_escape_3
+            show_tokens: 
+                led: l_escape_3
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_escape_2:
+        flash:
+            key: 5l_escape_2
+            show_tokens: 
+                led: l_escape_2
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_escape_1:
+        flash:
+            key: 5l_escape_1
+            show_tokens: 
+                led: l_escape_1
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_pf_gi6:
+        flash:
+            key: 5l_pf_gi6
+            show_tokens: 
+                led: l_pf_gi6
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_pf_gi7:
+        flash:
+            key: 5l_pf_gi7
+            show_tokens: 
+                led: l_pf_gi7
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_leia_4:
+        flash:
+            key: 5l_leia_4
+            show_tokens: 
+                led: l_leia_4
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_leia_3:
+        flash:
+            key: 5l_leia_3
+            show_tokens: 
+                led: l_leia_3
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_leia_2:
+        flash:
+            key: 5l_leia_2
+            show_tokens: 
+                led: l_leia_2
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_leia_1:
+        flash:
+            key: 5l_leia_1
+            show_tokens: 
+                led: l_leia_1
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_pf_gi8:
+        flash:
+            key: 5l_pf_gi8
+            show_tokens: 
+                led: l_pf_gi8
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_rescue_5:
+        flash:
+            key: 5l_rescue_5
+            show_tokens: 
+                led: l_rescue_5
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_rescue_4:
+        flash:
+            key: 5l_rescue_4
+            show_tokens: 
+                led: l_rescue_4
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_rescue_3:
+        flash:
+            key: 5l_rescue_3
+            show_tokens: 
+                led: l_rescue_3
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_rescue_2:
+        flash:
+            key: 5l_rescue_2
+            show_tokens: 
+                led: l_rescue_2
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_rescue_1:
+        flash:
+            key: 5l_rescue_1
+            show_tokens: 
+                led: l_rescue_1
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_greedo_1:
+        flash:
+            key: 5l_greedo_1
+            show_tokens: 
+                led: l_greedo_1
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_advance_1:
+        flash:
+            key: 5l_advance_1
+            show_tokens: 
+                led: l_advance_1
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_advance_2:
+        flash:
+            key: 5l_advance_2
+            show_tokens: 
+                led: l_advance_2
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_advance_3:
+        flash:
+            key: 5l_advance_3
+            show_tokens: 
+                led: l_advance_3
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_shoot_first:
+        flash:
+            key: 5l_shoot_first
+            show_tokens: 
+                led: l_shoot_first
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_greedo_2:
+        flash:
+            key: 5l_greedo_2
+            show_tokens: 
+                led: l_greedo_2
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_greedo_3:
+        flash:
+            key: 5l_greedo_3
+            show_tokens: 
+                led: l_greedo_3
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_droid_pop:
+        flash:
+            key: 5l_droid_pop
+            show_tokens: 
+                led: l_droid_pop
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_rebal_pop:
+        flash:
+            key: 5l_rebal_pop
+            show_tokens: 
+                led: l_rebal_pop
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_pf_gi9:
+        flash:
+            key: 5l_pf_gi9
+            show_tokens: 
+                led: l_pf_gi9
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_pf_gi10:
+        flash:
+            key: 5l_pf_gi10
+            show_tokens: 
+                led: l_pf_gi10
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_droid_lock:
+        flash:
+            key: 5l_droid_lock
+            show_tokens: 
+                led: l_droid_lock
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_advance_5:
+        flash:
+            key: 5l_advance_5
+            show_tokens: 
+                led: l_advance_5
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_advance_6:
+        flash:
+            key: 5l_advance_6
+            show_tokens: 
+                led: l_advance_6
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_train_6:
+        flash:
+            key: 5l_train_6
+            show_tokens: 
+                led: l_train_6
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_train_5:
+        flash:
+            key: 5l_train_5
+            show_tokens: 
+                led: l_train_5
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_advance_4:
+        flash:
+            key: 5l_advance_4
+            show_tokens: 
+                led: l_advance_4
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_train_4:
+        flash:
+            key: 5l_train_4
+            show_tokens: 
+                led: l_train_4
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_train_3:
+        flash:
+            key: 5l_train_3
+            show_tokens: 
+                led: l_train_3
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_train_2:
+        flash:
+            key: 5l_train_2
+            show_tokens: 
+                led: l_train_2
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_train_1:
+        flash:
+            key: 5l_train_1
+            show_tokens: 
+                led: l_train_1
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_bonus_5x:
+        flash:
+            key: 5l_bonus_5x
+            show_tokens: 
+                led: l_bonus_5x
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_pf_gi11:
+        flash:
+            key: 5l_pf_gi11
+            show_tokens: 
+                led: l_pf_gi11
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_l_inlane:
+        flash:
+            key: 5l_l_inlane
+            show_tokens: 
+                led: l_l_inlane
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_l_outlane:
+        flash:
+            key: 5l_l_outlane
+            show_tokens: 
+                led: l_l_outlane
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_pf_gi12:
+        flash:
+            key: 5l_pf_gi12
+            show_tokens: 
+                led: l_pf_gi12
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_bonus_4x:
+        flash:
+            key: 5l_bonus_4x
+            show_tokens: 
+                led: l_bonus_4x
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_bonus_3x:
+        flash:
+            key: 5l_bonus_3x
+            show_tokens: 
+                led: l_bonus_3x
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_bonus_2x:
+        flash:
+            key: 5l_bonus_2x
+            show_tokens: 
+                led: l_bonus_2x
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_bonus_1:
+        flash:
+            key: 5l_bonus_1
+            show_tokens: 
+                led: l_bonus_1
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_bonus_2:
+        flash:
+            key: 5l_bonus_2
+            show_tokens: 
+                led: l_bonus_2
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_bonus_3:
+        flash:
+            key: 5l_bonus_3
+            show_tokens: 
+                led: l_bonus_3
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_bonus_4:
+        flash:
+            key: 5l_bonus_4
+            show_tokens: 
+                led: l_bonus_4
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_train:
+        flash:
+            key: 5l_train
+            show_tokens: 
+                led: l_train
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_rescue:
+        flash:
+            key: 5l_rescue
+            show_tokens: 
+                led: l_rescue
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_shootagain:
+        flash:
+            key: 5l_shootagain
+            show_tokens: 
+                led: l_shootagain
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_escape:
+        flash:
+            key: 5l_escape
+            show_tokens: 
+                led: l_escape
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_deliver:
+        flash:
+            key: 5l_deliver
+            show_tokens: 
+                led: l_deliver
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_bonus_5:
+        flash:
+            key: 5l_bonus_5
+            show_tokens: 
+                led: l_bonus_5
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_bonus_6:
+        flash:
+            key: 5l_bonus_6
+            show_tokens: 
+                led: l_bonus_6
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_bonus_7:
+        flash:
+            key: 5l_bonus_7
+            show_tokens: 
+                led: l_bonus_7
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_bonus_8:
+        flash:
+            key: 5l_bonus_8
+            show_tokens: 
+                led: l_bonus_8
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_bonus_9:
+        flash:
+            key: 5l_bonus_9
+            show_tokens: 
+                led: l_bonus_9
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_bonus_10:
+        flash:
+            key: 5l_bonus_10
+            show_tokens: 
+                led: l_bonus_10
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_bonus_20:
+        flash:
+            key: 5l_bonus_20
+            show_tokens: 
+                led: l_bonus_20
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_pf_gi13:
+        flash:
+            key: 5l_pf_gi13
+            show_tokens: 
+                led: l_pf_gi13
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_r_inlane:
+        flash:
+            key: 5l_r_inlane
+            show_tokens: 
+                led: l_r_inlane
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_r_outlane:
+        flash:
+            key: 5l_r_outlane
+            show_tokens: 
+                led: l_r_outlane
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_pf_gi14:
+        flash:
+            key: 5l_pf_gi14
+            show_tokens: 
+                led: l_pf_gi14
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_bg_match:
+        flash:
+            key: 5l_bg_match
+            show_tokens: 
+                led: l_bg_match
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_bg_r2d2:
+        flash:
+            key: 5l_bg_r2d2
+            show_tokens: 
+                led: l_bg_r2d2
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_bg_luke3:
+        flash:
+            key: 5l_bg_luke3
+            show_tokens: 
+                led: l_bg_luke3
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_bg_c3p0:
+        flash:
+            key: 5l_bg_c3p0
+            show_tokens: 
+                led: l_bg_c3p0
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_bg_obiwan:
+        flash:
+            key: 5l_bg_obiwan
+            show_tokens: 
+                led: l_bg_obiwan
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_bg_tilt:
+        flash:
+            key: 5l_bg_tilt
+            show_tokens: 
+                led: l_bg_tilt
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_bg_sw0:
+        flash:
+            key: 5l_bg_sw0
+            show_tokens: 
+                led: l_bg_sw0
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_bg_sw1:
+        flash:
+            key: 5l_bg_sw1
+            show_tokens: 
+                led: l_bg_sw1
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_bg_sw2:
+        flash:
+            key: 5l_bg_sw2
+            show_tokens: 
+                led: l_bg_sw2
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_bg_sw3:
+        flash:
+            key: 5l_bg_sw3
+            show_tokens: 
+                led: l_bg_sw3
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_bg_sw4:
+        flash:
+            key: 5l_bg_sw4
+            show_tokens: 
+                led: l_bg_sw4
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_bg_leia0:
+        flash:
+            key: 5l_bg_leia0
+            show_tokens: 
+                led: l_bg_leia0
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_bg_leia1:
+        flash:
+            key: 5l_bg_leia1
+            show_tokens: 
+                led: l_bg_leia1
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_bg_leia2:
+        flash:
+            key: 5l_bg_leia2
+            show_tokens: 
+                led: l_bg_leia2
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_bg_gameover:
+        flash:
+            key: 5l_bg_gameover
+            show_tokens: 
+                led: l_bg_gameover
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_bg_chewie:
+        flash:
+            key: 5l_bg_chewie
+            show_tokens: 
+                led: l_bg_chewie
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_bg_han:
+        flash:
+            key: 5l_bg_han
+            show_tokens: 
+                led: l_bg_han
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_bg_luke0:
+        flash:
+            key: 5l_bg_luke0
+            show_tokens: 
+                led: l_bg_luke0
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_bg_luke1:
+        flash:
+            key: 5l_bg_luke1
+            show_tokens: 
+                led: l_bg_luke1
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_bg_luke2:
+        flash:
+            key: 5l_bg_luke2
+            show_tokens: 
+                led: l_bg_luke2
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_bg_shootagain:
+        flash:
+            key: 5l_bg_shootagain
+            show_tokens: 
+                led: l_bg_shootagain
+            speed: 6
+            loops: 0
+            priority: 80000
+    5l_bg_bip:
+        flash:
+            key: 5l_bg_bip
+            show_tokens: 
+                led: l_bg_bip
+            speed: 6
+            loops: 0
+            priority: 80000

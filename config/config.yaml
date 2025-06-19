@@ -56,6 +56,8 @@ modes:
     - alderaan
     - alderaan_mb
     - shutdown_computer
+    - thats_no_moon
+    - tnm_attract
 
        
 game:
@@ -116,7 +118,7 @@ ball_devices:
     bd_trough:
         ball_switches: s_trough_1, s_trough_2, s_trough_3, s_trough_4, s_jam
         eject_coil: c_trough
-        debug: True
+        debug: False
         jam_switch: s_jam
         eject_coil_jam_pulse: 100ms
         eject_targets: bd_plunger
@@ -146,11 +148,13 @@ ball_devices:
         eject_timeouts: 3s
         mechanical_eject: True
         ball_search_order: 0
-        debug: True
+        debug: False
 
 #
 extra_ball_groups:
     main:
+        max_per_ball: 1
+    pity:
         max_per_ball: 1
 #
 drop_targets:

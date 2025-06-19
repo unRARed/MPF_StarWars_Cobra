@@ -3,7 +3,7 @@
 
 mode:
     start_events: 
-        - left_inlane_hit
+        - left_inlane_hit{mode.greedotimer.active==False}
     stop_events:
         - timer_greedo_timer_complete
     priority: 300

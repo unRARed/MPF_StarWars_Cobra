@@ -2,7 +2,7 @@
 # STAR WARS
 
 mode:
-    start_events: start_tnm
+    start_events: tnm_qualified
     stop_events: multiball_tnm_mball_ended
     priority: 50000
 
@@ -13,4 +13,5 @@ multiballs:
         ball_count_type: total
         shoot_again: 10s
         grace_period: 500ms
-        start_events: mode_thats_no_moon_started
+        start_events: let_the_games_begin
+

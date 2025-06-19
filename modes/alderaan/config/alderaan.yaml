@@ -13,7 +13,7 @@ mode:
 #############################################################      
 
 state_machines:
-    aldeeranmb:
+    alderaanmb:
         persist_state: True
         starting_state: start
 
@@ -57,15 +57,15 @@ state_machines:
             
             - source: start
               target: failed
-              events: reset_missions, drop_target_bank_dt_bank_rescue_down, logicblock_escape_count_complete, plans_unlit_complete
+              events: drop_target_bank_dt_bank_rescue_down, logicblock_escape_count_complete, plans_unlit_complete
             
             - source: train_complete
               target: failed
-              events: reset_missions, logicblock_escape_count_complete, plans_unlit_complete
+              events: logicblock_escape_count_complete, plans_unlit_complete
             
             - source: rescue_complete
               target: failed
-              events: reset_missions, plans_unlit_complete
+              events: plans_unlit_complete
 
             - source: train_complete
               target: start
@@ -83,9 +83,9 @@ state_machines:
               target: start
               events: reset_missions
 
-            - source: success
-              target: start
-              events: reset_missions
+            # - source: success             ###commented out so onnly once per game, uncomment for 'unlimited'
+            #   target: start
+            #   events: reset_missions
 
 
 
