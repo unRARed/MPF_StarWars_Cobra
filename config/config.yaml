@@ -23,6 +23,7 @@ hardware:
 opp:
     ports: COM3, COM4, COM5 # these are the COM ports for the Cobrapin board
     poll_hz: 100
+    debug: True
 
 virtual_platform_start_active_switches:
     - s_trough_1
@@ -74,13 +75,6 @@ player_vars:
         value_type: float
         initial_value: 0.200
         
-# machine_vars:
-#     chime_speed:
-#         value_type: float
-#         initial_value: 1.5
-#     greedo_blood_speed:
-#         value_type: float
-#         initial_value: 5.0
 
 machine:
   balls_installed: 4
@@ -207,13 +201,13 @@ flippers:
     left_flipper:
         main_coil: c_left_flipper
         activation_switch: s_left_flipper
-        disable_events: ball_will_end, greedo_shot_you, shutdown
-        enable_events: ball_started
+        disable_events: ball_will_end, greedo_shot_you, shutdown, tnm_qualified
+        enable_events: ball_started, mode_tnm_attract_stopped
     right_flipper:
         main_coil: c_right_flipper
         activation_switch: s_right_flipper
-        disable_events: ball_will_end, greedo_shot_you, shutdown
-        enable_events: ball_started
+        disable_events: ball_will_end, greedo_shot_you, shutdown, tnm_qualified
+        enable_events: ball_started, mode_tnm_attract_stopped
 
 #############################################################
 # DIVERTERS

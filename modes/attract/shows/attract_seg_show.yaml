@@ -303,12 +303,15 @@
 - duration: 3
   segment_displays:
     upperseg:
-      flashing: all
+      # flashing: all
       text: " 1 OR 2 "
 
+        
+
     lowerseg:
-      flashing: all
+      # flashing: all
       text: "CAN PLAY"
+
 
 - duration: 500ms
   segment_displays:
@@ -319,7 +322,7 @@
     lowerseg:
       flashing: off
       text: ""
-
+    
 - duration: 2
   segment_displays:
     upperseg:

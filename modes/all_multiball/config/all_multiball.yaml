@@ -207,6 +207,10 @@ state_machines:
               target: starwars_mb_enabled
               events: mode_all_multiball_started{device.ball_devices.bd_deathstar.balls==1 and device.ball_devices.bd_droid.balls==1}
 
+            - source: sw_droid_mb_enabled
+              target: sw_deathstar_mb_enabled
+              events: mode_all_multiball_started{device.ball_devices.bd_deathstar.balls==1 and device.ball_devices.bd_droid.balls==0}
+
             - source: deathstar_mb_enabled
               target: deathstar_lock_ready
               events: mode_all_multiball_started{device.ball_devices.bd_deathstar.balls == 0 and device.multiball_locks.droid.enabled==False}
@@ -218,6 +222,10 @@ state_machines:
             - source: sw_deathstar_mb_enabled
               target: starwars_mb_enabled
               events: mode_all_multiball_started{device.ball_devices.bd_deathstar.balls==1 and device.ball_devices.bd_droid.balls==1}
+
+            - source: sw_deathstar_mb_enabled
+              target: sw_droid_mb_enabled
+              events: mode_all_multiball_started{device.ball_devices.bd_deathstar.balls==0 and device.ball_devices.bd_droid.balls==1}
 
             - source: starwars_mb_enabled
               target: starwars_lock_ready
@@ -249,11 +257,19 @@ state_machines:
             
             - source: droid_mb_enabled
               target: sw_droid_mb_enabled
-              events: deathstar_lock_enabled
+              events: deathstar_lock_enabled{device.ball_devices.bd_deathstar.balls==0}
+
+            - source: droid_mb_enabled
+              target: starwars_mb_enabled
+              events: deathstar_lock_enabled{device.ball_devices.bd_deathstar.balls==1}
             
             - source: deathstar_mb_enabled
               target: sw_deathstar_mb_enabled
-              events: droid_lock_enabled
+              events: droid_lock_enabled{device.ball_devices.bd_droid.balls==0}
+
+            - source: deathstar_mb_enabled
+              target: starwars_mb_enabled
+              events: droid_lock_enabled{device.ball_devices.bd_droid.balls==1}
             
             - source: droid_mb_enabled
               target: droid_running

@@ -33,7 +33,7 @@ segment_displays:
     size: 8
     integrated_dots: True
     use_dots_for_commas: True
-    default_transition_update_hz: 20
+    default_transition_update_hz: 30
     update_method: stack
     platform_settings:
       light_groups:
@@ -127,7 +127,7 @@ show_player:
             show_tokens:
                 txt: "P2 ADDED"
             priority: 2000
-            speed: 1
+            speed: 1.5
             loops: 8
 
     mode_skill_shot_started{current_player.number==1}:

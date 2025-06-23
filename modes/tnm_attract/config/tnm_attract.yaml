@@ -2,8 +2,8 @@
 # STAR WARS
 
 mode:
-    start_events: dingwalls_hit
-    stop_events: timer_tnm_light_show_stopped
+    start_events: attract_blinky
+    stop_events: sw_start
     priority: 70000
 
 
@@ -13,6 +13,7 @@ timers:
         end_value: 100
         tick_interval: "0.100"
         start_running: True
+        restart_on_complete: True
 
 light_player:
     mode_tnm_attract_started:

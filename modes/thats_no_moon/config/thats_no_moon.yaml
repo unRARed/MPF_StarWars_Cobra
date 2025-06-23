@@ -15,3 +15,40 @@ multiballs:
         grace_period: 500ms
         start_events: let_the_games_begin
 
+ball_saves:  
+    tnm_ball_save:
+        enable_events:
+            - mode_thats_no_moon_started
+        auto_launch: False
+        balls_to_save: 1
+
+queue_relay_player:
+    balldevice_bd_trough_eject_attempt:
+        post: wait_for_instruction
+        wait_for: mode_tnm_attract_stopped
+
+event_player:
+    mode_thats_no_moon_started:
+        attract_blinky
+
+show_player:
+    mode_thats_no_moon_started{device.ball_devices.bd_deathstar.balls > 0}:
+        clear_ds
+    mode_thats_no_moon_started{device.ball_devices.bd_droid.balls > 0}:
+        clear_droid
+
+shows:
+    clear_ds:
+        - time: 0
+          events:
+            open_ds
+        - time: 2
+          coils:
+            c_ds_lock: pulse
+        - time: 4
+          events:
+            close_ds
+    clear_droid:
+        - time: 0
+          coils:
+            c_droid_lock: pulse

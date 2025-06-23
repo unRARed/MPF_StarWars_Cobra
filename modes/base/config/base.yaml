@@ -142,7 +142,7 @@ shots:
     right_outlane:
         switch: s_r_outlane
         advance_events: 
-            - ball_started{is_extra_ball==False and current_player.ball==3 and current_player.mission_count==0 and device.state_machines.multiballs.state=="start"} 
+            - ball_started{current_player.ball==3 and current_player.mission_count==0 and device.state_machines.multiballs.state=="start"} 
             - left_outlane_hit{game.balls_in_play==1}
         profile: p_noadvance
         show_tokens:
@@ -151,7 +151,7 @@ shots:
             - start_droid_multiball
             - start_deathstar_multiball
             - start_starwars_multiball
-            - ball_started{not (is_extra_ball==False and current_player.ball==3 and current_player.mission_count==0 and device.state_machines.multiballs.state=="start")} 
+            - ball_started{not (current_player.ball==3 and current_player.mission_count==0 and device.state_machines.multiballs.state=="start")} 
     right_inlane:
         switch: s_r_inlane
         profile: p_noadvance

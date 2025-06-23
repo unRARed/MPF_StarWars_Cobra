@@ -1,7 +1,7 @@
 events:
   extra_ball_awarded: 0
   game_ended: 9
-  game_started: 120
+  game_started: 122
   multiball_alderaan_mball_started: 0
   multiball_deathstar_mball_started: 0
   multiball_droid_mball_started: 0
@@ -12,45 +12,46 @@ events:
   multiball_tnm_mball_started: 0
   player_added{num==2}: 0
 missing_switches:
-  s_advance_1: 35
-  s_advance_2: 35
-  s_advance_3: 35
-  s_advance_4: 22
-  s_advance_5: 22
-  s_advance_6: 22
-  s_droid_lock: 32
-  s_ds_lock: 33
-  s_ds_loop: 34
-  s_ds_target: 33
-  s_jam: 92
-  s_l_inlane: 22
-  s_l_outlane: 92
-  s_left_flipper: 67
-  s_left_sling: 3
-  s_leia_1: 92
-  s_leia_2: 92
-  s_leia_3: 92
-  s_leia_4: 79
-  s_plans_1: 26
-  s_plans_2: 26
-  s_plans_3: 2
-  s_pop_1: 65
-  s_pop_2: 84
-  s_r_inlane: 5
-  s_r_outlane: 51
-  s_rescue_1: 29
-  s_rescue_2: 29
-  s_rescue_3: 22
-  s_rescue_4: 22
-  s_rescue_5: 29
-  s_right_flipper: 79
-  s_spinner: 31
-  s_start: 39
-  s_tilt_bob: 26
-  s_trough_1: 22
-  s_trough_2: 35
-  s_trough_3: 79
-  s_trough_4: 79
+  s_advance_1: 36
+  s_advance_2: 36
+  s_advance_3: 36
+  s_advance_4: 23
+  s_advance_5: 23
+  s_advance_6: 23
+  s_dingwalls: 1
+  s_droid_lock: 33
+  s_ds_lock: 34
+  s_ds_loop: 35
+  s_ds_target: 34
+  s_jam: 93
+  s_l_inlane: 23
+  s_l_outlane: 93
+  s_left_flipper: 68
+  s_left_sling: 4
+  s_leia_1: 93
+  s_leia_2: 93
+  s_leia_3: 93
+  s_leia_4: 80
+  s_plans_1: 27
+  s_plans_2: 27
+  s_plans_3: 3
+  s_pop_1: 66
+  s_pop_2: 85
+  s_r_inlane: 6
+  s_r_outlane: 52
+  s_rescue_1: 30
+  s_rescue_2: 30
+  s_rescue_3: 23
+  s_rescue_4: 23
+  s_rescue_5: 30
+  s_right_flipper: 80
+  s_spinner: 32
+  s_start: 40
+  s_tilt_bob: 27
+  s_trough_1: 23
+  s_trough_2: 36
+  s_trough_3: 80
+  s_trough_4: 80
 player:
   score:
     average: 39486
@@ -123,7 +124,7 @@ switches:
   s_ds_lock: 96
   s_ds_loop: 481
   s_ds_target: 134
-  s_greedo: 665
+  s_greedo: 666
   s_jam: 0
   s_l_inlane: 424
   s_l_outlane: 95
@@ -146,7 +147,7 @@ switches:
   s_rescue_4: 260
   s_rescue_5: 261
   s_right_flipper: 2366
-  s_shooter: 2160
+  s_shooter: 2162
   s_spinner: 4059
   s_start: 53
   s_tilt_bob: 59
