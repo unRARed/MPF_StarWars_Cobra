@@ -202,7 +202,19 @@ state_machines:
               target: drop_1_flashing
               events: reset_missions
             
-            - source: success
+            - source: drop_2_flashing
+              target: drop_1_flashing
+              events: reset_missions
+
+            - source: drop_3_flashing
+              target: drop_1_flashing
+              events: reset_missions
+
+            - source: drop_4_flashing
+              target: drop_1_flashing
+              events: reset_missions
+
+            - source: drop_5_flashing
               target: drop_1_flashing
               events: reset_missions
 
@@ -217,7 +229,7 @@ multiballs:
         ball_count: 1
         ball_count_type: add
         shoot_again: 10s
-        start_events: start_rescue_mb
+        start_events: start_rescue_mb{device.multiballs.droid_mball.balls_added_live == 0 and device.multiballs.deathstar_mball.balls_added_live == 0 and device.multiballs.starwars_mball.balls_added_live == 0}            #### don't start during main multiballs
 
 #############################################################
 # SHOW PLAYER:  set lights on events

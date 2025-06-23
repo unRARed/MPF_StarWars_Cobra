@@ -57,19 +57,19 @@ state_machines:
         transitions:
             - source: start
               target: shotfirstonce
-              events: greedo_drop_hit
+              events: greedo_drop_hit{device.multiballs.droid_mball.balls_added_live == 0 and device.multiballs.deathstar_mball.balls_added_live == 0 and device.multiballs.starwars_mball.balls_added_live == 0}            #### don't count during main multiballs
 
             - source: shotfirstonce
               target: shotfirsttwice
-              events: greedo_drop_hit             
+              events: greedo_drop_hit{device.multiballs.droid_mball.balls_added_live == 0 and device.multiballs.deathstar_mball.balls_added_live == 0 and device.multiballs.starwars_mball.balls_added_live == 0}            #### don't count during main multiballs             
 
             - source: shotfirsttwice
               target: shotfirstthrice
-              events: greedo_drop_hit
+              events: greedo_drop_hit{device.multiballs.droid_mball.balls_added_live == 0 and device.multiballs.deathstar_mball.balls_added_live == 0 and device.multiballs.starwars_mball.balls_added_live == 0}            #### don't count during main multiballs
 
             - source: shotfirstthrice
               target: success
-              events: greedo_drop_hit
+              events: greedo_drop_hit{device.multiballs.droid_mball.balls_added_live == 0 and device.multiballs.deathstar_mball.balls_added_live == 0 and device.multiballs.starwars_mball.balls_added_live == 0}            #### don't count during main multiballs
             
             - source: success
               target: start
@@ -130,13 +130,13 @@ light_player:
 
 counters:
     you_missed_greedo:
-        count_events: timer_greedo_timer_complete
+        count_events: timer_greedo_timer_complete{device.multiballs.greedo_insta_mb.balls_added_live == 0 and device.multiballs.droid_mball.balls_added_live == 0 and device.multiballs.deathstar_mball.balls_added_live == 0 and device.multiballs.starwars_mball.balls_added_live == 0}            #### don't count during main multiballs
         count_complete_value: 3
         persist_state: True
         events_when_complete: greedo_shot_you
         disable_on_complete: False
         reset_on_complete: True
         control_events:
-            - event: greedo_drop_hit
+            - event: greedo_drop_hit{device.multiballs.greedo_insta_mb.balls_added_live == 0 and device.multiballs.droid_mball.balls_added_live == 0 and device.multiballs.deathstar_mball.balls_added_live == 0 and device.multiballs.starwars_mball.balls_added_live == 0}            #### don't count during main multiballs
               action: subtract
               value: 1

@@ -9,5 +9,3 @@ tilt:
     multiple_hit_window: 400ms
     settle_time: 5s
 
-
-

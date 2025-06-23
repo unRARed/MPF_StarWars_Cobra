@@ -171,9 +171,17 @@ state_machines:
               target: starwars_lock_ready
               events: droid_lock_enabled{device.ball_devices.bd_droid.balls==0}
             
+            - source: deathstar_lock_ready
+              target: sw_droid_mb_enabled
+              events: droid_lock_enabled{device.ball_devices.bd_droid.balls==1}
+            
             - source: droid_lock_ready
               target: starwars_lock_ready
               events: deathstar_lock_enabled{device.ball_devices.bd_deathstar.balls==0}
+            
+            - source: droid_lock_ready
+              target: sw_deathstar_mb_enabled
+              events: deathstar_lock_enabled{device.ball_devices.bd_deathstar.balls==1}
             
             - source: starwars_lock_ready
               target: sw_deathstar_mb_enabled

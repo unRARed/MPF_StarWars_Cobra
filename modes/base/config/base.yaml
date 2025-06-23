@@ -21,6 +21,10 @@ variable_player:
     spinner_left_spinner_hit{mode.spinnertimer.active==True and not device.counters.super_spins.completed and hits %2 == 0}: 
         score: 1000 * game.balls_in_play if game.balls_in_play>0 else 1000
 
+    tilt:
+        extra_balls:
+            action: set
+            int: 0
 
 #############################################################
 # SCORE QUEUE PLAYER: old school SS style scoring
@@ -111,6 +115,8 @@ event_player:
         start_tnm
     deathstar_lock_enabled{device.state_machines.tnm.state == "all_complete"}:
         start_tnm
+
+
 
 #############################################################
 # SHOTS
@@ -375,6 +381,9 @@ light_player:
     logicblock_bonusx_updated{value==5}:
         l_bonus_4x: off
         l_bonus_5x: on
+
+    tilt:
+        shootagain: off
 
 #############################################################
 # ACHIEVEMENTS  the 4 main missions
@@ -667,7 +676,7 @@ show_player:
 
         P2_scoreFlash:
             show_tokens:
-                txt3: "  BALL  "
+                txt: "  BALL  "
             priority: 1000
             speed: 1
             loops: 5
