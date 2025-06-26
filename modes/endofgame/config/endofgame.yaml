@@ -17,7 +17,7 @@ timers:
         start_value: 6          
         end_value: 0                                        
         direction: down                             
-        tick_interval: 1s                        
+        tick_interval: 1 s                        
         start_running: True      
 
 #############################################################

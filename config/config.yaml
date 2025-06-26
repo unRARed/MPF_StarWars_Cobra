@@ -21,9 +21,9 @@ hardware:
 
 
 opp:
-    ports: COM3, COM4, COM5 # these are the COM ports for the Cobrapin board
+    ports: COM4, COM6, COM7 # these are the COM ports for the Cobrapin board
     poll_hz: 100
-    debug: True
+    # debug: True
 
 virtual_platform_start_active_switches:
     - s_trough_1
@@ -83,11 +83,11 @@ machine:
 light_settings:
     color_correction_profiles:
         NeoSeg_white:
-            whitepoint: [.45, .45, .45]
+            whitepoint: [0.45, 0.45, 0.45]
         ccp_dimmerinserts:
-            whitepoint: [.75, .75, .75]
+            whitepoint: [0.75, 0.75, 0.75]
         ccp_dimmerbg:
-            whitepoint: [.75, .75, .75]
+            whitepoint: [0.75, 0.75, 0.75]
 
 named_colors:
     color_bg_gi: [255,219,186]      # 4500K
@@ -103,7 +103,7 @@ playfields:
         default_source_device: bd_plunger
         tags: default
         enable_ball_search: True
-        ball_search_timeout: 15s
+        ball_search_timeout: 15 s
         ball_search_disable_events: mode_attract_started
         ball_search_enable_events: mode_skill_shot_stopped
 
@@ -114,32 +114,32 @@ ball_devices:
         eject_coil: c_trough
         debug: False
         jam_switch: s_jam
-        eject_coil_jam_pulse: 100ms
+        eject_coil_jam_pulse: 100 ms
         eject_targets: bd_plunger
-        entrance_count_delay: 500ms
+        entrance_count_delay: 500 ms
         confirm_eject_switch: s_shooter
         confirm_eject_type: switch
-        eject_timeouts: 3s
+        eject_timeouts: 3 s
         tags: drain, home, trough
         # ball_search_order: 0
 
     bd_deathstar:
         eject_coil: c_ds_lock
         ball_switches: s_ds_lock
-        eject_timeouts: 1s
+        eject_timeouts: 1 s
         ball_search_order: 0
 
     bd_droid:
         eject_coil: c_droid_lock
         ball_switches: s_droid_lock
-        eject_timeouts: 500ms
+        eject_timeouts: 500 ms
         ball_search_order: 0
     
     bd_plunger:
         ball_switches: s_shooter
         eject_targets: playfield
         eject_coil: c_shooter
-        eject_timeouts: 3s
+        eject_timeouts: 3 s
         mechanical_eject: True
         ball_search_order: 0
         debug: False
@@ -191,7 +191,7 @@ drop_target_banks:
     dt_bank_rescue:
         drop_targets: dt_1, dt_2, dt_3, dt_4, dt_5
         reset_coil: c_drop_reset
-        reset_on_complete: 1.5s
+        reset_on_complete: 1.5 s
         reset_events:
             - ball_starting{game.num_players>1 or current_player.ball == 1} 
             - reset_missions
@@ -223,14 +223,14 @@ diverters:
         activate_events: 
             - right_loop_hit{device.achievements.deliver.state == "completed" and device.servos.servo_ds.position == 0.44}
             - s_shooter_inactive{device.servos.servo_ds.position == 0.44}
-        activation_time: 2sec
+        activation_time: 2 sec
         deactivate_events: open_ds
 
 
 timed_switches:
   game_cancel:
     switch_tags: start
-    time: 5s
+    time: 5 s
     events_when_active: end_game
 
 #############################################################
@@ -240,7 +240,7 @@ timed_switches:
 spinners:
     left_spinner:
         switch: s_spinner
-        active_ms: 1200ms
+        active_ms: 1200 ms
 
 #############################################################
 # PLAYERS:  play shows, lights, coils on events
@@ -271,7 +271,7 @@ show_player:
     open_bash:
         flash_color:
             key: bashflash
-            priority: 1000
+            priority: 100000
             speed: 2
             show_tokens:
                 led: dsflash

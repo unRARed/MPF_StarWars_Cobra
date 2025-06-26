@@ -38,7 +38,7 @@ segment_displays:
     platform_settings:
       light_groups:
         - neoSeg_0
-      type: 14segment
+      type: "14segment"
   lowerseg:
     number: 1
     size: 8
@@ -49,7 +49,7 @@ segment_displays:
     platform_settings:
       light_groups:
         - neoSeg_1
-      type: 14segment
+      type: "14segment"
   bipseg:
     number: 1
     size: 2
@@ -60,7 +60,7 @@ segment_displays:
     platform_settings:
       light_groups:
         - neoSeg_2
-      type: 14segment
+      type: "14segment"
 
 #########################################################
 ########  SEGMENT DISPLAY PLAYER  base score display

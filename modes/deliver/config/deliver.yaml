@@ -5,7 +5,7 @@
 mode:
     start_events: 
         - ball_starting
-
+    stop_events: mode_thats_no_moon_started
     priority: 100
 
 

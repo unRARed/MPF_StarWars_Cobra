@@ -6,17 +6,24 @@ mode:
     stop_events: multiball_tnm_mball_ended
     priority: 50000
 
+#############################################################
+# MULTIBALL 
+#############################################################  
 
 multiballs:
     tnm_mball:
         ball_count: 4
         ball_count_type: total
-        shoot_again: 10s
-        grace_period: 500ms
+        shoot_again: 10 s
+        grace_period: 500 ms
         start_events: let_the_games_begin
 
-ball_saves:  
-    tnm_ball_save:
+#############################################################
+# BALL HANDLING AND STUFF
+#############################################################
+
+ball_saves:            
+    tnm_ball_save:             ### fake ball save to empty playfield at start of mode
         enable_events:
             - mode_thats_no_moon_started
         auto_launch: False
@@ -27,28 +34,152 @@ queue_relay_player:
         post: wait_for_instruction
         wait_for: mode_tnm_attract_stopped
 
+combo_switches:
+  show_cancel:
+    switches_1: s_left_flipper
+    switches_2: s_right_flipper
+    max_offset_time: 500 ms
+    events_when_both: 
+      let_the_games_begin
+
+#############################################################
+# EVENT PLAYER:     play events on events.. redundant?
+#############################################################
+
 event_player:
     mode_thats_no_moon_started:
         attract_blinky
+    let_the_games_begin:
+        open_bash
+
+#############################################################
+# SHOW PLAYER:  play shows on events
+#############################################################
 
 show_player:
     mode_thats_no_moon_started{device.ball_devices.bd_deathstar.balls > 0}:
-        clear_ds
+        clear_ds:
+            action: play
+            loops: 0
     mode_thats_no_moon_started{device.ball_devices.bd_droid.balls > 0}:
-        clear_droid
+        clear_droid:
+            action: play
+            loops: 0
+    mode_thats_no_moon_started:
+        sh_tnm_instructions:
+            action: play
+            loops: -1
+    let_the_games_begin:
+        sh_tnm_instructions:
+            action: stop
+
+#############################################################
+# LIGHT PLAYER:  do lights on events
+#############################################################
+
+light_player:
+    mode_thats_no_moon_started:
+        inserts: off
+
+
+#############################################################
+# SHOWS
+#############################################################
 
 shows:
     clear_ds:
         - time: 0
           events:
             open_ds
-        - time: 2
+        - time: 1
           coils:
             c_ds_lock: pulse
-        - time: 4
+        - time: 3
           events:
             close_ds
+
     clear_droid:
         - time: 0
           coils:
             c_droid_lock: pulse
+
+    sh_tnm_instructions:
+        - duration: 5
+          segment_displays:
+            upperseg:
+              flashing: all
+              text: " THATS  "
+
+            lowerseg:
+              flashing: all
+              text: "NO MOON "
+
+        - duration: 3
+          segment_displays:
+            upperseg:
+              flashing: off
+              text: " BATTLE "
+
+            lowerseg:
+              flashing: off
+              text: "DEATHSTR"
+        
+        - duration: 2
+          segment_displays:
+            upperseg:
+              flashing: off
+              text: ""
+
+            lowerseg:
+              flashing: off
+              text: "HIT PORT"     
+
+        - duration: 2
+          segment_displays:
+            upperseg:
+              flashing: off
+              text: "TO LIGHT"
+
+            lowerseg:
+              flashing: off
+              text: "JACKPOTS"  
+
+        - duration: 2
+          segment_displays:
+            upperseg:
+              flashing: off
+              text: "MOREHITS"
+
+            lowerseg:
+              flashing: off
+              text: "FOR EACH"
+
+        - duration: 2
+          segment_displays:
+            upperseg:
+              flashing: off
+              text: "BATTLE"
+
+            lowerseg:
+              flashing: off
+              text: "OVERWHEN"
+        
+        - duration: 2
+          segment_displays:
+            upperseg:
+              flashing: off
+              text: "DOWN TO "
+
+            lowerseg:
+              flashing: off
+              text: " ONE BALL"
+
+        - duration: 4
+          segment_displays:
+            upperseg:
+              flashing: all
+              text: "HITFLIPS"
+
+            lowerseg:
+              flashing: all
+              text: "TO BEGIN"

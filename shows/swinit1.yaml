@@ -1,17 +1,17 @@
 #show_version=6
 
-- time: 1000ms
+- time: 1000 ms
   coils:
     c_chime_3: pulse
-- time: +125ms
+- time: +125 ms
   coils:
     c_chime_2: pulse
-- time: +125ms
+- time: +125 ms
   coils:
     c_chime_1: pulse
-- time: +125ms
+- time: +125 ms
   coils:
     c_chime_5: pulse
-- time: +500ms
+- time: +500 ms
   coils:
     c_chime_4: pulse

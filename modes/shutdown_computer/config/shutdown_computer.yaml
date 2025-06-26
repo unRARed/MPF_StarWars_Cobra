@@ -9,7 +9,7 @@ combo_switches:
   shutdown_hold:
     switches_1: s_left_flipper
     switches_2: s_start
-    hold_time: 5s
+    hold_time: 5 s
     events_when_both: 
       shutdown
       # shutdown_host_computer

@@ -1,157 +1,132 @@
 events:
-  extra_ball_awarded: 0
-  game_ended: 9
-  game_started: 122
+  extra_ball_awarded: 2
+  game_ended: 39
+  game_started: 160
   multiball_alderaan_mball_started: 0
   multiball_deathstar_mball_started: 0
-  multiball_droid_mball_started: 0
-  multiball_greedo_insta_mb_started: 0
+  multiball_droid_mball_started: 2
+  multiball_greedo_insta_mb_started: 2
   multiball_leia_insta_mb_started: 0
   multiball_rescue_insta_mb_started: 0
   multiball_starwars_mball_started: 0
   multiball_tnm_mball_started: 0
-  player_added{num==2}: 0
+  player_added{num==2}: 5
 missing_switches:
-  s_advance_1: 36
-  s_advance_2: 36
-  s_advance_3: 36
-  s_advance_4: 23
-  s_advance_5: 23
-  s_advance_6: 23
-  s_dingwalls: 1
-  s_droid_lock: 33
-  s_ds_lock: 34
-  s_ds_loop: 35
-  s_ds_target: 34
-  s_jam: 93
-  s_l_inlane: 23
-  s_l_outlane: 93
-  s_left_flipper: 68
-  s_left_sling: 4
-  s_leia_1: 93
-  s_leia_2: 93
-  s_leia_3: 93
-  s_leia_4: 80
-  s_plans_1: 27
-  s_plans_2: 27
-  s_plans_3: 3
-  s_pop_1: 66
-  s_pop_2: 85
-  s_r_inlane: 6
-  s_r_outlane: 52
-  s_rescue_1: 30
-  s_rescue_2: 30
-  s_rescue_3: 23
-  s_rescue_4: 23
-  s_rescue_5: 30
-  s_right_flipper: 80
-  s_spinner: 32
-  s_start: 40
-  s_tilt_bob: 27
-  s_trough_1: 23
-  s_trough_2: 36
-  s_trough_3: 80
-  s_trough_4: 80
+  s_advance_3: 2
+  s_advance_5: 1
+  s_ds_lock: 14
+  s_ds_target: 11
+  s_greedo: 1
+  s_l_inlane: 1
+  s_leia_1: 112
+  s_leia_2: 112
+  s_leia_3: 11
+  s_leia_4: 10
+  s_plans_2: 1
+  s_plans_3: 1
+  s_start: 1
+  s_tilt_bob: 46
 player:
   score:
-    average: 39486
+    average: 41979
     top:
     - 841780
     - 228450
     - 134420
     - 117430
     - 107420
+    - 101420
     - 100620
+    - 93550
     - 87710
-    - 82800
-    - 81600
-    - 78020
-    total: 97
+    - 87150
+    total: 117
 shots:
-  dingwalls: 346
-  droid_lock: 2
-  drop_1: 230
-  drop_2: 242
-  drop_3: 247
-  drop_4: 242
-  drop_5: 241
-  ds_target: 133
+  dingwalls: 477
+  droid_lock: 36
+  drop_1: 261
+  drop_2: 268
+  drop_3: 274
+  drop_4: 272
+  drop_5: 267
+  ds_target: 135
   extra_ball: 14
-  greedo_drop: 157
-  left_inlane: 422
-  left_outlane: 95
-  left_sling: 246
+  greedo_drop: 189
+  left_inlane: 465
+  left_outlane: 109
+  left_sling: 314
   leia_1: 87
   leia_2: 69
-  leia_3: 78
+  leia_3: 79
   leia_4: 51
-  plans_1: 418
-  plans_2: 440
-  plans_3: 476
-  pop_1: 652
-  pop_2: 526
+  leias: 7
+  plans_1: 440
+  plans_2: 467
+  plans_3: 501
+  pop_1: 815
+  pop_2: 625
   r_drop_1: 5
   r_drop_2: 4
   r_drop_3: 10
   r_drop_4: 15
   r_drop_5: 18
-  right_inlane: 185
-  right_loop: 33
+  right_inlane: 219
+  right_loop: 209
   right_orbit: 15
-  right_outlane: 25
+  right_outlane: 41
   shooter: 3
   skill_l: 23
   skill_m: 16
   skill_r: 6
-  skill_shot_l: 123
-  skill_shot_m: 228
-  skill_shot_r: 211
-  training_1: 299
-  training_2: 378
-  training_3: 322
-  training_4: 632
-  training_5: 655
-  training_6: 850
+  skill_shot_l: 128
+  skill_shot_m: 234
+  skill_shot_r: 216
+  training_1: 319
+  training_2: 396
+  training_3: 339
+  training_4: 648
+  training_5: 671
+  training_6: 1026
 switches:
-  s_advance_1: 301
-  s_advance_2: 382
-  s_advance_3: 324
-  s_advance_4: 638
-  s_advance_5: 656
-  s_advance_6: 856
-  s_dingwalls: 347
-  s_droid_lock: 134
-  s_ds_lock: 96
-  s_ds_loop: 481
-  s_ds_target: 134
-  s_greedo: 666
-  s_jam: 0
-  s_l_inlane: 424
-  s_l_outlane: 95
-  s_left_flipper: 1964
-  s_left_sling: 247
+  s_advance_1: 321
+  s_advance_2: 400
+  s_advance_3: 341
+  s_advance_4: 654
+  s_advance_5: 672
+  s_advance_6: 1032
+  s_dingwalls: 478
+  s_droid_lock: 181
+  s_ds_lock: 100
+  s_ds_loop: 565
+  s_ds_target: 136
+  s_greedo: 708
+  s_jam: 72
+  s_l_inlane: 472
+  s_l_outlane: 109
+  s_left_flipper: 2582
+  s_left_sling: 315
   s_leia_1: 92
   s_leia_2: 71
-  s_leia_3: 79
-  s_leia_4: 52
-  s_plans_1: 516
-  s_plans_2: 575
-  s_plans_3: 542
-  s_pop_1: 657
-  s_pop_2: 535
-  s_r_inlane: 186
-  s_r_outlane: 25
-  s_rescue_1: 238
-  s_rescue_2: 248
-  s_rescue_3: 260
-  s_rescue_4: 260
-  s_rescue_5: 261
-  s_right_flipper: 2366
-  s_shooter: 2162
-  s_spinner: 4059
-  s_start: 53
+  s_leia_3: 81
+  s_leia_4: 57
+  s_plans_1: 538
+  s_plans_2: 602
+  s_plans_3: 567
+  s_pop_1: 820
+  s_pop_2: 634
+  s_r_inlane: 220
+  s_r_outlane: 41
+  s_rescue_1: 283
+  s_rescue_2: 280
+  s_rescue_3: 296
+  s_rescue_4: 299
+  s_rescue_5: 297
+  s_right_flipper: 3061
+  s_shooter: 2253
+  s_spinner: 5229
+  s_start: 58
   s_tilt_bob: 59
-  s_trough_1: 641
-  s_trough_2: 374
-  s_trough_3: 273
-  s_trough_4: 201
+  s_trough_1: 721
+  s_trough_2: 451
+  s_trough_3: 352
+  s_trough_4: 291

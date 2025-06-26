@@ -35,7 +35,7 @@ coils:
     c_top_gate:
         number: 1-0-0
         default_pulse_ms: 30
-        default_hold_power: .5
+        default_hold_power: 0.5
         disable_events: shutdown
 
     c_droid_lock:                         ### main board J7

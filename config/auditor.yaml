@@ -14,5 +14,6 @@ auditor:
     - multiball_greedo_insta_mb_started
     - multiball_leia_insta_mb_started
     - multiball_rescue_insta_mb_started
+    - multiball_tnm_mball_started
     - extra_ball_awarded
 

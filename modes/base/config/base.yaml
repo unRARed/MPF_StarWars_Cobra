@@ -138,17 +138,12 @@ shots:
             - start_droid_multiball
             - start_deathstar_multiball
             - start_starwars_multiball
-            - ball_started
-    left_inlane:
-        switch: s_l_inlane
-        advance_events: mode_base_starting
-        profile: p_noadvance
-        show_tokens:
-            led: l_l_inlane
+            - mode_base_started
+
     right_outlane:
         switch: s_r_outlane
         advance_events: 
-            - ball_started{current_player.ball==3 and current_player.mission_count==0 and device.state_machines.multiballs.state=="start"} 
+            - mode_skill_shot_stopped{current_player.ball==3 and current_player.mission_count==0 and device.state_machines.multiballs.state=="start" and current_player.extra_ball_pity_extra_ball_awarded==0}    #pity extra ball on ball 3 possible if have not qualified a lock
             - left_outlane_hit{game.balls_in_play==1}
         profile: p_noadvance
         show_tokens:
@@ -157,12 +152,21 @@ shots:
             - start_droid_multiball
             - start_deathstar_multiball
             - start_starwars_multiball
-            - ball_started{not (current_player.ball==3 and current_player.mission_count==0 and device.state_machines.multiballs.state=="start")} 
+            - mode_base_started  
+
+    left_inlane:
+        switch: s_l_inlane
+        advance_events: mode_base_started
+        profile: p_noadvance
+        show_tokens:
+            led: l_l_inlane
+        restart_events: ball_ending
     right_inlane:
         switch: s_r_inlane
         profile: p_noadvance
         show_tokens:
             led: l_r_inlane
+        restart_events: ball_ending
 
 
     right_loop:
@@ -431,7 +435,6 @@ achievements:
         complete_events: plans_unlit_complete
         
 
-
 #############################################################
 # ACHIEVEMENT GROUPS complete sets of missions to enable MBs
 #############################################################
@@ -490,6 +493,7 @@ achievement_groups:
         enable_events:
             - reset_missions
         
+
         
 #############################################################
 # TIMERS
@@ -501,7 +505,7 @@ timers:
         start_value: 4 if current_player.ball==1 and current_player.number==1 else 1
         end_value: 0
         direction: down
-        tick_interval: 0.5s
+        tick_interval: 0.5 s
         control_events:
             - event: ball_save_bs_saving_ball
               action: restart
@@ -536,6 +540,8 @@ state_machines:
                 label: droid and sw mb completed
             all_complete:
                 label: all mb completed
+            lock_enabled:                   #must reenable mb lock to actually start tnm mode
+                label: ready to roll
                 events_when_started: tnm_qualified
 
         transitions:
@@ -586,6 +592,14 @@ state_machines:
             - source: droid_sw_complete
               target: all_complete
               events: multiball_deathstar_mball_started
+
+            - source: all_complete
+              target: lock_enabled
+              events: droid_lock_enabled
+
+            - source: all_complete
+              target: lock_enabled
+              events: deathstar_lock_enabled
 
 ###################################
 ########  SCORE DISPLAY SHOWS

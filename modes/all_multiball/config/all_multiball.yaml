@@ -3,7 +3,7 @@
 
 mode:
     start_events: ball_starting
-    stop_events: ball_ending
+    stop_events: ball_ending, mode_thats_no_moon_started
        
     priority: 500
 
@@ -64,24 +64,24 @@ multiballs:
     droid_mball:
         ball_count: 1
         ball_count_type: add
-        shoot_again: 10s
+        shoot_again: 10 s
         ball_locks: bd_droid
         start_events: start_droid_multiball
-        grace_period: 500ms
+        grace_period: 500 ms
     deathstar_mball:
         ball_count: 1
         ball_count_type: add
-        shoot_again: 10s
+        shoot_again: 10 s
         ball_locks: bd_deathstar
         start_events: start_deathstar_multiball
-        grace_period: 500ms
+        grace_period: 500 ms
     starwars_mball:                             #### multiball when both deathstar and droid are locked
         ball_count: 2
         ball_count_type: add
-        shoot_again: 10s
+        shoot_again: 10 s
         ball_locks: bd_droid, bd_deathstar
         start_events: start_starwars_multiball
-        grace_period: 500ms
+        grace_period: 500 ms
 
 #############################################################
 # STATE MACHINE       control of multiballs

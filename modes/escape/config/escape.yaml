@@ -4,7 +4,7 @@
 mode:
     start_events: 
         - ball_starting
-       
+    stop_events: mode_thats_no_moon_started   
     priority: 100
 
 #############################################################
@@ -16,13 +16,13 @@ sequence_shots:
         switch_sequence: 
             - s_ds_loop
             - s_advance_6
-        sequence_timeout: 2s
+        sequence_timeout: 2 s
 
     right_orbit:
         switch_sequence:
             - s_advance_6 
             - s_ds_loop 
-        sequence_timeout: 2s
+        sequence_timeout: 2 s
 
 #############################################################
 # COUNTERS track left orbits for Escape mission
@@ -62,11 +62,11 @@ event_player:
 #############################################################
 
 light_player:
-    logicblock_escape_count_updated{value==1}: 
+    logicblock_escape_count_updated{value == 1}: 
         escape1: on
-    logicblock_escape_count_updated{value==2}: 
+    logicblock_escape_count_updated{value == 2}: 
         escape2: on
-    logicblock_escape_count_updated{value==3}: 
+    logicblock_escape_count_updated{value == 3}: 
         escape3: on
 
     reset_missions:

@@ -1,35 +1,35 @@
 #show_version=6
-- time: +10144ms
+- time: +10144 ms
   lights:
     l_bg_sw4: off
-- time: +837ms
+- time: +837 ms
   lights:
     l_bg_sw4: on
 
-- time: +6851ms
+- time: +6851 ms
   lights:
     l_bg_sw4: off
-- time: +568ms
+- time: +568 ms
   lights:
     l_bg_sw4: on
 
-- time: +6258ms
+- time: +6258 ms
   lights:
     l_bg_sw4: off
-- time: +459ms
+- time: +459 ms
   lights:
     l_bg_sw4: on
 
-- time: +3510ms
+- time: +3510 ms
   lights:
     l_bg_sw4: off
-- time: +666ms
+- time: +666 ms
   lights:
     l_bg_sw4: on
 
-- time: +4066ms
+- time: +4066 ms
   lights:
     l_bg_sw4: off
-- time: +956ms
+- time: +956 ms
   lights:
     l_bg_sw4: on

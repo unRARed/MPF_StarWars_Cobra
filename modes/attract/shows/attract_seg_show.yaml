@@ -15,7 +15,7 @@
     gi_bg: on
     gi_pf: on
   
-- duration: 500ms
+- duration: 500 ms
   segment_displays:
     upperseg:
       flashing: off
@@ -36,7 +36,7 @@
       flashing: off
       text:  "{machine.player2_score:0>2,d}"
 
-- duration: 500ms
+- duration: 500 ms
   segment_displays:
     upperseg:
       flashing: off
@@ -56,7 +56,7 @@
       flashing: all
       text: "CAN PLAY"
 
-- duration: 500ms
+- duration: 500 ms
   segment_displays:
     upperseg:
       flashing: off
@@ -76,7 +76,7 @@
       flashing: all
       text: "   START"
 
-- duration: 500ms
+- duration: 500 ms
   segment_displays:
     upperseg:
       flashing: off
@@ -96,7 +96,7 @@
       flashing: off
       text:  "{machine.score1_value:0>2,d}"
 
-- duration: 500ms
+- duration: 500 ms
   segment_displays:
     upperseg:
       flashing: off
@@ -134,7 +134,7 @@
       show_tokens:
         lights: gi_bg, inserts, gi_pf
 
-- duration: 500ms
+- duration: 500 ms
   segment_displays:
     upperseg:
       flashing: off
@@ -175,7 +175,7 @@
       show_tokens:
         lights: rescuelights
 
-- duration: 500ms
+- duration: 500 ms
   segment_displays:
     upperseg:
       flashing: off
@@ -217,7 +217,7 @@
       show_tokens:
         lights: escapelights, l_spinner
 
-- duration: 500ms
+- duration: 500 ms
   segment_displays:
     upperseg:
       flashing: off
@@ -258,7 +258,7 @@
       show_tokens:
         lights: deliverlights
 
-- duration: 500ms
+- duration: 500 ms
   segment_displays:
     upperseg:
       flashing: off
@@ -290,7 +290,7 @@
       flashing: all
       text: "   START"
 
-- duration: 500ms
+- duration: 500 ms
   segment_displays:
     upperseg:
       flashing: off
@@ -313,7 +313,7 @@
       text: "CAN PLAY"
 
 
-- duration: 500ms
+- duration: 500 ms
   segment_displays:
     upperseg:
       flashing: off
@@ -333,7 +333,7 @@
       flashing: off
       text: "  PINBALL"
 
-- duration: 500ms
+- duration: 500 ms
   segment_displays:
     upperseg:
       flashing: off

@@ -26,57 +26,57 @@ shows:
                 text: ""
 
     P1_altFlash:
-        - duration: .75
+        - duration: 0.75
           segment_displays:
             upperseg:
                 text: (txt)
                 priority: 1000
-        - duration: .75 
+        - duration: 0.75 
           segment_displays:
             upperseg:
                 text: (txt2)
                 priority: 1000
 
     P2_altFlash:
-        - duration: .75
+        - duration: 0.75
           segment_displays:
             lowerseg:
                 text: (txt)
                 priority: 1000
-        - duration: .75 
+        - duration: 0.75 
           segment_displays:
             lowerseg:
                 text: (txt2)
                 priority: 1000
 
     P1_triFlash:
-        - duration: .75
+        - duration: 0.75
           segment_displays:
             upperseg:
                 text: (txt)
                 priority: 1000
-        - duration: .75 
+        - duration: 0.75 
           segment_displays:
             upperseg:
                 text: (txt2)
                 priority: 1000
-        - duration: .75 
+        - duration: 0.75 
           segment_displays:
             upperseg:
                 text: (txt3)
                 priority: 1000
     P2_triFlash:
-        - duration: .75
+        - duration: 0.75
           segment_displays:
             lowerseg:
                 text: (txt)
                 priority: 1000
-        - duration: .75 
+        - duration: 0.75 
           segment_displays:
             lowerseg:
                 text: (txt2)
                 priority: 1000
-        - duration: .75 
+        - duration: 0.75 
           segment_displays:
             lowerseg:
                 text: (txt3)
@@ -96,23 +96,23 @@ shows:
 
  
     show_flash_off:
-    - duration: .25
+    - duration: 0.25
       lights:
         (led): off
-    - duration: .25
+    - duration: 0.25
       lights:
         (led): on
 
     show_flash_twice_off:
-    - duration: .25
+    - duration: 0.25
       lights:
         (led): off
-    - duration: .25
+    - duration: 0.25
       lights:
         (led): on
-    - duration: .25
+    - duration: 0.25
       lights:
         (led): off
-    - duration: .25
+    - duration: 0.25
       lights:
         (led): on

@@ -19,7 +19,7 @@ queue_relay_player:
         wait_for: timer_dt_bank_restore_complete  
 
 #############################################################
-# TIMERS  run through the drop targets every 200ms so they don't all fire at once
+# TIMERS  run through the drop targets every 150 ms so they don't all fire at once
 #############################################################
 
 timers:
@@ -27,7 +27,7 @@ timers:
         start_value: 8          
         end_value: 0                                        
         direction: down                             
-        tick_interval: 150ms                        
+        tick_interval: 150 ms                        
         control_events:
             - action: start 
               event: start_dt_restore

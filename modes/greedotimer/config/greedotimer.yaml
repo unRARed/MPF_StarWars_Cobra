@@ -3,7 +3,7 @@
 
 mode:
     start_events: 
-        - left_inlane_hit{mode.greedotimer.active==False}
+        - left_inlane_hit{mode.greedotimer.active==False and mode.thats_no_moon.active==False}
     stop_events:
         - timer_greedo_timer_complete
     priority: 300
@@ -58,19 +58,19 @@ show_player:
 shows:
     greedo_attract:
 
-    - duration: .2
+    - duration: 0.2
       lights:
           l_shoot_first: off
           l_greedo_1: on
-    - duration: .2
+    - duration: 0.2
       lights:
           l_greedo_1: off
           l_greedo_2: on
-    - duration: .2
+    - duration: 0.2
       lights:
           l_greedo_2: off
           l_greedo_3: on
-    - duration: .2
+    - duration: 0.2
       lights:
           l_greedo_3: off
           l_shoot_first: on

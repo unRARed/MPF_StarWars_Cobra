@@ -3,7 +3,7 @@
 
 high_score:
   _overwrite: True
-  award_slide_display_time: 1s
+  award_slide_display_time: 1 s
   categories: 
     score:
       - CHAMP
@@ -22,9 +22,9 @@ shows:
     - time: 0
       coils:
         c_knocker
-    - time: 200ms
+    - time: 200 ms
       coils:
         c_knocker
-    - time: 400ms
+    - time: 400 ms
       coils:
         c_knocker

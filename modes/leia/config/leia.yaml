@@ -6,6 +6,7 @@ mode:
         - ball_started{device.shot_groups.storm_bank.common_state == "unlit"}
         - storm_bank_unlit_complete
        
+    stop_events: mode_thats_no_moon_started
     priority: 200
 
 #############################################################
@@ -73,11 +74,11 @@ multiballs:
     leia_insta_mb:
         ball_count: 1
         ball_count_type: add
-        shoot_again: 10s
+        shoot_again: 10 s
         start_events: leia_lit_complete{device.multiballs.droid_mball.balls_added_live == 0 and device.multiballs.deathstar_mball.balls_added_live == 0 and device.multiballs.starwars_mball.balls_added_live == 0}            #### don't start during main multiballs
 
 #############################################################
-# SHOW PLAYER:  set lights on events
+# SHOW PLAYER:  play shows on events
 #############################################################
 
 show_player:
@@ -94,9 +95,9 @@ show_player:
 
 shows:
       leia_ball_save:
-        - duration: .25
+        - duration: 0.25
           lights:
               l_shootagain: on
-        - duration: .25
+        - duration: 0.25
           lights:
               l_shootagain: off
