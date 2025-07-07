@@ -111,11 +111,6 @@ event_player:
     spinner_left_spinner_hit{mode.spinnertimer.active==False and not device.counters.super_spins.completed and hits %2 != 0}: 
         score_hund
 
-    droid_lock_enabled{device.state_machines.tnm.state == "all_complete"}:
-        start_tnm
-    deathstar_lock_enabled{device.state_machines.tnm.state == "all_complete"}:
-        start_tnm
-
 
 
 #############################################################
@@ -547,51 +542,51 @@ state_machines:
         transitions:
             - source: start
               target: ds_complete
-              events: multiball_deathstar_mball_started
+              events: multiball_deathstar_mball_ended
 
             - source: start
               target: droid_complete
-              events: multiball_droid_mball_started
+              events: multiball_droid_mball_ended
 
             - source: start
               target: sw_complete
-              events: multiball_starwars_mball_started
+              events: multiball_starwars_mball_ended
 
             - source: ds_complete
               target: ds_droid_complete
-              events: multiball_droid_mball_started
+              events: multiball_droid_mball_ended
             
             - source: ds_complete
               target: ds_sw_complete
-              events: multiball_starwars_mball_started
+              events: multiball_starwars_mball_ended
             
             - source: droid_complete
               target: ds_droid_complete
-              events: multiball_deathstar_mball_started
+              events: multiball_deathstar_mball_ended
 
             - source: droid_complete
               target: droid_sw_complete
-              events: multiball_starwars_mball_started
+              events: multiball_starwars_mball_ended
 
             - source: sw_complete
               target: ds_sw_complete
-              events: multiball_deathstar_mball_started
+              events: multiball_deathstar_mball_ended
             
             - source: sw_complete
               target: droid_sw_complete
-              events: multiball_droid_mball_started
+              events: multiball_droid_mball_ended
             
             - source: ds_droid_complete
               target: all_complete
-              events: multiball_starwars_mball_started
+              events: multiball_starwars_mball_ended
             
             - source: ds_sw_complete
               target: all_complete
-              events: multiball_droid_mball_started
+              events: multiball_droid_mball_ended
             
             - source: droid_sw_complete
               target: all_complete
-              events: multiball_deathstar_mball_started
+              events: multiball_deathstar_mball_ended
 
             - source: all_complete
               target: lock_enabled

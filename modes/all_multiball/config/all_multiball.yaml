@@ -141,15 +141,15 @@ state_machines:
 
             - source: deathstar_mb_enabled
               target: game_over_man
-              events: start_tnm
+              events: tnm_qualified
 
             - source: droid_mb_enabled
               target: game_over_man
-              events: start_tnm
+              events: tnm_qualified
 
             - source: start
               target: game_over_man
-              events: start_tnm
+              events: tnm_qualified
 
             - source: start
               target: droid_lock_ready
