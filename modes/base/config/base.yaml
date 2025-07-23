@@ -107,9 +107,9 @@ event_player:
     spinner_left_spinner_hit{mode.spinnertimer.active==False and device.counters.super_spins.completed and hits %2 != 0}: 
         score_thou 
     spinner_left_spinner_hit{mode.spinnertimer.active==True and not device.counters.super_spins.completed and hits %2 != 0}: 
-        score_thou
-    spinner_left_spinner_hit{mode.spinnertimer.active==False and not device.counters.super_spins.completed and hits %2 != 0}: 
         score_hund
+    spinner_left_spinner_hit{mode.spinnertimer.active==False and not device.counters.super_spins.completed and hits %2 != 0}: 
+        score_ten
 
 
 

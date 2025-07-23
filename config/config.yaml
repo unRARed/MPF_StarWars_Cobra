@@ -21,7 +21,7 @@ hardware:
 
 
 opp:
-    ports: COM4, COM6, COM7 # these are the COM ports for the Cobrapin board
+    ports: COM3, COM4, COM5 # these are the COM ports for the Cobrapin board
     poll_hz: 100
     # debug: True
 
