@@ -17,3 +17,7 @@ show_player:
       speed: 10
       loops: -1
       key: attractlightshow
+  s_left_flipper_active:
+    attractsegshow: step_back
+  s_right_flipper_active:
+    attractsegshow: advance

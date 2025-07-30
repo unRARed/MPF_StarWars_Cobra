@@ -13,13 +13,13 @@ variable_player:
     reset_missions:             #### track how many times main multiballs started
         mission_count: 1        #### currently controls flipper rotate of top lanes
     spinner_left_spinner_hit{mode.spinnertimer.active==False and not device.counters.super_spins.completed and hits %2 == 0}:           ####direct spinner scoring on even hits, no chimes
-        score: 100 * game.balls_in_play if game.balls_in_play>0 else 100
+        score: 10 * game.balls_in_play if game.balls_in_play>0 else 100
     spinner_left_spinner_hit{mode.spinnertimer.active==True and device.counters.super_spins.completed and hits %2 == 0}: 
         score: 2000 * game.balls_in_play if game.balls_in_play>0 else 2000
     spinner_left_spinner_hit{mode.spinnertimer.active==False and device.counters.super_spins.completed and hits %2 == 0}: 
         score: 1000 * game.balls_in_play if game.balls_in_play>0 else 1000
     spinner_left_spinner_hit{mode.spinnertimer.active==True and not device.counters.super_spins.completed and hits %2 == 0}: 
-        score: 1000 * game.balls_in_play if game.balls_in_play>0 else 1000
+        score: 100 * game.balls_in_play if game.balls_in_play>0 else 1000
 
     tilt:
         extra_balls:
@@ -102,8 +102,8 @@ event_player:
     leias_hit:
         score_hund
 
-    spinner_left_spinner_hit{mode.spinnertimer.active==True and device.counters.super_spins.completed and hits %2 != 0}: 
-        score_2thou        ##queue scoring on spinner hits.. chimes
+    spinner_left_spinner_hit{mode.spinnertimer.active==True and device.counters.super_spins.completed and hits %2 != 0}:          ##queue scoring on spinner hits.. chimes
+        score_2thou 
     spinner_left_spinner_hit{mode.spinnertimer.active==False and device.counters.super_spins.completed and hits %2 != 0}: 
         score_thou 
     spinner_left_spinner_hit{mode.spinnertimer.active==True and not device.counters.super_spins.completed and hits %2 != 0}: 
