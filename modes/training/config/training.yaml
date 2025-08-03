@@ -159,3 +159,8 @@ show_player:
             speed: 2
             show_tokens: 
                 led: bg_luke, l_bg_obiwan
+        flash:
+            loops: 2
+            speed: 2
+            show_tokens: 
+                led: l_train

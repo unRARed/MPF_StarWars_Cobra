@@ -71,3 +71,8 @@ show_player:
             speed: 2
             show_tokens: 
                 led: l_bg_r2d2, l_bg_c3p0
+        flash:
+            loops: 2
+            speed: 2
+            show_tokens: 
+                led: l_deliver

@@ -13,13 +13,13 @@ variable_player:
     reset_missions:             #### track how many times main multiballs started
         mission_count: 1        #### currently controls flipper rotate of top lanes
     spinner_left_spinner_hit{mode.spinnertimer.active==False and not device.counters.super_spins.completed and hits %2 == 0}:           ####direct spinner scoring on even hits, no chimes
-        score: 10 * game.balls_in_play if game.balls_in_play>0 else 100
+        score: 100 * game.balls_in_play if game.balls_in_play>0 else 100
     spinner_left_spinner_hit{mode.spinnertimer.active==True and device.counters.super_spins.completed and hits %2 == 0}: 
         score: 2000 * game.balls_in_play if game.balls_in_play>0 else 2000
     spinner_left_spinner_hit{mode.spinnertimer.active==False and device.counters.super_spins.completed and hits %2 == 0}: 
         score: 1000 * game.balls_in_play if game.balls_in_play>0 else 1000
     spinner_left_spinner_hit{mode.spinnertimer.active==True and not device.counters.super_spins.completed and hits %2 == 0}: 
-        score: 100 * game.balls_in_play if game.balls_in_play>0 else 1000
+        score: 1000 * game.balls_in_play if game.balls_in_play>0 else 1000
 
     tilt:
         extra_balls:
@@ -84,32 +84,33 @@ event_player:
     left_sling_hit:
         score_ten 
     left_inlane_lit_hit:
-        score_2hund 
+        score_5hund 
     right_inlane_lit_hit:
-        score_2hund
+        score_5hund
     left_inlane_unlit_hit:
-        score_hund 
+        score_2hund 
     right_inlane_unlit_hit:
-        score_hund
+        score_2hund
     left_outlane_hit:
         score_5hund
     right_outlane_hit: 
         score_5hund
     droid_lock_hit:
-        score_hund
+        score_5hund
     extra_ball_hit:
+        score_thou
         close_bash
     leias_hit:
-        score_hund
+        score_5hund
 
     spinner_left_spinner_hit{mode.spinnertimer.active==True and device.counters.super_spins.completed and hits %2 != 0}:          ##queue scoring on spinner hits.. chimes
         score_2thou 
     spinner_left_spinner_hit{mode.spinnertimer.active==False and device.counters.super_spins.completed and hits %2 != 0}: 
         score_thou 
     spinner_left_spinner_hit{mode.spinnertimer.active==True and not device.counters.super_spins.completed and hits %2 != 0}: 
-        score_hund
+        score_thou
     spinner_left_spinner_hit{mode.spinnertimer.active==False and not device.counters.super_spins.completed and hits %2 != 0}: 
-        score_ten
+        score_hund
 
 
 
