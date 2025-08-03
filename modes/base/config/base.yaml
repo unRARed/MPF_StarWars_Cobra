@@ -98,8 +98,8 @@ event_player:
     droid_lock_hit:
         score_5hund
     extra_ball_hit:
-        score_thou
-        close_bash
+        - score_thou
+        - close_bash
     leias_hit:
         score_5hund
 
