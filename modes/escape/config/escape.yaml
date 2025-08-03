@@ -80,8 +80,9 @@ show_player:
             speed: 2
             show_tokens: 
                 led: l_bg_han, l_bg_chewie
+    left_orbit_hit{device.achievements.escape.state != "completed"}:
         flash:
-            loops: 2
-            speed: 2
+            loops: 1
+            speed: 6
             show_tokens: 
                 led: l_escape

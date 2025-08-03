@@ -92,7 +92,7 @@ switches:
         tags: skill_cancel
     s_droid_lock:
         number: 1-0-30
-        ignore_window_ms: 100 ms
+        ignore_window_ms: 200 ms
         tags: skill_cancel
     s_dingwalls:
         number: 1-0-31
