@@ -65,13 +65,12 @@ event_player:
 
 
 show_player:
-    plans_lit_hit:
+    plans_lit_hit{device.achievements.rescue.state != "completed"}:
         show_flash_twice_off: 
             loops: 0
             speed: 2
             show_tokens: 
                 led: l_bg_r2d2, l_bg_c3p0
-    plans_lit_hit{device.achievements.rescue.state != "completed"}:
         flash:
             loops: 1
             speed: 6

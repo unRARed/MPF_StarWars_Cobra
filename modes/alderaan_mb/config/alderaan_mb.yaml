@@ -23,7 +23,7 @@ multiballs:
 #############################################################
 
 show_player:
-    multiball_alderaan_mball_started:
+    multiball_alderaan_mball_started:       #multiball ball save
         flash:
             key: alderaan
             speed: 4
@@ -35,7 +35,7 @@ show_player:
             key: alderaan
             action: stop
 
-    mode_alderaan_mb_started:
+    mode_alderaan_mb_started:           #flash all shots
         flash:
             key: alderaanflash
             speed: 4
