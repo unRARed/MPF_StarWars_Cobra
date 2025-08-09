@@ -13,6 +13,7 @@ config:
     - servos.yaml
     - shows.yaml
     - auditor.yaml
+    - shots_universal.yaml
 
 hardware:
     platform: opp
@@ -21,7 +22,7 @@ hardware:
 
 
 opp:
-    ports: COM3, COM4, COM5 # these are the COM ports for the Cobrapin board
+    ports: COM3, COM4, COM5 # these are the COM ports for the Cobrapin boards
     poll_hz: 100
     # debug: True
 

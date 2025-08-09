@@ -21,11 +21,11 @@ coils:
         disable_events: shutdown
     c_pop_1:
         number: 1-0-5
-        default_pulse_ms: 8
+        default_pulse_ms: 10
         disable_events: shutdown
     c_pop_2:
         number: 1-0-6
-        default_pulse_ms: 8
+        default_pulse_ms: 10
         disable_events: shutdown
     c_left_sling:
         number: 1-0-7

@@ -139,7 +139,7 @@ shots:
     right_outlane:
         switch: s_r_outlane
         advance_events: 
-            - mode_skill_shot_stopped{current_player.ball==3 and current_player.mission_count==0 and device.state_machines.multiballs.state=="start" and current_player.extra_ball_pity_extra_ball_awarded==0}    #pity extra ball on ball 3 possible if have not qualified a lock
+            - mode_skill_shot_stopped{current_player.ball==3 and current_player.mission_count==0 and device.state_machines.multiballs.state=="start" and current_player.extra_ball_pity_extra_ball_num_awarded==0}    #pity extra ball on ball 3 possible if have not qualified a lock
             - left_outlane_hit{game.balls_in_play==1}
         profile: p_noadvance
         show_tokens:
