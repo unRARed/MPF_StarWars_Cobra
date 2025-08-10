@@ -13,7 +13,7 @@ config:
     - servos.yaml
     - shows.yaml
     - auditor.yaml
-    - shots_universal.yaml
+
 
 hardware:
     platform: opp
@@ -98,6 +98,7 @@ named_colors:
     color_tilt_gi: [139,0,0]         # dark red
     color_bash_flash: [255,0,0]     # red
     color_greedo_shot: [34,139,34]    #ForestGreen
+    color_jackpot_flash: [255,0,0]     # red
 
 playfields:
     playfield:
@@ -222,7 +223,7 @@ diverters:
         type: hold
         enable_events: ball_starting
         activate_events: 
-            - right_loop_hit{device.achievements.deliver.state == "completed" and device.servos.servo_ds.position == 0.44}
+            - right_loop_trigger_hit{device.achievements.deliver.state == "completed" and device.servos.servo_ds.position == 0.44}
             - s_shooter_inactive{device.servos.servo_ds.position == 0.44}
         activation_time: 2 sec
         deactivate_events: open_ds

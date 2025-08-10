@@ -165,7 +165,7 @@ shots:
         restart_events: ball_ending
 
 
-    right_loop:
+    right_loop_trigger:
         switch: s_advance_6
 
     pop_1:
@@ -188,13 +188,21 @@ shots:
 
 
 #############################################################
-# EXTRA BALLS              
+# SEQUENCE SHOTS  LOOPS!!!! 
 #############################################################
 
-extra_balls:
-    pity_extra_ball:                    #pity extra ball on ball 3
-        award_events: outlanes_lit_hit
-        group: pity
+sequence_shots:    
+    left_orbit:
+        switch_sequence: 
+            - s_ds_loop
+            - s_advance_6
+        sequence_timeout: 2 s
+
+    right_orbit:
+        switch_sequence:
+            - s_advance_6 
+            - s_ds_loop 
+        sequence_timeout: 2 s
 
 
 #
@@ -266,6 +274,18 @@ shot_profiles:
             - name: unlit
               show: "off"
     
+
+
+#############################################################
+# EXTRA BALLS              
+#############################################################
+
+extra_balls:
+    pity_extra_ball:                    #pity extra ball on ball 3
+        award_events: outlanes_lit_hit
+        group: pity
+
+
 
 #
 #######################################################################
@@ -609,8 +629,8 @@ show_player:
                 txt2: "SPINNER "
                 txt3: "  ACTIVE "
             priority: 1000
-            speed: 1
-            loops: 5
+            speed: 2
+            loops: 10
 
     logicblock_super_spins_complete{current_player.number==2}:
         P1_triFlash:
@@ -619,8 +639,8 @@ show_player:
                 txt2: "SPINNER "
                 txt3: " ACTIVE "
             priority: 1000
-            speed: 1
-            loops: 5
+            speed: 2
+            loops: 10
 
     logicblock_super_droid_complete{current_player.number==1}:
         P2_triFlash:
@@ -629,8 +649,8 @@ show_player:
                 txt2: "  DROID "
                 txt3: " ACTIVE "
             priority: 1000
-            speed: 1
-            loops: 5
+            speed: 2
+            loops: 10
 
     logicblock_super_droid_complete{current_player.number==2}: 
         P1_triFlash:
@@ -639,24 +659,24 @@ show_player:
                 txt2: "  DROID "
                 txt3: " ACTIVE "
             priority: 1000
-            speed: 1
-            loops: 5
+            speed: 2
+            loops: 10
 
     jackpot{current_player.number==1}:
         P2_scoreFlash:
             show_tokens:
                 txt: "JACKPOT "
             priority: 1000
-            speed: 1
-            loops: 5
+            speed: 2
+            loops: 10
 
     jackpot{current_player.number==2}:
         P1_scoreFlash:
             show_tokens:
                 txt: "JACKPOT "
             priority: 1000
-            speed: 1
-            loops: 5
+            speed: 2
+            loops: 10
 
     super_jackpot{current_player.number==1}:
         P2_altFlash:
@@ -664,8 +684,8 @@ show_player:
                 txt: " SUPER  "
                 txt2: " JACKPOT"
             priority: 1000
-            speed: 1
-            loops: 5
+            speed: 2
+            loops: 10
 
     super_jackpot{current_player.number==2}:
         P1_altFlash:
@@ -673,38 +693,38 @@ show_player:
                 txt: " SUPER  "
                 txt2: " JACKPOT"
             priority: 1000
-            speed: 1
-            loops: 5
+            speed: 2
+            loops: 10
 
     extra_ball_awarded:
         P1_scoreFlash:
             show_tokens:
                 txt: " EXTRA  "
             priority: 1000
-            speed: 1
-            loops: 5
+            speed: 2
+            loops: 10
 
         P2_scoreFlash:
             show_tokens:
                 txt: "  BALL  "
             priority: 1000
-            speed: 1
-            loops: 5
+            speed: 2
+            loops: 10
   
     multiball_greedo_insta_mb_started:
         P1_scoreFlash:
             show_tokens:
                 txt: "SHOOT1ST"
             priority: 1000
-            speed: 1
-            loops: 5
+            speed: 2
+            loops: 12
     
         P2_scoreFlash:
             show_tokens:
                 txt: "MULTIBAL"
             priority: 1000
-            speed: 1
-            loops: 5
+            speed: 2
+            loops: 12
 
         flash:           #flashes greedo lights beginning of multiball indicating what started 
             key: greedomb
@@ -713,10 +733,22 @@ show_player:
             speed: 5
             priority: 1000
             loops: 10
+        
+        flash_color:        #flashes jackpot shots for duration of mb
+            key: greedombjp
+            show_tokens:
+                led: l_advance_6, l_shoot_first
+                color: color_jackpot_flash
+            speed: 5
+            priority: 1500
+            loops: -1
     
     multiball_greedo_insta_mb_ended:
         flash:
             key: greedomb
+            action: stop
+        flash_color:
+            key: greedombjp
             action: stop
 
     multiball_leia_insta_mb_started:
@@ -724,15 +756,15 @@ show_player:
             show_tokens:
                 txt: "  LEIA  "
             priority: 1000
-            speed: 1
-            loops: 6
+            speed: 2
+            loops: 12
 
         P2_scoreFlash:
             show_tokens:
                 txt: "MULTIBAL"
             priority: 1000
-            speed: 1
-            loops: 6
+            speed: 2
+            loops: 12
         
         flash:          #flashes rescue lights beginning of multiball indicating what started
             key: leiamb
@@ -741,10 +773,22 @@ show_player:
             speed: 5
             priority: 1000
             loops: 10
+        
+        flash_color:        #flashes jackpot shots for duration of mb
+            key: leiambjp
+            show_tokens:
+                led: l_spinner
+                color: color_jackpot_flash
+            speed: 5
+            priority: 1500
+            loops: -1
     
     multiball_leia_insta_mb_ended:
         flash:
             key: leiamb
+            action: stop
+        flash_color:
+            key: leiambjp
             action: stop
     
     multiball_rescue_insta_mb_started:
@@ -752,15 +796,15 @@ show_player:
             show_tokens:
                 txt: " RESCUE "
             priority: 1000
-            speed: 1
-            loops: 6
+            speed: 2
+            loops: 12
 
         P2_scoreFlash:
             show_tokens:
                 txt: "MULTIBAL"
             priority: 1000
-            speed: 1
-            loops: 6
+            speed: 2
+            loops: 12
 
         flash:          #flashes rescue lights beginning of multiball indicating what started
             key: rescuemb
@@ -769,10 +813,22 @@ show_player:
             speed: 5
             priority: 1000
             loops: 10
+        
+        flash_color:        #flashes jackpot shots for duration of mb
+            key: rescuembjp
+            show_tokens:
+                led: l_spinner
+                color: color_jackpot_flash
+            speed: 5
+            priority: 1500
+            loops: -1
     
     multiball_rescue_insta_mb_ended:
         flash:
             key: rescuemb
+            action: stop
+        flash_color:
+            key: rescuembjp
             action: stop
    
     multiball_droid_mball_started:
@@ -780,15 +836,15 @@ show_player:
             show_tokens:
                 txt: " DROID  "
             priority: 1000
-            speed: 1
-            loops: 6
+            speed: 2
+            loops: 12
     
         P2_scoreFlash:
             show_tokens:
                 txt: "MULTIBAL"
             priority: 1000
-            speed: 1
-            loops: 6
+            speed: 2
+            loops: 12
         
         flash:          #flashes droid lights beginning of multiball indicating what started
             key: droidmb
@@ -797,21 +853,38 @@ show_player:
             speed: 5
             priority: 1000
             loops: 10
+        
+        flash_color:        #flashes jackpot shots for duration of mb
+            key: droidmbjp
+            show_tokens:
+                led: l_advance_6
+                color: color_jackpot_flash
+            speed: 5
+            priority: 1500
+            loops: -1
+    
+    multiball_droid_mball_ended:
+        flash:
+            key: droidmb
+            action: stop
+        flash_color:
+            key: droidmbjp
+            action: stop
 
     multiball_deathstar_mball_started:
         P1_scoreFlash:
             show_tokens:
                 txt: "DEATHSTR"
             priority: 1000
-            speed: 1
-            loops: 6
+            speed: 2
+            loops: 12
 
         P2_scoreFlash:
             show_tokens:
                 txt: "MULTIBAL"
             priority: 1000
-            speed: 1
-            loops: 6
+            speed: 2
+            loops: 12
         
         flash:          #flashes deathstar lights beginning of multiball indicating what started
             key: dsmb
@@ -820,21 +893,38 @@ show_player:
             speed: 5
             priority: 2000
             loops: 10
+        
+        flash_color:        #flashes jackpot shots for duration of mb
+            key: dsmbjp
+            show_tokens:
+                led: l_spinner
+                color: color_jackpot_flash
+            speed: 5
+            priority: 1500
+            loops: -1
+
+    multiball_deathstar_mball_ended:
+        flash:
+            key: dsmb
+            action: stop
+        flash_color:
+            key: dsmbjp
+            action: stop
 
     multiball_starwars_mball_started:
         P1_scoreFlash:
             show_tokens:
                 txt: "STARWARS"
             priority: 1000
-            speed: 1
-            loops: 6
+            speed: 2
+            loops: 12
 
         P2_scoreFlash:
             show_tokens:
                 txt: "MULTIBAL"
             priority: 1000
-            speed: 1
-            loops: 6
+            speed: 2
+            loops: 12
 
         flash:          #flashes deathstar and droid lights beginning of multiball indicating what started
             key: swmb
@@ -843,6 +933,23 @@ show_player:
             speed: 5
             priority: 2000
             loops: 10
+        
+        flash_color:        #flashes jackpot shots for duration of mb
+            key: swmbjp
+            show_tokens:
+                led: l_spinner, l_advance_6
+                color: color_jackpot_flash
+            speed: 5
+            priority: 1500
+            loops: -1
+
+    multiball_starwars_mball_ended:
+        flash:
+            key: swmb
+            action: stop
+        flash_color:
+            key: swmbjp
+            action: stop
 
     multiball_alderaan_mball_started{current_player.number==1}:
         P2_altFlash:
@@ -866,5 +973,6 @@ show_player:
 
     multiball_alderaan_mball_ended:
         alderaan: stop
+
   
 
