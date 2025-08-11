@@ -14,7 +14,7 @@ multiballs:
     tnm_mball:
         ball_count: 4
         ball_count_type: total
-        shoot_again: 10 s
+        shoot_again: 30 s
         grace_period: 500 ms
         start_events: let_the_games_begin
 

@@ -11,7 +11,7 @@ timers:
     tnm_light_show:
         start_value: 0
         end_value: 100
-        tick_interval: "0.100"
+        tick_interval: 100 ms
         start_running: True
         restart_on_complete: True
 

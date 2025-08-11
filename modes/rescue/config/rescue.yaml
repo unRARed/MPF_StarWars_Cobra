@@ -49,15 +49,15 @@ shot_groups:
 
 event_player:
     drop_1_lit_hit:
-        - score_2hund
+        - score_5hund
     drop_2_lit_hit:
-        - score_2hund
+        - score_5hund
     drop_3_lit_hit:
-        - score_2hund
+        - score_5hund
     drop_4_lit_hit:
-        - score_2hund
+        - score_5hund
     drop_5_lit_hit:
-        - score_2hund
+        - score_5hund
     drop_1_unlit_hit:
         - score_hund
     drop_2_unlit_hit:

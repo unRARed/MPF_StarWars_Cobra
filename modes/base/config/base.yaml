@@ -60,10 +60,10 @@ score_queue_player:
     score_2thou{mode.alderaan_mb.active}:
         score: 1000
     jackpot:
-        score: 5000 * game.balls_in_play if game.balls_in_play>0 else 5000
-    super_jackpot:
         score: 10000 * game.balls_in_play if game.balls_in_play>0 else 10000
-    score_skill_shot_10k:
+    super_jackpot:
+        score: 20000 * game.balls_in_play if game.balls_in_play>0 else 20000
+    score_skill_shot:
         score: 10000
 
 #############################################################

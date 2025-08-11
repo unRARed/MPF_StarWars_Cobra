@@ -98,7 +98,7 @@ named_colors:
     color_tilt_gi: [139,0,0]         # dark red
     color_bash_flash: [255,0,0]     # red
     color_greedo_shot: [34,139,34]    #ForestGreen
-    color_jackpot_flash: [255,0,0]     # red
+    color_jackpot_flash: [255,100,100]     # brightish red
 
 playfields:
     playfield:
