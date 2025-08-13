@@ -69,8 +69,8 @@ event_player:
     drop_5_unlit_hit:
         - score_hund
 
-    drop_target_bank_dt_bank_rescue_down{device.multiballs.leia_insta_mb.balls_added_live > 0}:      #super jackpot during LEIA MB
-        - super_jackpot
+    # drop_target_bank_dt_bank_rescue_down{device.multiballs.leia_insta_mb.balls_added_live > 0}:      #super jackpot during LEIA MB
+    #     - super_jackpot
 
 #############################################################
 # STATE MACHINE   for sequential hit of targets

@@ -219,7 +219,7 @@ lights:
         previous: l_greedo_3
         default_on_color: color_pf_gi
         fade_ms: 175
-        tags: gi_pf, alderaanlights, droidlights
+        tags: gi_pf, alderaanlights, droidlights, droidmb1, droidmb2, droidmb3, droidmb5
     l_rebal_pop:
         type: grbw
         previous: l_droid_pop
@@ -243,19 +243,19 @@ lights:
         previous: l_pf_gi10
         default_on_color: color_pf_inserts
         fade_ms: 175
-        tags: inserts, alderaanlights, droidlights
+        tags: inserts, alderaanlights, droidlights, droidmb1, droidmb2, droidmb4
     l_advance_5:
         type: grbw
         previous: l_droid_lock
         default_on_color: color_pf_inserts
         fade_ms: 175
-        tags: inserts, advancelights, alderaanlights
+        tags: inserts, advancelights, alderaanlights, droidmb1, droidmb2, droidmb3
     l_advance_6:
         type: grbw
         previous: l_advance_5
         default_on_color: color_pf_inserts
         fade_ms: 175
-        tags: inserts, advancelights, alderaanlights
+        tags: inserts, advancelights, alderaanlights, droidmb1
     l_train_6:
         type: grbw
         previous: l_advance_6
@@ -275,7 +275,7 @@ lights:
         default_on_color: color_pf_inserts
         fade_ms: 175
         color_correction_profile: ccp_dimmerinserts
-        tags: inserts, advancelights, alderaanlights
+        tags: inserts, advancelights, alderaanlights, droidmb1, droidmb2, droidmb3
     l_train_4:
         type: grbw
         previous: l_advance_4

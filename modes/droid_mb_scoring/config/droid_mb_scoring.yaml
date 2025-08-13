@@ -1,0 +1,132 @@
+#config_version=6
+# STAR WARS
+
+mode:
+  start_events: multiball_droid_mball_started
+  priority: 2000
+
+#############################################################
+# VARIABLE PLAYER:
+#############################################################
+
+variable_player:
+  mode_droid_mb_scoring_started:
+    droid_jackpots:
+      action: set
+      int: 0
+  droid_super_jackpot:
+    droid_jackpots: 1
+
+#############################################################
+# SHOTS:       
+#############################################################
+
+shots:
+  droid_mb_droid_lock:
+    start_enabled: False
+    switch: s_droid_lock
+    show_tokens:
+      led: l_droid_lock
+    profile: p_droid_mb_block
+  droid_mb_w:
+    start_enabled: False
+    switch: s_advance_4
+    show_tokens:
+      led: l_advance_4
+    profile: p_droid_mb_block
+  droid_mb_a:
+    start_enabled: False
+    switch: s_advance_5
+    show_tokens:
+      led: l_advance_5
+    profile: p_droid_mb_block
+  droid_mb_n:
+    start_enabled: False
+    switch: s_advance_6
+    show_tokens:
+      led: l_advance_6
+    profile: p_droid_mb_block
+  droid_mb_pop:
+    start_enabled: False
+    switch: s_pop_2
+    show_tokens:
+      led: l_droid_pop
+    profile: p_droid_mb_block
+
+#############################################################
+# SHOT GROUPSS:       
+#############################################################
+
+shot_groups:
+  droid_mb_1:
+    shots: droid_mb_w, droid_mb_a, droid_mb_n, droid_mb_pop
+    restart_events: player_droid_jackpots{value==0}
+    disable_events: logicblock_droidmb_count_complete
+  droid_mb_2:
+    shots: droid_mb_w, droid_mb_a, droid_mb_pop
+    restart_events: player_droid_jackpots{value==1}
+    reset_events: droid_mb_2_unlit_complete
+    disable_events: logicblock_droidmb_count_complete
+  droid_mb_3:
+    shots: droid_mb_w, droid_mb_pop
+    restart_events: player_droid_jackpots{value==2}
+    reset_events: droid_mb_3_unlit_complete
+    disable_events: logicblock_droidmb_count_complete
+  droid_mb_4:
+    shots: droid_mb_pop
+    restart_events: player_droid_jackpots{value > 2}
+    reset_events: droid_mb_4_unlit_complete
+    disable_events: logicblock_droidmb_count_complete
+  droid_mb_jackpot:
+    shots: droid_mb_droid_lock
+    restart_events: logicblock_droidmb_count_complete
+    disable_events: droid_super_jackpot
+
+
+#############################################################
+# SHOT PROFILES         profile to block lower mode events
+#############################################################
+
+shot_profiles:
+  p_droid_mb_block:
+    block: True
+    states:
+      - name: flash
+        show: "flash_color"
+        show_tokens:
+          color: color_jackpot_flash
+        speed: 5
+      - name: unlit
+        show: "off"
+
+#############################################################
+# COUNTERS count jackpot hits before superjack
+#############################################################  
+
+counters:
+  droidmb_count:
+    count_events: droid_mb_1_hit, droid_mb_2_hit, droid_mb_3_hit, droid_mb_4_hit
+    starting_count: 0
+    count_complete_value: 3 + player.droid_jackpots
+    direction: up
+    restart_events: droid_super_jackpot
+    persist_state: False
+    disable_on_complete: True
+    reset_on_complete: False
+
+#############################################################
+# EVENT PLAYER:
+#############################################################
+
+event_player:
+  droid_mb_1_flash_hit:
+    - score_2thou
+  droid_mb_2_flash_hit:
+    - score_2thou
+  droid_mb_3_flash_hit:
+    - score_2thou
+  droid_mb_4_flash_hit:
+    - score_2thou
+  droid_mb_jackpot_flash_hit:
+    - super_jackpot
+    - droid_super_jackpot

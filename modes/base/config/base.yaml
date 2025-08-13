@@ -112,6 +112,13 @@ event_player:
     spinner_left_spinner_hit{mode.spinnertimer.active==False and not device.counters.super_spins.completed}: # and hits %2 != 0}: 
         score_hund
 
+    training_2_hit{device.multiballs.starwars_mball.balls_added_live > 0}: jackpot    #jackpot during starwars multiball
+    training_4_hit{device.multiballs.starwars_mball.balls_added_live > 0}: jackpot    #jackpot during starwars multiball
+
+    training_1_hit{device.multiballs.deathstar_mball.balls_added_live > 0}: jackpot    #jackpot during deathstar multiball
+    training_3_hit{device.multiballs.deathstar_mball.balls_added_live > 0}: jackpot    #jackpot during deathstar multiball
+
+    pop_2_hit{device.multiballs.droid_mball.balls_added_live > 0}: jackpot    #jackpot during droid multiball
 
 
 #############################################################
@@ -737,7 +744,7 @@ show_player:
         flash_color:        #flashes jackpot shots for duration of mb
             key: greedombjp
             show_tokens:
-                led: l_advance_6, l_shoot_first
+                led: l_shoot_first
                 color: color_jackpot_flash
             speed: 5
             priority: 1500
@@ -766,7 +773,7 @@ show_player:
             speed: 2
             loops: 12
         
-        flash:          #flashes rescue lights beginning of multiball indicating what started
+        flash:          #flashes leia lights beginning of multiball indicating what started
             key: leiamb
             show_tokens:
                 leds: leialights
@@ -777,7 +784,7 @@ show_player:
         flash_color:        #flashes jackpot shots for duration of mb
             key: leiambjp
             show_tokens:
-                led: l_spinner
+                led: leialights
                 color: color_jackpot_flash
             speed: 5
             priority: 1500
@@ -817,7 +824,7 @@ show_player:
         flash_color:        #flashes jackpot shots for duration of mb
             key: rescuembjp
             show_tokens:
-                led: l_spinner
+                led: leialights
                 color: color_jackpot_flash
             speed: 5
             priority: 1500
@@ -857,7 +864,7 @@ show_player:
         flash_color:        #flashes jackpot shots for duration of mb
             key: droidmbjp
             show_tokens:
-                led: l_advance_6
+                led: l_droid_pop
                 color: color_jackpot_flash
             speed: 5
             priority: 1500
@@ -897,7 +904,7 @@ show_player:
         flash_color:        #flashes jackpot shots for duration of mb
             key: dsmbjp
             show_tokens:
-                led: l_spinner
+                led: l_advance_1, l_advance_3
                 color: color_jackpot_flash
             speed: 5
             priority: 1500
@@ -937,7 +944,7 @@ show_player:
         flash_color:        #flashes jackpot shots for duration of mb
             key: swmbjp
             show_tokens:
-                led: l_spinner, l_advance_6
+                led: l_advance_2, l_advance_4
                 color: color_jackpot_flash
             speed: 5
             priority: 1500

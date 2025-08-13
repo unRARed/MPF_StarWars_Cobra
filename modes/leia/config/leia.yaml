@@ -63,8 +63,8 @@ event_player:
         - score_2hund
     leia_lit_hit:
         - score_hund
-    leia_lit_complete{device.multiballs.rescue_insta_mb.balls_added_live > 0}:      #super jackpot during Rescue MB
-        - super_jackpot
+    leia_hit{device.multiballs.rescue_insta_mb.balls_added_live > 0 or device.multiballs.leia_insta_mb.balls_added_live > 0}:      #jackpot during Rescue and Leia MB
+        - jackpot
 
 #############################################################
 # MULTIBALL the whole point of this mode

@@ -35,12 +35,12 @@ event_player:
         - score_thou
     right_orbit_hit{device.multiballs.greedo_insta_mb.balls_added_live == 0 and device.multiballs.droid_mball.balls_added_live == 0 and device.multiballs.starwars_mball.balls_added_live == 0}:
         - score_thou 
-    left_orbit_hit{device.multiballs.leia_insta_mb.balls_added_live > 0 or device.multiballs.rescue_insta_mb.balls_added_live > 0 or device.multiballs.deathstar_mball.balls_added_live > 0 or device.multiballs.starwars_mball.balls_added_live > 0}:      #jackpot during LEIA, Rescue, deathstar or starwars MB
-        - jackpot
-    right_orbit_hit{device.multiballs.greedo_insta_mb.balls_added_live > 0 or device.multiballs.droid_mball.balls_added_live > 0 or device.multiballs.starwars_mball.balls_added_live > 0}:        #jackpot during droid, starwars or greedo MB
-        - jackpot
-    logicblock_escape_count_complete{device.multiballs.deathstar_mball.balls_added_live > 0}:       #superjackpot during deathstar multiball
-        - super_jackpot
+    # left_orbit_hit{device.multiballs.leia_insta_mb.balls_added_live > 0 or device.multiballs.rescue_insta_mb.balls_added_live > 0 or device.multiballs.deathstar_mball.balls_added_live > 0 or device.multiballs.starwars_mball.balls_added_live > 0}:      #jackpot during LEIA, Rescue, deathstar or starwars MB
+    #     - jackpot
+    # right_orbit_hit{device.multiballs.greedo_insta_mb.balls_added_live > 0 or device.multiballs.droid_mball.balls_added_live > 0 or device.multiballs.starwars_mball.balls_added_live > 0}:        #jackpot during droid, starwars or greedo MB
+    #     - jackpot
+    # logicblock_escape_count_complete{device.multiballs.deathstar_mball.balls_added_live > 0}:       #superjackpot during deathstar multiball
+    #     - super_jackpot
 
 #############################################################
 # PLAYERS:  play shows, lights, coils on events

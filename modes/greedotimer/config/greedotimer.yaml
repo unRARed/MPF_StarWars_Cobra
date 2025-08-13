@@ -40,8 +40,8 @@ shots:
 event_player:
     greedo_drop_hit{device.multiballs.greedo_insta_mb.balls_added_live == 0}:
         - score_thou
-    greedo_drop_hit{device.multiballs.greedo_insta_mb.balls_added_live > 0}:            #super jackpot during Greedo MB
-        - super_jackpot
+    greedo_drop_hit{device.multiballs.greedo_insta_mb.balls_added_live > 0}:            #jackpot during Greedo MB
+        - jackpot
 
 #############################################################
 # SHOW PLAYER:  

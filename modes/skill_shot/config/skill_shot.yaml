@@ -95,7 +95,25 @@ event_player:
         - award_skill
         - score_skill_shot
     
+#############################################################
+# SHOW PLAYER:  show stuff on events
+#############################################################
 
+show_player:
     
+    ball_save_skill_shot_bs_enabled:
+        flash:
+            key: ssbs
+            speed: 3
+            show_tokens: 
+                led: shootagain
 
- 
+    award_skill:
+        flash:
+            key: ssbs
+            action: stop
+    
+    sw_skill_cancel:
+        flash:
+            key: ssbs
+            action: stop
