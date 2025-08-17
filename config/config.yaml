@@ -48,6 +48,7 @@ modes:
     - spinnertimer
     - spinnercounter
     - all_multiball
+    - all_mb_scoring
     - dt_bank
     - r2d2
     - super_spinner
@@ -197,7 +198,7 @@ drop_target_banks:
         reset_on_complete: 1.5 s
         reset_events:
             - ball_starting{game.num_players>1 or current_player.ball == 1} 
-            - reset_missions
+            - reset_missions.999
             
 #
 flippers:

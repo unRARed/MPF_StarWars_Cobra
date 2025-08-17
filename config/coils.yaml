@@ -30,7 +30,7 @@ coils:
     c_left_sling:
         number: 1-0-7
         default_pulse_power: 0.5
-        default_pulse_ms: 13
+        default_pulse_ms: 14
         disable_events: shutdown
     c_top_gate:
         number: 1-0-0

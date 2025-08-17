@@ -46,9 +46,9 @@ shot_groups:
         enable_events:
             - ball_started
         restart_events:
-            - reset_missions
-        rotate_left_events: s_left_flipper_active{current_player.mission_count==2}
-        rotate_right_events: s_right_flipper_active{current_player.mission_count<2}
+            - reset_missions.998
+        rotate_left_events: s_left_flipper_active{current_player.mission_count==1}
+        rotate_right_events: s_right_flipper_active{current_player.mission_count<1}
 
     
 #############################################################

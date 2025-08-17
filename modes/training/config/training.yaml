@@ -72,8 +72,8 @@ shot_groups:
             - ball_started
         disable_events:
             - ball_ending
-        reset_events:
-            - reset_missions
+        restart_events:
+            - reset_missions.995
 
 
 #############################################################
@@ -103,7 +103,7 @@ counters:
         persist_state: True
         reset_on_complete: False
         disable_on_complete: True
-        restart_events: reset_missions
+        restart_events: reset_missions.996
 
 
 #############################################################
@@ -113,8 +113,7 @@ counters:
 event_player:
     train_lit_hit: score_2hund
     train_unlit_hit: score_hund
-    # logicblock_swtraining_count_complete{device.multiballs.starwars_mball.balls_added_live > 0}: super_jackpot      #superjackpot during starwars multiball
-        
+      
 
 #############################################################
 # LIGHT PLAYER:  light it up on events
@@ -148,7 +147,7 @@ light_player:
     mode_training_started{devices.counters.swtraining.value>=6}: 
         train6: on
     
-    reset_missions:
+    reset_missions.977:
         traininglights: off
 
 

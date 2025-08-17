@@ -40,8 +40,9 @@ shots:
 shot_groups:
     storm_bank:
         shots: drop_1, drop_2, drop_3, drop_4, drop_5
-        reset_events: 
-            reset_missions: 2 s
+        enable_events: ball_started
+        restart_events: 
+            reset_missions.994: 2s
 
 #############################################################
 # EVENT PLAYER:  queue scoring
@@ -200,23 +201,23 @@ state_machines:
 
             - source: failed
               target: drop_1_flashing
-              events: reset_missions
+              events: reset_missions.993
             
             - source: drop_2_flashing
               target: drop_1_flashing
-              events: reset_missions
+              events: reset_missions.992
 
             - source: drop_3_flashing
               target: drop_1_flashing
-              events: reset_missions
+              events: reset_missions.991
 
             - source: drop_4_flashing
               target: drop_1_flashing
-              events: reset_missions
+              events: reset_missions.990
 
             - source: drop_5_flashing
               target: drop_1_flashing
-              events: reset_missions
+              events: reset_missions.989
 
 
 

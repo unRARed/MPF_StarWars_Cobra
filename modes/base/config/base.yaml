@@ -10,16 +10,8 @@ mode:
 #############################################################
 
 variable_player:
-    reset_missions:             #### track how many times main multiballs started
+    reset_missions.1000:             #### track how many times main multiballs started
         mission_count: 1        #### currently controls flipper rotate of top lanes
-    # spinner_left_spinner_hit{mode.spinnertimer.active==False and not device.counters.super_spins.completed and hits %2 == 0}:           ####direct spinner scoring on even hits, no chimes
-    #     score: 100 * game.balls_in_play if game.balls_in_play>0 else 100
-    # spinner_left_spinner_hit{mode.spinnertimer.active==True and device.counters.super_spins.completed and hits %2 == 0}: 
-    #     score: 2000 * game.balls_in_play if game.balls_in_play>0 else 2000
-    # spinner_left_spinner_hit{mode.spinnertimer.active==False and device.counters.super_spins.completed and hits %2 == 0}: 
-    #     score: 1000 * game.balls_in_play if game.balls_in_play>0 else 1000
-    # spinner_left_spinner_hit{mode.spinnertimer.active==True and not device.counters.super_spins.completed and hits %2 == 0}: 
-    #     score: 1000 * game.balls_in_play if game.balls_in_play>0 else 1000
 
     tilt:
         extra_balls:
@@ -111,14 +103,6 @@ event_player:
         score_thou
     spinner_left_spinner_hit{mode.spinnertimer.active==False and not device.counters.super_spins.completed}: # and hits %2 != 0}: 
         score_hund
-
-    training_2_hit{device.multiballs.starwars_mball.balls_added_live > 0}: jackpot    #jackpot during starwars multiball
-    training_4_hit{device.multiballs.starwars_mball.balls_added_live > 0}: jackpot    #jackpot during starwars multiball
-
-    training_1_hit{device.multiballs.deathstar_mball.balls_added_live > 0}: jackpot    #jackpot during deathstar multiball
-    training_3_hit{device.multiballs.deathstar_mball.balls_added_live > 0}: jackpot    #jackpot during deathstar multiball
-
-    pop_2_hit{device.multiballs.droid_mball.balls_added_live > 0}: jackpot    #jackpot during droid multiball
 
 
 #############################################################
@@ -345,7 +329,7 @@ counters:
 #############################################################
 
 light_player:
-    reset_missions:
+    reset_missions.979:
         l_rescue: off
         l_deliver: off
         l_train: off
@@ -420,7 +404,7 @@ achievements:
     train:
         start_enabled: True
         start_events: ball_started, achievement_train_state_enabled
-        reset_events: reset_missions  #, multiball_starwars_mball_ended, multiball_deathstar_mball_ended, multiball_droid_mball_ended
+        reset_events: multiball_starwars_mball_ended, multiball_deathstar_mball_ended, multiball_droid_mball_ended
         show_tokens:
             led: l_train
         show_when_completed: on
@@ -430,7 +414,7 @@ achievements:
     rescue:
         start_enabled: True
         start_events: ball_started, achievement_rescue_state_enabled
-        reset_events: reset_missions  #, multiball_starwars_mball_ended, multiball_deathstar_mball_ended, multiball_droid_mball_ended
+        reset_events: multiball_starwars_mball_ended, multiball_deathstar_mball_ended, multiball_droid_mball_ended
         show_tokens:
             led: l_rescue
         show_when_completed: on
@@ -440,7 +424,7 @@ achievements:
     escape:
         start_enabled: True
         start_events: ball_started, achievement_escape_state_enabled
-        reset_events: reset_missions  #, multiball_starwars_mball_ended, multiball_deathstar_mball_ended, multiball_droid_mball_ended
+        reset_events: multiball_starwars_mball_ended, multiball_deathstar_mball_ended, multiball_droid_mball_ended
         show_tokens:
             led: l_escape
         show_when_completed: on
@@ -450,7 +434,7 @@ achievements:
     deliver:
         start_enabled: True
         start_events: ball_started, achievement_deliver_state_enabled
-        reset_events: reset_missions  #, multiball_starwars_mball_ended, multiball_deathstar_mball_ended, multiball_droid_mball_ended
+        reset_events: multiball_starwars_mball_ended, multiball_deathstar_mball_ended, multiball_droid_mball_ended
         show_tokens:
             led: l_deliver
         show_when_completed: on
@@ -471,11 +455,11 @@ achievement_groups:
         events_when_all_completed:
             - deathstar_lock_enabled
         disable_events:
-            - multiball_starwars_mball_ended
-            # - deathstar_lock_enabled
-        # enable_while_no_achievement_started: False
+            - multiball_droid_mball_started
+            - multiball_deathstar_mball_started
+            - multiball_starwars_mball_started
         enable_events:
-            - reset_missions
+            - reset_missions.988
     droid_lock_a:       #enable droid lock when any 3 missions INCLUDING ESCAPE are complete
         achievements:
             - escape
@@ -484,11 +468,11 @@ achievement_groups:
         events_when_all_completed:
             - droid_lock_enabled
         disable_events:
-            - multiball_starwars_mball_ended
-            # - droid_lock_enabled
-        # enable_while_no_achievement_started: False
+            - multiball_droid_mball_started
+            - multiball_deathstar_mball_started
+            - multiball_starwars_mball_started
         enable_events:
-            - reset_missions
+            - reset_missions.987
     droid_lock_b:
         achievements:
             - escape
@@ -497,11 +481,11 @@ achievement_groups:
         events_when_all_completed:
             - droid_lock_enabled
         disable_events:
-            - multiball_starwars_mball_ended
-            # - droid_lock_enabled
-        # enable_while_no_achievement_started: False
+            - multiball_droid_mball_started
+            - multiball_deathstar_mball_started
+            - multiball_starwars_mball_started
         enable_events:
-            - reset_missions
+            - reset_missions.986
     droid_lock_c:
         achievements:
             - escape
@@ -510,11 +494,11 @@ achievement_groups:
         events_when_all_completed:
             - droid_lock_enabled
         disable_events:
-            - multiball_starwars_mball_ended
-            # - droid_lock_enabled
-        # enable_while_no_achievement_started: False
+            - multiball_droid_mball_started
+            - multiball_deathstar_mball_started
+            - multiball_starwars_mball_started
         enable_events:
-            - reset_missions
+            - reset_missions.985
         
 
         
@@ -861,22 +845,13 @@ show_player:
             priority: 1000
             loops: 10
         
-        flash_color:        #flashes jackpot shots for duration of mb
-            key: droidmbjp
-            show_tokens:
-                led: l_droid_pop
-                color: color_jackpot_flash
-            speed: 5
-            priority: 1500
-            loops: -1
+
     
     multiball_droid_mball_ended:
         flash:
             key: droidmb
             action: stop
-        flash_color:
-            key: droidmbjp
-            action: stop
+
 
     multiball_deathstar_mball_started:
         P1_scoreFlash:
@@ -901,22 +876,12 @@ show_player:
             priority: 2000
             loops: 10
         
-        flash_color:        #flashes jackpot shots for duration of mb
-            key: dsmbjp
-            show_tokens:
-                led: l_advance_1, l_advance_3
-                color: color_jackpot_flash
-            speed: 5
-            priority: 1500
-            loops: -1
 
     multiball_deathstar_mball_ended:
         flash:
             key: dsmb
             action: stop
-        flash_color:
-            key: dsmbjp
-            action: stop
+
 
     multiball_starwars_mball_started:
         P1_scoreFlash:
@@ -941,22 +906,12 @@ show_player:
             priority: 2000
             loops: 10
         
-        flash_color:        #flashes jackpot shots for duration of mb
-            key: swmbjp
-            show_tokens:
-                led: l_advance_2, l_advance_4
-                color: color_jackpot_flash
-            speed: 5
-            priority: 1500
-            loops: -1
 
     multiball_starwars_mball_ended:
         flash:
             key: swmb
             action: stop
-        flash_color:
-            key: swmbjp
-            action: stop
+
 
     multiball_alderaan_mball_started{current_player.number==1}:
         P2_altFlash:

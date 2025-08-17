@@ -1,0 +1,197 @@
+#config_version=6
+# STAR WARS
+
+mode:
+  start_events: multiball_droid_mball_started, multiball_deathstar_mball_started, multiball_starwars_mball_started
+  stop_events: multiball_droid_mball_ended, multiball_deathstar_mball_ended, multiball_starwars_mball_ended
+  priority: 2000
+
+#############################################################
+# VARIABLE PLAYER:
+#############################################################
+
+variable_player:
+  mode_all_mb_scoring_started:
+    mb_jackpots:
+      action: set
+      int: 0
+  mb_jackpot:
+    mb_jackpots: 1
+
+#############################################################
+# RANDOM EVENT PLAYER:
+#############################################################
+
+random_event_player:
+  player_mb_jackpots:
+    force_all: True
+    force_different: True
+    events:
+      - advance_droid
+      - advance_o
+      - advance_b
+      - advance_i
+      - advance_w
+      - advance_a
+      - advance_droidpop
+      - advance_rebalpop
+      - advance_leia1
+      - advance_leia2
+      - advance_leia3
+      - advance_leia4
+      - advance_plans1
+      - advance_plans2
+      - advance_plans3
+
+
+#############################################################
+# SHOTS:       
+#############################################################
+
+shots:
+  shot_mb_droid:
+    switch: s_droid_lock
+    show_tokens:
+      led: l_droid_lock
+    profile: p_mb_block
+    advance_events: advance_droid, shot_mb_droid_lit_hit
+  shot_mb_o:
+    switch: s_advance_1
+    show_tokens:
+      led: l_advance_1
+    profile: p_mb_block
+    advance_events: advance_o, shot_mb_o_lit_hit
+  shot_mb_b:
+    switch: s_advance_2
+    show_tokens:
+      led: l_advance_2
+    profile: p_mb_block
+    advance_events: advance_b, shot_mb_b_lit_hit
+  shot_mb_i:
+    switch: s_advance_3
+    show_tokens:
+      led: l_advance_3
+    profile: p_mb_block
+    advance_events: advance_i, shot_mb_i_lit_hit
+  shot_mb_w:
+    switch: s_advance_4
+    show_tokens:
+      led: l_advance_4
+    profile: p_mb_block
+    advance_events: advance_w, shot_mb_w_lit_hit
+  shot_mb_a:
+    switch: s_advance_5
+    show_tokens:
+      led: l_advance_5
+    profile: p_mb_block
+    advance_events: advance_a, shot_mb_a_lit_hit
+  shot_mb_droidpop:
+    switch: s_pop_2
+    show_tokens:
+      led: l_droid_pop
+    profile: p_mb_block
+    advance_events: advance_droidpop, shot_mb_droidpop_lit_hit
+  shot_mb_rebalpop:
+    switch: s_pop_1
+    show_tokens:
+      led: l_rebal_pop
+    profile: p_mb_block
+    advance_events: advance_rebalpop, shot_mb_rebalpop_lit_hit
+  shot_mb_leia1:
+    switch: s_leia_1
+    show_tokens:
+      led: l_leia_1
+    profile: p_mb_block
+    advance_events: advance_leia1, shot_mb_leia_1_lit_hit
+  shot_mb_leia2:
+    switch: s_leia_2
+    show_tokens:
+      led: l_leia_2
+    profile: p_mb_block
+    advance_events: advance_leia2, shot_mb_leia_2_lit_hit
+  shot_mb_leia3:
+    switch: s_leia_3
+    show_tokens:
+      led: l_leia_3
+    profile: p_mb_block
+    advance_events: advance_leia3, shot_mb_leia_3_lit_hit
+  shot_mb_leia4:
+    switch: s_leia_4
+    show_tokens:
+      led: l_leia_4
+    profile: p_mb_block
+    advance_events: advance_leia4, shot_mb_leia_4_lit_hit
+  shot_mb_plans_1:
+    switch: s_plans_1
+    show_tokens:
+      led: l_plans_1
+    profile: p_mb_block
+    advance_events: advance_plans1, shot_mb_plans_1_lit_hit
+  shot_mb_plans_2:
+    switch: s_plans_2
+    show_tokens:
+      led: l_plans_2
+    profile: p_mb_block
+    advance_events: advance_plans2, shot_mb_plans_2_lit_hit
+  shot_mb_plans_3:
+    switch: s_plans_3
+    show_tokens:
+      led: l_plans_3
+    profile: p_mb_block
+    advance_events: advance_plans3, shot_mb_plans_3_lit_hit
+
+
+
+
+#############################################################
+# SHOT PROFILES         profile to block lower mode events
+#############################################################
+
+shot_profiles:
+  p_mb_block:
+    block: True
+    loop: True
+    advance_on_hit: False
+    states:
+      - name: unlit
+        show: off
+      - name: lit
+        show: flash
+        speed: 8
+
+
+
+#############################################################
+# SHOT GROUPS         
+#############################################################
+
+shot_groups:
+  multiball_jackpots:
+    shots:
+      - shot_mb_droid
+      - shot_mb_o
+      - shot_mb_b
+      - shot_mb_i
+      - shot_mb_w
+      - shot_mb_a
+      - shot_mb_droidpop
+      - shot_mb_rebalpop
+      - shot_mb_leia1
+      - shot_mb_leia2
+      - shot_mb_leia3
+      - shot_mb_leia4
+      - shot_mb_plans_1
+      - shot_mb_plans_2
+      - shot_mb_plans_3
+
+
+#############################################################
+# EVENT PLAYER:
+#############################################################
+
+event_player:
+  multiball_jackpots_unlit_hit:
+    score_2hund
+  multiball_jackpots_lit_hit:
+    - jackpot
+    - mb_jackpot

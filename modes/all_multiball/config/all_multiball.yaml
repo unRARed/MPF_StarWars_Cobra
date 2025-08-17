@@ -116,15 +116,15 @@ state_machines:
                 events_when_started: open_bash
             droid_running:
                 label: droid multiball running
-                events_when_started: start_droid_multiball, reset_missions, close_bash, close_ds, deathstar_lock_disabled, droid_lock_disabled
+                events_when_started: start_droid_multiball, close_bash, close_ds, deathstar_lock_disabled, droid_lock_disabled 
                 events_when_stopped: reset_missions
             deathstar_running:
                 label: deathstar multiball running
-                events_when_started: start_deathstar_multiball, reset_missions, close_bash, droid_lock_disabled, deathstar_lock_disabled
+                events_when_started: start_deathstar_multiball, close_bash, droid_lock_disabled, deathstar_lock_disabled 
                 events_when_stopped: reset_missions
             starwars_running:
                 label: starwars multiball running
-                events_when_started: start_starwars_multiball, reset_missions, droid_lock_disabled, deathstar_lock_disabled
+                events_when_started: start_starwars_multiball, droid_lock_disabled, deathstar_lock_disabled 
                 events_when_stopped: close_bash, reset_missions
             game_over_man:
                 label: played all the stuff
@@ -330,6 +330,7 @@ light_player:
     multiball_starwars_mball_started:
         l_droid_lock: off
         l_spinner: off
+
 
 
 #############################################################
