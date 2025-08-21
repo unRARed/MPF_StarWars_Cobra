@@ -1,0 +1,152 @@
+#config_version=6
+# STAR WARS
+
+mode:
+  priority: 100001
+  game_mode: False
+  start_events: reset_complete, game_ended
+  stop_events: shutdown, game_will_start
+  stop_on_ball_end: False
+
+#############################################################
+# EVENT PLAYER
+#############################################################
+
+# event_player:
+
+
+#############################################################
+# SHOWS
+#############################################################
+
+shows:
+  _overwrite: true
+  service_door_open_segment_display:
+    - duration: -1
+      segment_displays:
+        upperseg:
+          text: DOOR
+        lowerseg:
+          text: OPEN
+
+  service_volume_segment_display:
+    - duration: 3
+      segment_displays:
+        upperseg:
+          text: VOLUME
+        lowerseg:
+          text: "(volume)"
+
+  service_switch_edge_test_segment_display:
+    - duration: -1
+      segment_displays:
+        upperseg:
+          text: "(switch_name1)"
+        lowerseg:
+          text: "(switch_name2)"
+
+  service_coil_test_segment_display:
+    - duration: -1
+      segment_displays:
+        upperseg:
+          text: "(board_name)"
+        lowerseg:
+          text: "(coil_name1)"
+
+  service_light_test_segment_display:
+    - duration: -1
+      segment_displays:
+        upperseg:
+          text: "(board_name)"
+        lowerseg:
+          text: "(light_name1)"
+
+  service_menu_options_segment_display:
+    - duration: -1
+      segment_displays:
+        upperseg:
+          text: "(question1)"
+        lowerseg:
+          text: "(option)"
+
+  service_menu_segment_display:
+    - duration: -1
+      segment_displays:
+        upperseg:
+          text: "SERVICE "
+        lowerseg:
+          text: (label1)
+
+
+  service_audit_menu_segment_display:
+    - duration: -1
+      segment_displays:
+        upperseg:
+          text: "(audits_label1)"
+        lowerseg:
+          text: "(value_label1)"
+
+  service_settings_segment_display:
+    - duration: -1
+      segment_displays:
+        upperseg:
+          text: "(settings_label1)"
+        lowerseg:
+          text: "(value_label1)"
+
+  service_settings_segment_select_display:
+    - duration: -1
+      segment_displays:
+        upperseg:
+          text: "(settings_label1)"
+        lowerseg:
+          text: "(value_label1)"
+
+
+#############################################################
+# SHOW PLAYER
+#############################################################
+
+show_player:
+  _overwrite: true
+
+  service_menu_selected:
+    service_menu_segment_display:
+      show_tokens:
+        label1: "{label:>8}"
+  service_menu_deselected:
+    service_menu_segment_display: stop
+  service_menu_hide:
+    service_menu_segment_display: stop
+
+  service_options_slide_start:
+    service_menu_options_segment_display:
+      show_tokens:
+        question1: "{question:>8}"
+        option: "{option}"
+  service_options_slide_stop:
+    service_menu_options_segment_display: stop
+
+  service_audits_menu_show:
+    service_audit_menu_segment_display:
+      show_tokens:
+        audits_label1: "{audits_label:>8}"
+        value_label1: "{value_label:>8}"
+  service_audits_menu_hide:
+    service_audit_menu_segment_display: stop
+
+  service_settings_start:
+    service_settings_segment_display:
+      show_tokens:
+        settings_label1: "{settings_label:>8}"
+        value_label1: "{value_label:>8}"
+    service_settings_segment_select_display: stop
+  service_settings_edit:
+    service_settings_segment_select_display:
+      show_tokens:
+        settings_label1: "{settings_label:>8}"
+        value_label1: "{value_label:>8}"
+    service_settings_segment_display: stop
+  service_settings_stop:
+    service_settings_segment_display: stop
+    service_settings_segment_select_display: stop

@@ -16,6 +16,10 @@ switches:
     s_tilt_bob:
         number: 0-0-9
         tags: tilt_warning
+    s_advance_3:
+        number: 0-0-11
+        tags: skill_cancel
+
 
     s_spinner:                  ### main board J2
         number: 0-0-16
@@ -26,9 +30,9 @@ switches:
     s_advance_2:
         number: 0-0-18
         tags: skill_cancel
-    s_advance_3:
-        number: 0-0-11
-        tags: skill_cancel
+    # s_advance_3:
+    #     number: 0-0-19            ###PIN 19 SHORTED, DON'T USE
+    #     tags: skill_cancel
     s_advance_4:
         number: 0-0-24
         tags: skill_cancel
@@ -140,3 +144,15 @@ switches:
         type: NC
         tags: skill_cancel
 
+    s_service_enter:            ### satellite board J1
+        number: 3-0-20
+        tags: service_enter
+    s_service_esc:
+        number: 3-0-21
+        tags: service_esc
+    s_service_up:
+        number: 3-0-22
+        tags: service_up
+    s_service_down:
+        number: 3-0-23
+        tags: service_down

@@ -1,3 +1,7 @@
+chimes_enable:
+  expire: null
+  expire_secs: null
+  value: 1
 master_volume:
   expire: null
   expire_secs: null
@@ -5,4 +9,8 @@ master_volume:
 player1_score:
   expire: null
   expire_secs: null
-  value: 79180
+  value: 2800
+tourney_mode:
+  expire: null
+  expire_secs: null
+  value: 0

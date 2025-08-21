@@ -1,0 +1,22 @@
+#config_version=6
+# STAR WARS
+
+settings:
+  tourney_mode:
+    label: TOURNEY
+    values:
+      False: "Off def"
+      True: "On"
+    default: 0
+    machine_var: tourney_mode
+    key_type: str
+    sort: 100
+  chimes:
+    label: CHIMES
+    values:
+      0: "Off"
+      1: "On def"
+    default: 1
+    machine_var: chimes_enable
+    key_type: int
+    sort: 101

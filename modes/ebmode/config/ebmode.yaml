@@ -6,6 +6,7 @@ mode:
         - multiball_starwars_mball_started
     stop_events: 
         - extra_ball_awarded
+        - extra_ball_points_awarded
         - multiball_starwars_mball_ended
     priority: 500
 
@@ -17,5 +18,10 @@ shots:
 
 extra_balls:
     deathstar_extra_ball:
-        award_events: extra_ball_hit
+        award_events: extra_ball_hit{machine.tourney_mode==0}
         group: main
+
+event_player:
+    extra_ball_hit{machine.tourney_mode==1}:
+        - super_jackpot
+        - extra_ball_points_awarded

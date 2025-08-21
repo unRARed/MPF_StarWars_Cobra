@@ -24,26 +24,26 @@ variable_player:
 
 random_event_player:
   player_mb_jackpots:
+    disable_random: False #machine.tourney_mode
     force_all: True
     force_different: True
     events:
-      - advance_droid
-      - advance_o
       - advance_b
-      - advance_i
+      - advance_plans3
       - advance_w
-      - advance_a
-      - advance_droidpop
-      - advance_rebalpop
-      - advance_leia1
-      - advance_leia2
       - advance_leia3
+      - advance_o
+      - advance_plans2
+      - advance_rebalpop
+      - advance_a
+      - advance_droid
+      - advance_leia2
+      - advance_i
       - advance_leia4
       - advance_plans1
-      - advance_plans2
-      - advance_plans3
-
-
+      - advance_droidpop
+      - advance_leia1
+      
 #############################################################
 # SHOTS:       
 #############################################################
@@ -157,7 +157,7 @@ shot_profiles:
         show: off
       - name: lit
         show: flash
-        speed: 8
+        speed: 6
 
 
 

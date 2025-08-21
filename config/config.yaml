@@ -13,6 +13,7 @@ config:
     - servos.yaml
     - shows.yaml
     - auditor.yaml
+    - settings.yaml
 
 
 hardware:
@@ -58,15 +59,23 @@ modes:
     - high_score
     - alderaan
     - alderaan_mb
-    - shutdown_computer
     - thats_no_moon
     - tnm_attract
-
-
-       
+    - service
+    - service_segment_display
 game:
     balls_per_game: 3
     max_players: 2
+
+machine_vars:
+    tourney_mode:  #non-random jackpots and pts for extra balls if 1
+        initial_value: 0
+        value_type: int
+        persist: True
+    chimes_enable:  #turn off chimes if 0
+        initial_value: 1
+        value_type: int
+        persist: True
 
 player_vars:
     mission_count:
@@ -77,7 +86,8 @@ player_vars:
     tickint:
         value_type: float
         initial_value: 0.200
-        
+    game_time:
+        initial_value: 0
 
 machine:
   balls_installed: 4

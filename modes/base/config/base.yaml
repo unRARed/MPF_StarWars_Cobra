@@ -18,6 +18,9 @@ variable_player:
             action: set
             int: 0
 
+    timer_game_timer_tick:
+        game_time: 1
+
 #############################################################
 # SCORE QUEUE PLAYER: old school SS style scoring
 #############################################################
@@ -104,6 +107,8 @@ event_player:
     spinner_left_spinner_hit{mode.spinnertimer.active==False and not device.counters.super_spins.completed}: # and hits %2 != 0}: 
         score_hund
 
+    outlanes_lit_hit{machine.tourney_mode==1}:
+        super_jackpot
 
 #############################################################
 # SHOTS
@@ -273,7 +278,7 @@ shot_profiles:
 
 extra_balls:
     pity_extra_ball:                    #pity extra ball on ball 3
-        award_events: outlanes_lit_hit
+        award_events: outlanes_lit_hit{machine.tourney_mode==0}
         group: pity
 
 
@@ -419,7 +424,7 @@ achievements:
             led: l_rescue
         show_when_completed: on
         show_when_enabled: off
-        complete_events: drop_target_bank_dt_bank_rescue_down
+        complete_events: storm_bank_unlit_complete
         
     escape:
         start_enabled: True
@@ -507,6 +512,12 @@ achievement_groups:
 #############################################################
 
 timers:
+    game_timer:
+        start_running: True
+        start_value: 0
+        direction: up
+        tick_interval: 1 s
+
     ejecttimer:
         start_running: True
         start_value: 4 if current_player.ball==1 and current_player.number==1 else 1
