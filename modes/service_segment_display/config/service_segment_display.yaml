@@ -74,9 +74,10 @@ shows:
       segment_displays:
         upperseg:
           text: "SERVICE "
+          flashing: off
         lowerseg:
-          text: (label1)
-
+          text: "(label1)"
+          flashing: off
 
   service_audit_menu_segment_display:
     - duration: -1
@@ -93,6 +94,7 @@ shows:
           text: "(settings_label1)"
         lowerseg:
           text: "(value_label1)"
+          flashing: off
 
   service_settings_segment_select_display:
     - duration: -1
@@ -101,6 +103,7 @@ shows:
           text: "(settings_label1)"
         lowerseg:
           text: "(value_label1)"
+          flashing: all
 
 
 #############################################################

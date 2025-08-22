@@ -7,8 +7,15 @@ mode:
   stop_events: shutdown, game_will_start
   stop_on_ball_end: False
 
-# event_player:
-#     # adjust this to change the tags
+event_player:
+    # adjust this to change the tags
+  sw_service_up:
+    - service_up
+  sw_service_down:
+    - service_down
+
+
+
 #     sw_service_door_open_active:
 #         - service_door_opened
 #     sw_service_door_open_inactive:

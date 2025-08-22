@@ -3,15 +3,17 @@
 
 settings:
   tourney_mode:
+    settingType: game
     label: TOURNEY
     values:
-      False: "Off def"
-      True: "On"
+      0: "Off def"
+      1: "On"
     default: 0
     machine_var: tourney_mode
     key_type: str
     sort: 100
   chimes:
+    settingType: game
     label: CHIMES
     values:
       0: "Off"

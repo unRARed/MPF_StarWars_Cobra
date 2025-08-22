@@ -90,7 +90,7 @@ sort_devices_by_number: single|bool|True
     def _load_adjustments_menu_entries(self) -> List[ServiceMenuEntry]:
         """Return the adjustments menu items with label and callback."""
         return [
-             ServiceMenuEntry("STANDARD", partial(self._settings_menu, "standard")) 
+             ServiceMenuEntry("GAME", partial(self._settings_menu, "game")) 
         ]
 
     async def _adjustments_menu(self):
@@ -131,8 +131,8 @@ sort_devices_by_number: single|bool|True
     def _load_audit_menu_entries(self) -> List[ServiceMenuEntry]:
         """Return the audit menu items with label and callback."""
         items = [
-            ServiceMenuEntry("Event Audits", self._audit_event_menu),
-            ServiceMenuEntry("Player Audits", self._audit_player_menu)
+            ServiceMenuEntry("EVENT AU", self._audit_event_menu),
+            ServiceMenuEntry("PLAYR AU", self._audit_player_menu)
         ]
 
         if self.machine.auditor.report_missing_switches():
@@ -146,7 +146,7 @@ sort_devices_by_number: single|bool|True
     def _update_audits_slide(self, items, position):
         item = items[position][0]
         value = items[position][1]
-        self.machine.events.post("service_audits_menu_show", audits_label=str(item), value_label=str(value))
+        self.machine.events.post("service_audits_menu_show", audits_label=str(item), value_label=str(value).replace('[', '').replace(']', ''))
 
     async def _audits_submenu(self, items):
         position = 0

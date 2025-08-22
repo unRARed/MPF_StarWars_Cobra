@@ -5,10 +5,10 @@ switches:
 
     s_left_flipper:             ### main board J1
         number: 0-0-1
-        tags: left_flipper
+        tags: left_flipper, service_up
     s_right_flipper:
         number: 0-0-2
-        tags: right_flipper
+        tags: right_flipper, service_down
     s_start:
         number: 0-0-8
         ignore_window_ms: 5000

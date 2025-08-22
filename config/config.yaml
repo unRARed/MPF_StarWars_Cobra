@@ -63,6 +63,7 @@ modes:
     - tnm_attract
     - service
     - service_segment_display
+
 game:
     balls_per_game: 3
     max_players: 2
@@ -394,5 +395,5 @@ segment_display_player:
 #############################################################
 score_queues:
     score:
-        chimes: None, None, c_chime_3, c_chime_2, c_chime_1, None
+        chimes: None, c_chime_4, c_chime_3, c_chime_2, c_chime_1, None
         delay: 125ms
