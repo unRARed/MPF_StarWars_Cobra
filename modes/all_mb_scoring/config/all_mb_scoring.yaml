@@ -7,24 +7,32 @@ mode:
   priority: 2000
 
 #############################################################
-# VARIABLE PLAYER:
+# TIMERS            to control greedo drop target
 #############################################################
 
-variable_player:
-  mode_all_mb_scoring_started:
-    mb_jackpots:
-      action: set
-      int: 0
-  mb_jackpot:
-    mb_jackpots: 1
+timers:
+    jackpot_timer:
+        start_value: 0
+        end_value: 3
+        direction: up
+        start_running: false
+        restart_on_complete: false
+        control_events:
+            - action: start
+              event: mode_all_mb_scoring_started
+            - action: restart
+              event: multiball_jackpots_lit_hit
+            - action: change_tick_interval
+              value: 0.75
+              event: multiball_jackpots_lit_hit
 
 #############################################################
 # RANDOM EVENT PLAYER:
 #############################################################
 
 random_event_player:
-  player_mb_jackpots:
-    disable_random: False #machine.tourney_mode
+  timer_jackpot_timer_complete{machine.tourney_mode == 0}: #player_mb_jackpots{machine.tourney_mode == 0}:
+    disable_random: False 
     force_all: True
     force_different: True
     events:
@@ -43,7 +51,27 @@ random_event_player:
       - advance_plans1
       - advance_droidpop
       - advance_leia1
-      
+
+  timer_jackpot_timer_complete{machine.tourney_mode != 0}: #player_mb_jackpots{machine.tourney_mode != 0}:
+    disable_random: True 
+    force_all: True
+    force_different: True
+    events:
+      - advance_b
+      - advance_plans3
+      - advance_w
+      - advance_leia3
+      - advance_o
+      - advance_plans2
+      - advance_rebalpop
+      - advance_a
+      - advance_droid
+      - advance_leia2
+      - advance_i
+      - advance_leia4
+      - advance_plans1
+      - advance_droidpop
+      - advance_leia1
 #############################################################
 # SHOTS:       
 #############################################################
@@ -54,91 +82,106 @@ shots:
     show_tokens:
       led: l_droid_lock
     profile: p_mb_block
-    advance_events: advance_droid, shot_mb_droid_lit_hit
+    advance_events: advance_droid
+    reset_events: multiball_jackpots_lit_hit
   shot_mb_o:
     switch: s_advance_1
     show_tokens:
       led: l_advance_1
     profile: p_mb_block
-    advance_events: advance_o, shot_mb_o_lit_hit
+    advance_events: advance_o
+    reset_events: multiball_jackpots_lit_hit
   shot_mb_b:
     switch: s_advance_2
     show_tokens:
       led: l_advance_2
     profile: p_mb_block
-    advance_events: advance_b, shot_mb_b_lit_hit
+    advance_events: advance_b
+    reset_events: multiball_jackpots_lit_hit
   shot_mb_i:
     switch: s_advance_3
     show_tokens:
       led: l_advance_3
     profile: p_mb_block
-    advance_events: advance_i, shot_mb_i_lit_hit
+    advance_events: advance_i
+    reset_events: multiball_jackpots_lit_hit
   shot_mb_w:
     switch: s_advance_4
     show_tokens:
       led: l_advance_4
     profile: p_mb_block
-    advance_events: advance_w, shot_mb_w_lit_hit
+    advance_events: advance_w
+    reset_events: multiball_jackpots_lit_hit
   shot_mb_a:
     switch: s_advance_5
     show_tokens:
       led: l_advance_5
     profile: p_mb_block
-    advance_events: advance_a, shot_mb_a_lit_hit
+    advance_events: advance_a
+    reset_events: multiball_jackpots_lit_hit
   shot_mb_droidpop:
     switch: s_pop_2
     show_tokens:
       led: l_droid_pop
     profile: p_mb_block
-    advance_events: advance_droidpop, shot_mb_droidpop_lit_hit
+    advance_events: advance_droidpop
+    reset_events: multiball_jackpots_lit_hit
   shot_mb_rebalpop:
     switch: s_pop_1
     show_tokens:
       led: l_rebal_pop
     profile: p_mb_block
-    advance_events: advance_rebalpop, shot_mb_rebalpop_lit_hit
+    advance_events: advance_rebalpop
+    reset_events: multiball_jackpots_lit_hit
   shot_mb_leia1:
     switch: s_leia_1
     show_tokens:
       led: l_leia_1
     profile: p_mb_block
-    advance_events: advance_leia1, shot_mb_leia_1_lit_hit
+    advance_events: advance_leia1
+    reset_events: multiball_jackpots_lit_hit
   shot_mb_leia2:
     switch: s_leia_2
     show_tokens:
       led: l_leia_2
     profile: p_mb_block
-    advance_events: advance_leia2, shot_mb_leia_2_lit_hit
+    advance_events: advance_leia2
+    reset_events: multiball_jackpots_lit_hit
   shot_mb_leia3:
     switch: s_leia_3
     show_tokens:
       led: l_leia_3
     profile: p_mb_block
-    advance_events: advance_leia3, shot_mb_leia_3_lit_hit
+    advance_events: advance_leia3
+    reset_events: multiball_jackpots_lit_hit
   shot_mb_leia4:
     switch: s_leia_4
     show_tokens:
       led: l_leia_4
     profile: p_mb_block
-    advance_events: advance_leia4, shot_mb_leia_4_lit_hit
+    advance_events: advance_leia4
+    reset_events: multiball_jackpots_lit_hit
   shot_mb_plans_1:
     switch: s_plans_1
     show_tokens:
       led: l_plans_1
     profile: p_mb_block
-    advance_events: advance_plans1, shot_mb_plans_1_lit_hit
+    advance_events: advance_plans1
+    reset_events: multiball_jackpots_lit_hit
   shot_mb_plans_2:
     switch: s_plans_2
     show_tokens:
       led: l_plans_2
     profile: p_mb_block
-    advance_events: advance_plans2, shot_mb_plans_2_lit_hit
+    advance_events: advance_plans2
+    reset_events: multiball_jackpots_lit_hit
   shot_mb_plans_3:
     switch: s_plans_3
     show_tokens:
       led: l_plans_3
     profile: p_mb_block
-    advance_events: advance_plans3, shot_mb_plans_3_lit_hit
+    advance_events: advance_plans3
+    reset_events: multiball_jackpots_lit_hit
 
 
 
@@ -157,7 +200,7 @@ shot_profiles:
         show: off
       - name: lit
         show: flash
-        speed: 6
+        speed: 5
 
 
 
@@ -190,8 +233,19 @@ shot_groups:
 #############################################################
 
 event_player:
-  multiball_jackpots_unlit_hit:
+  multiball_jackpots_unlit_hit{machine.chimes_enable != 0}:
     score_2hund
-  multiball_jackpots_lit_hit:
-    - jackpot
-    - mb_jackpot
+  multiball_jackpots_lit_hit{machine.chimes_enable != 0}:
+    jackpot
+
+
+#############################################################
+# VARIABLE PLAYER:
+#############################################################
+
+variable_player:
+  
+  multiball_jackpots_unlit_hit{machine.chimes_enable == 0}:
+    score: 200
+  multiball_jackpots_lit_hit{machine.chimes_enable == 0}:
+    score: 10000

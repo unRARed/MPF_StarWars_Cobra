@@ -10,7 +10,7 @@ settings:
       1: "On"
     default: 0
     machine_var: tourney_mode
-    key_type: str
+    key_type: int
     sort: 100
   chimes:
     settingType: game

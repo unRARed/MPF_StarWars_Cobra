@@ -31,11 +31,21 @@ counters:
 #############################################################
 
 event_player:
-    left_orbit_hit{device.multiballs.leia_insta_mb.balls_added_live == 0 and device.multiballs.rescue_insta_mb.balls_added_live == 0 and device.multiballs.deathstar_mball.balls_added_live == 0 and device.multiballs.starwars_mball.balls_added_live == 0}:
+    left_orbit_hit{machine.chimes_enable != 0 and device.multiballs.leia_insta_mb.balls_added_live == 0 and device.multiballs.rescue_insta_mb.balls_added_live == 0 and device.multiballs.deathstar_mball.balls_added_live == 0 and device.multiballs.starwars_mball.balls_added_live == 0}:
         - score_thou
-    right_orbit_hit{device.multiballs.greedo_insta_mb.balls_added_live == 0 and device.multiballs.droid_mball.balls_added_live == 0 and device.multiballs.starwars_mball.balls_added_live == 0}:
+    right_orbit_hit{machine.chimes_enable != 0 and device.multiballs.greedo_insta_mb.balls_added_live == 0 and device.multiballs.droid_mball.balls_added_live == 0 and device.multiballs.starwars_mball.balls_added_live == 0}:
         - score_thou 
 
+
+#############################################################
+# VARIABLE PLAYER:
+#############################################################
+
+variable_player:
+    left_orbit_hit{machine.chimes_enable == 0 and device.multiballs.leia_insta_mb.balls_added_live == 0 and device.multiballs.rescue_insta_mb.balls_added_live == 0 and device.multiballs.deathstar_mball.balls_added_live == 0 and device.multiballs.starwars_mball.balls_added_live == 0}:
+        score: 1000
+    right_orbit_hit{machine.chimes_enable == 0 and device.multiballs.greedo_insta_mb.balls_added_live == 0 and device.multiballs.droid_mball.balls_added_live == 0 and device.multiballs.starwars_mball.balls_added_live == 0}:
+        score: 1000 
 
 #############################################################
 # PLAYERS:  play shows, lights, coils on events

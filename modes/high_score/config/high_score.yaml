@@ -13,7 +13,7 @@ high_score:
       - RIF: 10000
 
 show_player:
-  high_score_award_display:
+  high_score_award_display{machine.chimes_enable != 0}:
     sh_knock3times:
        loops: 0
 

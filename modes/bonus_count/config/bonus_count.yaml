@@ -84,7 +84,7 @@ variable_player:
             action: set
 
 coil_player:
-    player_bonus_count_bonusCountDown_tick{value!=device.counters.swbonus.value}:
+    player_bonus_count_bonusCountDown_tick{value!=device.counters.swbonus.value and machine.chimes_enable != 0}:
         c_chime_3: pulse
 
 #############################################################################

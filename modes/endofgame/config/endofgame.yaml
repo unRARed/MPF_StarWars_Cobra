@@ -33,7 +33,7 @@ event_player:
 #############################################################
 
 show_player:
-    timer_endofgame_tick{ticks == 5}:
+    timer_endofgame_tick{ticks == 5 and machine.chimes_enable != 0}:
         deathmarch:
             speed: 0.9 #machine.chime_speed
             loops: 0

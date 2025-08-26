@@ -104,8 +104,8 @@ coils:
         default_pulse_power: 0.5
         default_pulse_ms: 30
         pulse_events: 
-            - knock
-            - player_added{num==2}
+            - knock{machine.chimes_enable != 0}
+            - player_added{num==2 and machine.chimes_enable != 0}
         disable_events: shutdown
     c_chime_1:
         number: 3-0-2
@@ -127,16 +127,18 @@ coils:
         default_pulse_power: 0.5
         default_pulse_ms: 25
         pulse_events: 
-            - award_skill
-            - jackpot
-            - super_jackpot
-            - ds_target_hit
+            - award_skill{machine.chimes_enable != 0}
+            - jackpot{machine.chimes_enable != 0}
+            - super_jackpot{machine.chimes_enable != 0}
+            - ds_target_hit{machine.chimes_enable != 0 and device.multiballs.tnm_mball.balls_added_live == 0}
         disable_events: shutdown
     c_chime_0:
         number: 3-0-0
         default_pulse_power: 0.5
         default_pulse_ms: 15
         disable_events: shutdown
+        pulse_events: 
+            - ds_target_hit{machine.chimes_enable != 0 and device.multiballs.tnm_mball.balls_added_live != 0}
     c_chime_4:
         number: 3-0-6
         default_pulse_power: 0.5
@@ -153,17 +155,17 @@ autofire_coils:
     coil: c_left_sling
     switch: s_left_sling
     ball_search_order: 0
-    disable_events: shutdown, greedo_shot_you, tnm_qualified
-    enable_events: ball_started, mode_tnm_attract_stopped
+    disable_events: shutdown, greedo_shot_you, tnm_qualified, multiball_tnm_mball_ended
+    enable_events: ball_started, let_the_games_begin
   left_pop:
     coil: c_pop_1
     switch: s_pop_1
-    disable_events: shutdown, greedo_shot_you, tnm_qualified
-    enable_events: ball_started, mode_tnm_attract_stopped
+    disable_events: shutdown, greedo_shot_you, tnm_qualified, multiball_tnm_mball_ended
+    enable_events: ball_started, let_the_games_begin
   right_pop:
     coil: c_pop_2
     switch: s_pop_2
-    disable_events: shutdown, greedo_shot_you, tnm_qualified
-    enable_events: ball_started, mode_tnm_attract_stopped
+    disable_events: shutdown, greedo_shot_you, tnm_qualified, multiball_tnm_mball_ended
+    enable_events: ball_started, let_the_games_begin
 
 

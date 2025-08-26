@@ -77,7 +77,7 @@ shot_groups:
 
 
 #############################################################
-# SHOT PROFILES
+# SHOT PROFILES!=
 #############################################################
 
 shot_profiles:
@@ -111,8 +111,20 @@ counters:
 #############################################################
 
 event_player:
-    train_lit_hit: score_2hund
-    train_unlit_hit: score_hund
+    train_lit_hit{machine.chimes_enable != 0}: score_2hund
+    train_unlit_hit{machine.chimes_enable != 0}: score_hund
+      
+
+
+#############################################################
+# VARIABLE PLAYER:
+#############################################################
+
+variable_player:
+    train_lit_hit{machine.chimes_enable == 0}: 
+        score: 200
+    train_unlit_hit{machine.chimes_enable == 0}: 
+        score: 100
       
 
 #############################################################

@@ -59,12 +59,24 @@ shot_groups:
 #############################################################
 
 event_player:
-    leia_unlit_hit:
+    leia_unlit_hit{machine.chimes_enable != 0}:
         - score_2hund
-    leia_lit_hit:
+    leia_lit_hit{machine.chimes_enable != 0}:
         - score_hund
-    leia_hit{device.multiballs.rescue_insta_mb.balls_added_live > 0 or device.multiballs.leia_insta_mb.balls_added_live > 0}:      #jackpot during Rescue and Leia MB
+    leia_hit{machine.chimes_enable != 0 and device.multiballs.rescue_insta_mb.balls_added_live > 0 or device.multiballs.leia_insta_mb.balls_added_live > 0}:      #jackpot during Rescue and Leia MB
         - jackpot
+
+#############################################################
+# VARIABLE PLAYER:
+#############################################################
+
+variable_player:
+    leia_unlit_hit{machine.chimes_enable == 0}:
+        score: 200
+    leia_lit_hit{machine.chimes_enable == 0}:
+        score: 100
+    leia_hit{machine.chimes_enable == 0 and device.multiballs.rescue_insta_mb.balls_added_live > 0 or device.multiballs.leia_insta_mb.balls_added_live > 0}:      #jackpot during Rescue and Leia MB
+        score: 10000
 
 #############################################################
 # MULTIBALL the whole point of this mode
@@ -74,7 +86,7 @@ multiballs:
     leia_insta_mb:
         ball_count: 1
         ball_count_type: add
-        shoot_again: 10 s
+        shoot_again: 10000 if machine.tourney_mode == 0 else 2000
         start_events: leia_lit_complete{device.multiballs.droid_mball.balls_added_live == 0 and device.multiballs.deathstar_mball.balls_added_live == 0 and device.multiballs.starwars_mball.balls_added_live == 0}            #### don't start during main multiballs
 
 #############################################################

@@ -5,21 +5,6 @@ mode:
     start_events: ball_starting
     priority: 100
 
-#############################################################
-# VARIABLE PLAYER:
-#############################################################
-
-variable_player:
-    reset_missions.1000:             #### track how many times main multiballs started
-        mission_count: 1        #### currently controls flipper rotate of top lanes
-
-    tilt:
-        extra_balls:
-            action: set
-            int: 0
-
-    timer_game_timer_tick:
-        game_time: 1
 
 #############################################################
 # SCORE QUEUE PLAYER: old school SS style scoring
@@ -66,49 +51,110 @@ score_queue_player:
 #############################################################
 
 event_player:
-    dingwalls_hit:
+    dingwalls_hit{machine.chimes_enable != 0}:
         score_ten
-    pop_1_hit{device.counters.super_droid.completed}:
+    pop_1_hit{machine.chimes_enable != 0 and device.counters.super_droid.completed}:
         score_thou
-    pop_2_hit{device.counters.super_droid.completed}:
+    pop_2_hit{machine.chimes_enable != 0 and device.counters.super_droid.completed}:
         score_thou 
-    pop_1_hit{not device.counters.super_droid.completed}:
+    pop_1_hit{machine.chimes_enable != 0 and not device.counters.super_droid.completed}:
         score_hund
-    pop_2_hit{not device.counters.super_droid.completed}:
+    pop_2_hit{machine.chimes_enable != 0 and not device.counters.super_droid.completed}:
         score_hund
-    left_sling_hit:
+    left_sling_hit{machine.chimes_enable != 0}:
         score_ten 
-    left_inlane_lit_hit:
+    left_inlane_lit_hit{machine.chimes_enable != 0}:
         score_5hund 
-    right_inlane_lit_hit:
+    right_inlane_lit_hit{machine.chimes_enable != 0}:
         score_5hund
-    left_inlane_unlit_hit:
+    left_inlane_unlit_hit{machine.chimes_enable != 0}:
         score_2hund 
-    right_inlane_unlit_hit:
+    right_inlane_unlit_hit{machine.chimes_enable != 0}:
         score_2hund
-    left_outlane_hit:
+    left_outlane_hit{machine.chimes_enable != 0}:
         score_5hund
-    right_outlane_hit: 
+    right_outlane_hit{machine.chimes_enable != 0}: 
         score_5hund
-    droid_lock_hit:
+    droid_lock_hit{machine.chimes_enable != 0}:
         score_5hund
+    extra_ball_hit{machine.chimes_enable != 0}:
+        score_thou
     extra_ball_hit:
-        - score_thou
-        - close_bash
-    leias_hit:
+        close_bash
+    leias_hit{machine.chimes_enable != 0}:
         score_5hund
 
-    spinner_left_spinner_hit{mode.spinnertimer.active==True and device.counters.super_spins.completed}: # and hits %2 != 0}:          ##queue scoring on spinner hits.. chimes
+    spinner_left_spinner_hit{machine.chimes_enable != 0 and mode.spinnertimer.active==True and device.counters.super_spins.completed}:       
         score_2thou 
-    spinner_left_spinner_hit{mode.spinnertimer.active==False and device.counters.super_spins.completed}: # and hits %2 != 0}: 
+    spinner_left_spinner_hit{machine.chimes_enable != 0 and mode.spinnertimer.active==False and device.counters.super_spins.completed}: 
         score_thou 
-    spinner_left_spinner_hit{mode.spinnertimer.active==True and not device.counters.super_spins.completed}: # and hits %2 != 0}: 
+    spinner_left_spinner_hit{machine.chimes_enable != 0 and mode.spinnertimer.active==True and not device.counters.super_spins.completed}:  
         score_thou
-    spinner_left_spinner_hit{mode.spinnertimer.active==False and not device.counters.super_spins.completed}: # and hits %2 != 0}: 
+    spinner_left_spinner_hit{machine.chimes_enable != 0 and mode.spinnertimer.active==False and not device.counters.super_spins.completed}: 
         score_hund
 
-    outlanes_lit_hit{machine.tourney_mode==1}:
+    outlanes_lit_hit{machine.chimes_enable != 0 and machine.tourney_mode==1}:
         super_jackpot
+
+#############################################################
+# VARIABLE PLAYER:
+#############################################################
+
+variable_player:
+    reset_missions.1000:             #### track how many times main multiballs started
+        mission_count: 1        #### currently controls flipper rotate of top lanes
+
+    tilt:
+        extra_balls:
+            action: set
+            int: 0
+
+    timer_game_timer_tick:
+        game_time: 1
+
+    dingwalls_hit{machine.chimes_enable == 0}:
+        score: 10
+    pop_1_hit{machine.chimes_enable == 0 and device.counters.super_droid.completed}:
+        score: 1000
+    pop_2_hit{machine.chimes_enable == 0 and device.counters.super_droid.completed}:
+        score: 1000
+    pop_1_hit{machine.chimes_enable == 0 and not device.counters.super_droid.completed}:
+        score: 100
+    pop_2_hit{machine.chimes_enable == 0 and not device.counters.super_droid.completed}:
+        score: 100
+    left_sling_hit{machine.chimes_enable == 0}:
+        score: 10
+    left_inlane_lit_hit{machine.chimes_enable == 0}:
+        score: 500 
+    right_inlane_lit_hit{machine.chimes_enable == 0}:
+        score: 500
+    left_inlane_unlit_hit{machine.chimes_enable == 0}:
+        score: 200
+    right_inlane_unlit_hit{machine.chimes_enable == 0}:
+        score: 200
+    left_outlane_hit{machine.chimes_enable == 0}:
+        score: 500
+    right_outlane_hit{machine.chimes_enable == 0}: 
+        score: 500
+    droid_lock_hit{machine.chimes_enable == 0}:
+        score: 500
+    extra_ball_hit{machine.chimes_enable == 0}:
+        score: 1000
+        
+    leias_hit{machine.chimes_enable == 0}:
+        score: 500
+
+    spinner_left_spinner_hit{machine.chimes_enable == 0 and mode.spinnertimer.active==True and device.counters.super_spins.completed}:       
+        score: 2000
+    spinner_left_spinner_hit{machine.chimes_enable == 0 and mode.spinnertimer.active==False and device.counters.super_spins.completed}: 
+        score: 1000
+    spinner_left_spinner_hit{machine.chimes_enable == 0 and mode.spinnertimer.active==True and not device.counters.super_spins.completed}:  
+        score: 1000
+    spinner_left_spinner_hit{machine.chimes_enable == 0 and mode.spinnertimer.active==False and not device.counters.super_spins.completed}: 
+        score: 100
+
+    outlanes_lit_hit{machine.chimes_enable == 0 and machine.tourney_mode==1}:
+        score: 20000
 
 #############################################################
 # SHOTS

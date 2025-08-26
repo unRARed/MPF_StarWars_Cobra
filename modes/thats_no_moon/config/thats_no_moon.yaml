@@ -3,20 +3,8 @@
 
 mode:
     start_events: tnm_qualified
-    stop_events: multiball_tnm_mball_ended
+    stop_events: end_game, end_ball
     priority: 50000
-
-#############################################################
-# MULTIBALL 
-#############################################################  
-
-multiballs:
-    tnm_mball:
-        ball_count: 4
-        ball_count_type: total
-        shoot_again: 30 s
-        grace_period: 500 ms
-        start_events: let_the_games_begin
 
 #############################################################
 # BALL HANDLING AND STUFF
@@ -43,6 +31,238 @@ combo_switches:
       let_the_games_begin
 
 #############################################################
+# MULTIBALL 
+#############################################################  
+
+multiballs:
+    tnm_mball:
+        ball_count: 4
+        ball_count_type: total
+        shoot_again: 20000 
+        grace_period: 500 ms
+        start_events: let_the_games_begin
+
+#############################################################
+# COUNTERS
+#############################################################  
+
+counters:
+  portal_counter:
+    count_events: shot_tnm_portal_hit
+    multiple_hit_window: 500ms
+    starting_count: 0
+    count_complete_value: 2 + device.counter_tnm_jackpot_counter.value
+    disable_on_complete: true
+    reset_on_complete: false
+    restart_events: reset_portal_count
+    events_when_complete: light_jackpot
+
+  tnm_jackpot_counter:
+    count_events: tnm_jackpots_lit_hit
+    multiple_hit_window: 1s
+    starting_count: 0
+    events_when_hit: reset_portal_count
+
+#############################################################
+# RANDOM EVENT PLAYER:
+#############################################################
+
+random_event_player:
+  light_jackpot{machine.tourney_mode == 0}: 
+    disable_random: False 
+    force_all: True
+    force_different: True
+    events:
+      - advance_b
+      - advance_plans3
+      - advance_w
+      - advance_leia3
+      - advance_o
+      - advance_plans2
+      - advance_rebalpop
+      - advance_a
+      - advance_droid
+      - advance_leia2
+      - advance_i
+      - advance_leia4
+      - advance_plans1
+      - advance_droidpop
+      - advance_leia1
+
+  light_jackpot{machine.tourney_mode != 0}: 
+    disable_random: True 
+    force_all: True
+    force_different: True
+    events:
+      - advance_b
+      - advance_plans3
+      - advance_w
+      - advance_leia3
+      - advance_o
+      - advance_plans2
+      - advance_rebalpop
+      - advance_a
+      - advance_droid
+      - advance_leia2
+      - advance_i
+      - advance_leia4
+      - advance_plans1
+      - advance_droidpop
+      - advance_leia1
+
+#############################################################
+# SHOTS:       
+#############################################################
+
+shots:
+  shot_tnm_droid:
+    switch: s_droid_lock
+    show_tokens:
+      led: l_droid_lock
+    profile: p_tnm_block
+    advance_events: advance_droid
+    reset_events: tnm_jackpots_lit_hit
+  shot_tnm_o:
+    switch: s_advance_1
+    show_tokens:
+      led: l_advance_1
+    profile: p_tnm_block
+    advance_events: advance_o
+    reset_events: tnm_jackpots_lit_hit
+  shot_tnm_b:
+    switch: s_advance_2
+    show_tokens:
+      led: l_advance_2
+    profile: p_tnm_block
+    advance_events: advance_b
+    reset_events: tnm_jackpots_lit_hit
+  shot_tnm_i:
+    switch: s_advance_3
+    show_tokens:
+      led: l_advance_3
+    profile: p_tnm_block
+    advance_events: advance_i
+    reset_events: tnm_jackpots_lit_hit
+  shot_tnm_w:
+    switch: s_advance_4
+    show_tokens:
+      led: l_advance_4
+    profile: p_tnm_block
+    advance_events: advance_w
+    reset_events: tnm_jackpots_lit_hit
+  shot_tnm_a:
+    switch: s_advance_5
+    show_tokens:
+      led: l_advance_5
+    profile: p_tnm_block
+    advance_events: advance_a
+    reset_events: tnm_jackpots_lit_hit
+  shot_tnm_droidpop:
+    switch: s_pop_2
+    show_tokens:
+      led: l_droid_pop
+    profile: p_tnm_block
+    advance_events: advance_droidpop
+    reset_events: tnm_jackpots_lit_hit
+  shot_tnm_rebalpop:
+    switch: s_pop_1
+    show_tokens:
+      led: l_rebal_pop
+    profile: p_tnm_block
+    advance_events: advance_rebalpop
+    reset_events: tnm_jackpots_lit_hit
+  shot_tnm_leia1:
+    switch: s_leia_1
+    show_tokens:
+      led: l_leia_1
+    profile: p_tnm_block
+    advance_events: advance_leia1
+    reset_events: tnm_jackpots_lit_hit
+  shot_tnm_leia2:
+    switch: s_leia_2
+    show_tokens:
+      led: l_leia_2
+    profile: p_tnm_block
+    advance_events: advance_leia2
+    reset_events: tnm_jackpots_lit_hit
+  shot_tnm_leia3:
+    switch: s_leia_3
+    show_tokens:
+      led: l_leia_3
+    profile: p_tnm_block
+    advance_events: advance_leia3
+    reset_events: tnm_jackpots_lit_hit
+  shot_tnm_leia4:
+    switch: s_leia_4
+    show_tokens:
+      led: l_leia_4
+    profile: p_tnm_block
+    advance_events: advance_leia4
+    reset_events: tnm_jackpots_lit_hit
+  shot_tnm_plans_1:
+    switch: s_plans_1
+    show_tokens:
+      led: l_plans_1
+    profile: p_tnm_block
+    advance_events: advance_plans1
+    reset_events: tnm_jackpots_lit_hit
+  shot_tnm_plans_2:
+    switch: s_plans_2
+    show_tokens:
+      led: l_plans_2
+    profile: p_tnm_block
+    advance_events: advance_plans2
+    reset_events: tnm_jackpots_lit_hit
+  shot_tnm_plans_3:
+    switch: s_plans_3
+    show_tokens:
+      led: l_plans_3
+    profile: p_tnm_block
+    advance_events: advance_plans3
+    reset_events: tnm_jackpots_lit_hit
+  shot_tnm_portal:
+    switch: s_ds_target
+
+#############################################################
+# SHOT PROFILES         profile to block lower mode events
+#############################################################
+
+shot_profiles:
+  p_tnm_block:
+    block: True
+    loop: True
+    advance_on_hit: False
+    states:
+      - name: unlit
+        show: off
+      - name: lit
+        show: flash
+        speed: 5
+
+#############################################################
+# SHOT GROUPS         
+#############################################################
+
+shot_groups:
+  tnm_jackpots:
+    shots:
+      - shot_tnm_droid
+      - shot_tnm_o
+      - shot_tnm_b
+      - shot_tnm_i
+      - shot_tnm_w
+      - shot_tnm_a
+      - shot_tnm_droidpop
+      - shot_tnm_rebalpop
+      - shot_tnm_leia1
+      - shot_tnm_leia2
+      - shot_tnm_leia3
+      - shot_tnm_leia4
+      - shot_tnm_plans_1
+      - shot_tnm_plans_2
+      - shot_tnm_plans_3
+
+#############################################################
 # EVENT PLAYER:     play events on events.. redundant?
 #############################################################
 
@@ -51,6 +271,34 @@ event_player:
         attract_blinky
     let_the_games_begin:
         open_bash
+    tnm_jackpots_unlit_hit{machine.chimes_enable != 0}:
+        score_thou 
+    tnm_jackpots_lit_hit{machine.chimes_enable != 0}:
+        super_jackpot    
+    shot_tnm_portal_hit{machine.chimes_enable != 0}:
+        score_thou
+
+    player_tnm_played{game.num_players == 1 or (game.num_players == 2 and player.ball == 3 and current_player.number == 2)}:
+        end_game
+    player_tnm_played{game.num_players == 2 and (current_player.number == 1 or player.ball < 3)}:
+        end_ball
+
+
+#############################################################
+# VARIABLE PLAYER:
+#############################################################
+
+variable_player:
+    tnm_jackpots_unlit_hit{machine.chimes_enable == 0}:
+        score: 1000
+    tnm_jackpots_lit_hit{machine.chimes_enable == 0}:
+        score: 20000
+    shot_tnm_portal_hit{machine.chimes_enable == 0}:
+        score: 1000
+    multiball_tnm_mball_ended:
+        tnm_played:
+            int: 69
+            action: set
 
 #############################################################
 # SHOW PLAYER:  play shows on events
@@ -103,83 +351,3 @@ shows:
           coils:
             c_droid_lock: pulse
 
-    sh_tnm_instructions:
-        - duration: 5
-          segment_displays:
-            upperseg:
-              flashing: all
-              text: " THATS  "
-
-            lowerseg:
-              flashing: all
-              text: "NO MOON "
-
-        - duration: 3
-          segment_displays:
-            upperseg:
-              flashing: off
-              text: " BATTLE "
-
-            lowerseg:
-              flashing: off
-              text: "DEATHSTR"
-        
-        - duration: 2
-          segment_displays:
-            upperseg:
-              flashing: off
-              text: ""
-
-            lowerseg:
-              flashing: off
-              text: "HIT PORT"     
-
-        - duration: 2
-          segment_displays:
-            upperseg:
-              flashing: off
-              text: "TO LIGHT"
-
-            lowerseg:
-              flashing: off
-              text: "JACKPOTS"  
-
-        - duration: 2
-          segment_displays:
-            upperseg:
-              flashing: off
-              text: "MOREHITS"
-
-            lowerseg:
-              flashing: off
-              text: "FOR EACH"
-
-        - duration: 2
-          segment_displays:
-            upperseg:
-              flashing: off
-              text: "BATTLE"
-
-            lowerseg:
-              flashing: off
-              text: "OVERWHEN"
-        
-        - duration: 2
-          segment_displays:
-            upperseg:
-              flashing: off
-              text: "DOWN TO "
-
-            lowerseg:
-              flashing: off
-              text: " ONE BALL"
-
-        - duration: 4
-          segment_displays:
-            upperseg:
-              flashing: all
-              text: "HITFLIPS"
-
-            lowerseg:
-              flashing: all
-              text: "TO BEGIN"

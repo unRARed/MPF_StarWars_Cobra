@@ -56,13 +56,25 @@ shot_groups:
 #############################################################
 
 event_player:
-    plans_lit_hit:
+    plans_lit_hit{machine.chimes_enable != 0}:
         - score_2hund
-    plans_unlit_hit:
+    plans_unlit_hit{machine.chimes_enable != 0}:
         - score_hund
-    # plans_unlit_complete{device.multiballs.droid_mball.balls_added_live > 0}:      #super jackpot during Droid MB
-    #     - super_jackpot
 
+#############################################################
+# VARIABLE PLAYER:
+#############################################################
+
+variable_player:
+    plans_lit_hit{machine.chimes_enable == 0}:
+        score: 200
+    plans_unlit_hit{machine.chimes_enable == 0}:
+        score: 100
+
+
+#############################################################
+# SHOW PLAYER:
+#############################################################
 
 show_player:
     plans_lit_hit{device.achievements.rescue.state != "completed"}:

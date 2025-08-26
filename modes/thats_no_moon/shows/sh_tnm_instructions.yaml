@@ -1,0 +1,52 @@
+#show_version=6
+# STAR WARS TNM 
+
+  - duration: 5
+    segment_displays:
+      upperseg:
+        flashing: all
+        text: " THATS  "
+
+      lowerseg:
+        flashing: all
+        text: "NO MOON "
+
+  - duration: 3
+    segment_displays:
+      upperseg:
+        flashing: off
+        text: " BATTLE "
+
+      lowerseg:
+        flashing: off
+        text: "DEATHSTR"
+  
+  - duration: 3
+    segment_displays:
+      upperseg:
+        flashing: off
+        text: "PORT LTS"
+
+      lowerseg:
+        flashing: off
+        text: "JACKPOTS"  
+
+  - duration: 3
+    segment_displays:
+      upperseg:
+        flashing: off
+        text: "MB END"
+
+      lowerseg:
+        flashing: off
+        text: "ENDS WAR"
+  
+  - duration: 4
+    segment_displays:
+      upperseg:
+        flashing: all
+        text: "HITFLIPS"
+
+      lowerseg:
+        flashing: all
+        text: "TO BEGIN"

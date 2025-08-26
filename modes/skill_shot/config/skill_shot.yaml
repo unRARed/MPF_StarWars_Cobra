@@ -39,8 +39,11 @@ shots:
 # BALL SAVE
 #############################################################
 ball_saves:
-    skill_shot_bs:
-        balls_to_save: -1
+    skill_shot_bs{tourney_mode == 0}:
+        balls_to_save: -1 
+        auto_launch: True
+    skill_shot_bs{tourney_mode != 0}:
+        balls_to_save: 2 
         auto_launch: True
 
 #############################################################
@@ -88,13 +91,23 @@ random_event_player:
 
 event_player:
     skill_shot_unlit_hit: sw_skill_cancel
-    skill_shot_lit_hit: 
-        - award_skill
+    skill_shot_lit_hit{machine.chimes_enable != 0}: 
         - score_skill_shot
-    drop_1_lit_hit:
-        - award_skill
+    drop_1_lit_hit{machine.chimes_enable != 0}:
         - score_skill_shot
+    skill_shot_lit_hit: award_skill
+
     
+#############################################################
+# VARIABLE PLAYER: 
+#############################################################
+
+variable_player:
+    skill_shot_lit_hit{machine.chimes_enable == 0}: 
+        score: 10000
+    drop_1_lit_hit{machine.chimes_enable == 0}:
+        score: 10000
+
 #############################################################
 # SHOW PLAYER:  show stuff on events
 #############################################################

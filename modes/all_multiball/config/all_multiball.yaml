@@ -64,21 +64,21 @@ multiballs:
     droid_mball:
         ball_count: 1
         ball_count_type: add
-        shoot_again: 10 s
+        shoot_again: 10000 if machine.tourney_mode == 0 else 2000
         ball_locks: bd_droid
         start_events: start_droid_multiball
         grace_period: 500 ms
     deathstar_mball:
         ball_count: 1
         ball_count_type: add
-        shoot_again: 10 s
+        shoot_again: 10000 if machine.tourney_mode == 0 else 2000
         ball_locks: bd_deathstar
         start_events: start_deathstar_multiball
         grace_period: 500 ms
     starwars_mball:                             #### multiball when both deathstar and droid are locked
         ball_count: 2
         ball_count_type: add
-        shoot_again: 10 s
+        shoot_again: 10000 if machine.tourney_mode == 0 else 2000
         ball_locks: bd_droid, bd_deathstar
         start_events: start_starwars_multiball
         grace_period: 500 ms

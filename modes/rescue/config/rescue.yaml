@@ -49,29 +49,21 @@ shot_groups:
 #############################################################
 
 event_player:
-    drop_1_lit_hit:
+    storm_bank_lit_hit{machine.chimes_enable != 0}:
         - score_5hund
-    drop_2_lit_hit:
-        - score_5hund
-    drop_3_lit_hit:
-        - score_5hund
-    drop_4_lit_hit:
-        - score_5hund
-    drop_5_lit_hit:
-        - score_5hund
-    drop_1_unlit_hit:
-        - score_hund
-    drop_2_unlit_hit:
-        - score_hund
-    drop_3_unlit_hit:
-        - score_hund
-    drop_4_unlit_hit:
-        - score_hund
-    drop_5_unlit_hit:
+    storm_bank_unlit_hit{machine.chimes_enable != 0}:
         - score_hund
 
-    # drop_target_bank_dt_bank_rescue_down{device.multiballs.leia_insta_mb.balls_added_live > 0}:      #super jackpot during LEIA MB
-    #     - super_jackpot
+#############################################################
+# VARIABLE PLAYER:  
+#############################################################
+
+variable_player:
+    storm_bank_lit_hit{machine.chimes_enable == 0}:
+        score: 500
+    storm_bank_unlit_hit{machine.chimes_enable == 0}:
+        score: 100
+
 
 #############################################################
 # STATE MACHINE   for sequential hit of targets
@@ -229,7 +221,7 @@ multiballs:
     rescue_insta_mb:
         ball_count: 1
         ball_count_type: add
-        shoot_again: 10 s
+        shoot_again: 10000 if machine.tourney_mode == 0 else 2000
         start_events: start_rescue_mb{device.multiballs.droid_mball.balls_added_live == 0 and device.multiballs.deathstar_mball.balls_added_live == 0 and device.multiballs.starwars_mball.balls_added_live == 0}            #### don't start during main multiballs
 
 #############################################################

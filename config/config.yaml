@@ -3,7 +3,7 @@
 
 mpf:
     report_crashes: never
-    default_light_hw_update_hz: 30
+    default_light_hw_update_hz: 10
 
 config:
     - leds.yaml
@@ -61,6 +61,7 @@ modes:
     - alderaan_mb
     - thats_no_moon
     - tnm_attract
+    - tnm_checker
     - service
     - service_segment_display
 
@@ -208,7 +209,7 @@ drop_target_banks:
         reset_coil: c_drop_reset
         reset_on_complete: 1.5 s
         reset_events:
-            - ball_starting{game.num_players>1 or current_player.ball == 1} 
+            - ball_starting{game.num_players > 1 or current_player.ball == 1} 
             - reset_missions.999
             
 #
@@ -216,13 +217,13 @@ flippers:
     left_flipper:
         main_coil: c_left_flipper
         activation_switch: s_left_flipper
-        disable_events: ball_will_end, greedo_shot_you, shutdown, tnm_qualified
-        enable_events: ball_started, mode_tnm_attract_stopped
+        disable_events: ball_will_end, greedo_shot_you, shutdown, tnm_qualified, multiball_tnm_mball_ended
+        enable_events: ball_started, let_the_games_begin
     right_flipper:
         main_coil: c_right_flipper
         activation_switch: s_right_flipper
-        disable_events: ball_will_end, greedo_shot_you, shutdown, tnm_qualified
-        enable_events: ball_started, mode_tnm_attract_stopped
+        disable_events: ball_will_end, greedo_shot_you, shutdown, tnm_qualified, multiball_tnm_mball_ended
+        enable_events: ball_started, let_the_games_begin
 
 #############################################################
 # DIVERTERS
@@ -262,14 +263,14 @@ spinners:
 #############################################################
 
 show_player:
-    player_added{num==1}: 
+    player_added{num==1 and machine.chimes_enable != 0}: 
         swtheme:
             loops: 0
-            speed: 0.95 #machine.chime_speed
-    player_added{num==2}: 
+            speed: 0.95 
+    player_added{num==2 and machine.chimes_enable != 0}: 
         swinit1:
             loops: 0
-            speed: 0.95 #machine.chime_speed
+            speed: 0.95 
 
     extra_ball_awarded:
         flash:
@@ -395,5 +396,5 @@ segment_display_player:
 #############################################################
 score_queues:
     score:
-        chimes: None, c_chime_4, c_chime_3, c_chime_2, c_chime_1, None
+        chimes: None, None, c_chime_3, c_chime_2, c_chime_1, None
         delay: 125ms

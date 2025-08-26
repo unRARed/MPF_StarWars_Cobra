@@ -1,0 +1,27 @@
+#config_version=6
+# STAR WARS
+
+mode:
+    start_events:  
+        - multi_player_ball_started
+    stop_events:
+        - tnm_checked
+        - end_ball
+
+    priority: 6000
+
+#############################################################
+# QUEUE RELAY PLAYER  tell ball eject to wait until done restoring drop target state
+#############################################################
+
+queue_relay_player:      
+    balldevice_bd_trough_ball_eject_attempt:     
+        post: check_tnm                      ## check to see if tnm played by current player
+        wait_for: tnm_checked, end_ball
+
+
+event_player:
+    check_tnm{player.tnm_played == 69}:
+        end_ball
+    check_tnm{player.tnm_played != 69}:
+        tnm_checked

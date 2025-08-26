@@ -135,8 +135,8 @@ sort_devices_by_number: single|bool|True
             ServiceMenuEntry("PLAYR AU", self._audit_player_menu)
         ]
 
-        if self.machine.auditor.report_missing_switches():
-            items.insert(0, ServiceMenuEntry("Missing Switches", self._audit_missing_menu))
+        # if self.machine.auditor.report_missing_switches():
+        #     items.insert(0, ServiceMenuEntry("Missing Switches", self._audit_missing_menu))
 
         return items
 

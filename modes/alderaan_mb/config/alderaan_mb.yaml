@@ -15,7 +15,7 @@ multiballs:
     alderaan_mball:
         ball_count: 1
         ball_count_type: add
-        shoot_again: 10 s
+        shoot_again: 10000 if machine.tourney_mode == 0 else 2000
         start_events: mode_alderaan_mb_started
 
 #############################################################
