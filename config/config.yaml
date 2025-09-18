@@ -212,7 +212,7 @@ drop_target_banks:
             - ball_starting{game.num_players > 1 or current_player.ball == 1} 
             - reset_missions.999
             
-#
+
 flippers:
     left_flipper:
         main_coil: c_left_flipper
@@ -230,7 +230,6 @@ flippers:
 #############################################################
 
 diverters:
-   
 
     top_gate_diverter:                  #### activate opens one way gate for right loops
         activation_coil: c_top_gate

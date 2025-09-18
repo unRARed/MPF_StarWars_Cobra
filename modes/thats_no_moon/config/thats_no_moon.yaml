@@ -3,7 +3,7 @@
 
 mode:
     start_events: tnm_qualified
-    stop_events: end_game, end_ball
+    stop_events: end_ball
     priority: 50000
 
 #############################################################
@@ -279,7 +279,7 @@ event_player:
         score_thou
 
     player_tnm_played{game.num_players == 1 or (game.num_players == 2 and player.ball == 3 and current_player.number == 2)}:
-        end_game
+        end_ball
     player_tnm_played{game.num_players == 2 and (current_player.number == 1 or player.ball < 3)}:
         end_ball
 

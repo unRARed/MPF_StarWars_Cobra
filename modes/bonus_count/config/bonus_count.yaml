@@ -38,8 +38,11 @@ timers:
               event: player_tickint
               value: current_player.tickint
             - action: set_tick_interval 
-              event: start_bonus_count
+              event: start_bonus_count{machine.chimes_enable != 0}
               value: 0.200
+            - action: set_tick_interval 
+              event: start_bonus_count{machine.chimes_enable == 0}
+              value: 0.075
 
 #######################################################################
 # COUNTERS       
@@ -66,19 +69,27 @@ counters:
 variable_player:
     player_bonus_count_bonusCountDown_tick{value!=device.counters.swbonus.value}:
         score: 1000
-    logicblock_bonusxCountDown_hit{hits==1}:            ###these 4 speed up the count for each bonusX
+    # mode_bonus_count-started{machine.chimes_enable == 0}:               # tickint for chimes OFF
+    #     tickint:
+    #         float: 0.075
+    #         action: set
+    # mode_bonus_count-started{machine.chimes_enable != 0}:               # initial tickint for chimes
+    #     tickint:
+    #         float: 0.200
+    #         action: set
+    logicblock_bonusxCountDown_hit{hits==1 and machine.chimes_enable != 0}:            ###these 4 speed up the count for each bonusX
         tickint:
             float: 0.180
             action: set
-    logicblock_bonusxCountDown_hit{hits==2}:
+    logicblock_bonusxCountDown_hit{hits==2 and machine.chimes_enable != 0}:
         tickint:
             float: 0.160
             action: set
-    logicblock_bonusxCountDown_hit{hits==3}:
+    logicblock_bonusxCountDown_hit{hits==3 and machine.chimes_enable != 0}:
         tickint:
             float: 0.140
             action: set
-    logicblock_bonusxCountDown_hit{hits==4}:
+    logicblock_bonusxCountDown_hit{hits==4 and machine.chimes_enable != 0}:
         tickint:
             float: 0.125
             action: set
