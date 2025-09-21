@@ -29,6 +29,15 @@ event_player:
         open_ds
 
 #############################################################
+# COIL PLAYER: 
+#############################################################
+
+coil_player:
+    mode_endofgame_started{device.switches.s_shooter.state == active}:
+        c_shooter:
+            action: pulse
+
+#############################################################
 # SHOW PLAYER:  play shows on events
 #############################################################
 

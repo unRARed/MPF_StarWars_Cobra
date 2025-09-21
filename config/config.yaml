@@ -241,6 +241,9 @@ diverters:
         activation_time: 2 sec
         deactivate_events: open_ds
 
+#############################################################
+# TIMED SWITCHES
+#############################################################
 
 timed_switches:
   game_cancel:
