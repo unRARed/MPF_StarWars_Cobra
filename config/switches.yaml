@@ -23,6 +23,7 @@ switches:
 
     s_spinner:                  ### main board J2
         number: 0-0-16
+        debounce: quick
         tags: skill_cancel
     s_advance_1:
         number: 0-0-17

@@ -14,7 +14,7 @@ mode:
 
 timers:
     endofgame:                   
-        start_value: 6          
+        start_value: 7          
         end_value: 0                                        
         direction: down                             
         tick_interval: 1 s                        
@@ -42,7 +42,7 @@ coil_player:
 #############################################################
 
 show_player:
-    timer_endofgame_tick{ticks == 5 and machine.chimes_enable != 0}:
+    timer_endofgame_tick{ticks == 6 and machine.chimes_enable != 0}:
         deathmarch:
             speed: 0.9 #machine.chime_speed
             loops: 0

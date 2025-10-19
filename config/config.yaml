@@ -23,9 +23,9 @@ hardware:
 
 
 opp:
-    ports: COM3, COM4, COM5 # these are the COM ports for the Cobrapin boards
+    ports: COM6, COM7, COM8 # these are the COM ports for the Cobrapin boards
     poll_hz: 100
-    # debug: True
+
 
 virtual_platform_start_active_switches:
     - s_trough_1

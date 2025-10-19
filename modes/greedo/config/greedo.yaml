@@ -118,7 +118,7 @@ show_player:
 
 light_player:
     greedo_shot_you:
-        gi_pf: color_greedo_shot
+        gi_pf: off #color_greedo_shot
     mode_greedo_started:
         gi_pf: on
 
