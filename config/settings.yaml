@@ -22,3 +22,13 @@ settings:
     machine_var: chimes_enable
     key_type: int
     sort: 101
+  greedoknock_enable:
+    settingType: game
+    label: GREDOKNK
+    values:
+      0: "Off"
+      1: "On def"
+    default: 1
+    machine_var: greedoknock_enable
+    key_type: int
+    sort: 102

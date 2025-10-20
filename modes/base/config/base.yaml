@@ -84,13 +84,13 @@ event_player:
     leias_hit{machine.chimes_enable != 0}:
         score_5hund
 
-    spinner_left_spinner_hit{machine.chimes_enable != 0 and mode.spinnertimer.active==True and device.counters.super_spins.completed}:       
+    spinner_left_spinner_hit{machine.chimes_enable != 0 and mode.spinnertimer.active==True and device.counters.super_spins.completed and hits %3 != 0}:       
         score_2thou 
-    spinner_left_spinner_hit{machine.chimes_enable != 0 and mode.spinnertimer.active==False and device.counters.super_spins.completed}: 
+    spinner_left_spinner_hit{machine.chimes_enable != 0 and mode.spinnertimer.active==False and device.counters.super_spins.completed and hits %3 != 0}: 
         score_thou 
-    spinner_left_spinner_hit{machine.chimes_enable != 0 and mode.spinnertimer.active==True and not device.counters.super_spins.completed}:  
+    spinner_left_spinner_hit{machine.chimes_enable != 0 and mode.spinnertimer.active==True and not device.counters.super_spins.completed and hits %3 != 0}:  
         score_thou
-    spinner_left_spinner_hit{machine.chimes_enable != 0 and mode.spinnertimer.active==False and not device.counters.super_spins.completed}: 
+    spinner_left_spinner_hit{machine.chimes_enable != 0 and mode.spinnertimer.active==False and not device.counters.super_spins.completed and hits %3 != 0}: 
         score_hund
 
     outlanes_lit_hit{machine.chimes_enable != 0 and machine.tourney_mode==1}:
@@ -144,13 +144,13 @@ variable_player:
     leias_hit{machine.chimes_enable == 0}:
         score: 500
 
-    spinner_left_spinner_hit{machine.chimes_enable == 0 and mode.spinnertimer.active==True and device.counters.super_spins.completed}:       
+    spinner_left_spinner_hit{(machine.chimes_enable == 0 or hits %3 == 0) and mode.spinnertimer.active==True and device.counters.super_spins.completed}:       
         score: 2000
-    spinner_left_spinner_hit{machine.chimes_enable == 0 and mode.spinnertimer.active==False and device.counters.super_spins.completed}: 
+    spinner_left_spinner_hit{(machine.chimes_enable == 0 or hits %3 == 0) and mode.spinnertimer.active==False and device.counters.super_spins.completed}: 
         score: 1000
-    spinner_left_spinner_hit{machine.chimes_enable == 0 and mode.spinnertimer.active==True and not device.counters.super_spins.completed}:  
+    spinner_left_spinner_hit{(machine.chimes_enable == 0 or hits %3 == 0) and mode.spinnertimer.active==True and not device.counters.super_spins.completed}:  
         score: 1000
-    spinner_left_spinner_hit{machine.chimes_enable == 0 and mode.spinnertimer.active==False and not device.counters.super_spins.completed}: 
+    spinner_left_spinner_hit{(machine.chimes_enable == 0 or hits %3 == 0) and mode.spinnertimer.active==False and not device.counters.super_spins.completed}: 
         score: 100
 
     outlanes_lit_hit{machine.chimes_enable == 0 and machine.tourney_mode==1}:

@@ -36,7 +36,7 @@ show_player:
         show_greedoshot:
             key: greedoshotlights
             priority: 5000
-            speed: 5 #machine.greedo_blood_speed
+            speed: 3 #machine.greedo_blood_speed
             loops: 0
 
 #############################################################

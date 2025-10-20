@@ -78,6 +78,10 @@ machine_vars:
         initial_value: 1
         value_type: int
         persist: True
+    greedoknock_enable:  #no knock on shooting greedo if 0
+        initial_value: 1
+        value_type: int
+        persist: True
 
 player_vars:
     mission_count:

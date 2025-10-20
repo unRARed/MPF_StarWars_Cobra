@@ -42,6 +42,8 @@ event_player:
         - score_thou
     greedo_drop_hit{machine.chimes_enable != 0 and device.multiballs.greedo_insta_mb.balls_added_live > 0}:            #jackpot during Greedo MB
         - jackpot
+    greedo_drop_hit{machine.greedoknock_enable != 0}:
+        - knock
 
 #############################################################
 # VARIABLE PLAYER:
