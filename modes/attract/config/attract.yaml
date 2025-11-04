@@ -21,3 +21,40 @@ show_player:
     attractsegshow: step_back
   s_right_flipper_active:
     attractsegshow: advance
+  secret_code_complete:
+    swtheme:
+      loops: 0
+      speed: 0.95 
+      key: secret_code
+  secret_light_code_complete:
+    on:
+      show_tokens:
+        leds: inserts, gi_bg, gi_pf, bg_lights
+      priority: 2000
+
+
+sequences:
+  secret_flipper_chime_code:
+    events:
+      - s_left_flipper_active
+      - s_right_flipper_active
+      - s_left_flipper_active
+      - s_right_flipper_active
+      - s_right_flipper_active
+      - s_left_flipper_active
+    enable_events: mode_attract_started
+    events_when_complete: secret_code_complete
+    reset_on_complete: false
+
+  secret_flipper_light_code:
+    events:
+      - s_left_flipper_active
+      - s_left_flipper_active
+      - s_left_flipper_active
+      - s_right_flipper_active
+      - s_right_flipper_active
+      - s_right_flipper_active
+    enable_events: mode_attract_started
+    events_when_complete: secret_light_code_complete
+    reset_on_complete: false
+

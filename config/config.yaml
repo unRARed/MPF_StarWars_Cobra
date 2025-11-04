@@ -64,6 +64,7 @@ modes:
     - tnm_checker
     - service
     - service_segment_display
+    - turn_delay
 
 game:
     balls_per_game: 3

@@ -1,0 +1,20 @@
+#config_version=6
+# STAR WARS
+
+mode:
+    priority: 50000
+    start_events: ball_will_start
+    stop_events: timer_turn_delay_complete                 #### end when the last bonus and bonusX is paid out
+    use_wait_queue: True
+
+queue_relay_player:                                                     #### tell ball_ending to wait until done counting bonus
+    ball_starting:   
+        post: wait_for_delay 
+        wait_for: timer_turn_delay_complete
+
+timers:
+  turn_delay:
+    start_value: 0
+    end_value: 3 
+    tick_interval: 500 ms
+    start_running: True    
