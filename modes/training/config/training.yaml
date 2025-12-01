@@ -21,7 +21,7 @@ shots:
             led: l_advance_1
     training_2:
         switch: s_advance_2
-        advance_events: mode_training_started{current_player.ball==1and current_player.mission_count==0}
+        advance_events: mode_training_started{current_player.ball==1 and current_player.mission_count==0}
         profile: p_train
         show_tokens:
             led: l_advance_2
