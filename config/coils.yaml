@@ -155,17 +155,17 @@ autofire_coils:
     coil: c_left_sling
     switch: s_left_sling
     ball_search_order: 0
-    disable_events: shutdown, greedo_shot_you, tnm_qualified, multiball_tnm_mball_ended
+    disable_events: shutdown, greedo_shot_you, tnm_qualified
     enable_events: ball_started, let_the_games_begin
   left_pop:
     coil: c_pop_1
     switch: s_pop_1
-    disable_events: shutdown, greedo_shot_you, tnm_qualified, multiball_tnm_mball_ended
+    disable_events: shutdown, greedo_shot_you, tnm_qualified
     enable_events: ball_started, let_the_games_begin
   right_pop:
     coil: c_pop_2
     switch: s_pop_2
-    disable_events: shutdown, greedo_shot_you, tnm_qualified, multiball_tnm_mball_ended
+    disable_events: shutdown, greedo_shot_you, tnm_qualified
     enable_events: ball_started, let_the_games_begin
 
 

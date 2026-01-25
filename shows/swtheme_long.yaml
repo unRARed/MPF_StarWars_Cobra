@@ -1,0 +1,202 @@
+#show_version=6
+- time: 1000 ms
+  coils:
+    c_chime_0: pulse
+- time: +125 ms
+  coils:
+    c_chime_0: pulse
+- time: +125 ms
+  coils:
+    c_chime_0: pulse
+
+- time: +125 ms
+  coils:
+    c_chime_1: pulse
+- time: +500 ms
+  coils:
+    c_chime_4: pulse
+
+- time: +500 ms
+  coils:
+    c_chime_3: pulse
+- time: +125 ms
+  coils:
+    c_chime_2: pulse
+- time: +125 ms
+  coils:
+    c_chime_1: pulse
+- time: +125 ms
+  coils:
+    c_chime_5: pulse
+- time: +500 ms
+  coils:
+    c_chime_4: pulse
+
+- time: +250 ms
+  coils:
+    c_chime_3: pulse
+- time: +125 ms
+  coils:
+    c_chime_2: pulse
+- time: +125 ms
+  coils:
+    c_chime_1: pulse
+- time: +125 ms
+  coils:
+    c_chime_5: pulse
+- time: +500 ms
+  coils:
+    c_chime_4: pulse
+
+- time: +250 ms
+  coils:
+    c_chime_3: pulse
+- time: +125 ms
+  coils:
+    c_chime_2: pulse
+- time: +125 ms
+  coils:
+    c_chime_3: pulse
+- time: +125 ms
+  coils:
+    c_chime_1: pulse
+- time: +500 ms
+  coils:
+    c_chime_0: pulse    #standard ends here
+- time: +250 ms
+  coils:
+    c_chime_0: pulse
+
+- time: +125 ms
+  coils:
+    c_chime_1: pulse
+- time: +500 ms
+  coils:
+    c_chime_4: pulse
+
+- time: +500 ms
+  coils:
+    c_chime_3: pulse
+- time: +125 ms
+  coils:
+    c_chime_2: pulse
+- time: +125 ms
+  coils:
+    c_chime_1: pulse
+- time: +125 ms
+  coils:
+    c_chime_5: pulse
+- time: +500 ms
+  coils:
+    c_chime_4: pulse
+
+- time: +250 ms
+  coils:
+    c_chime_3: pulse
+- time: +125 ms
+  coils:
+    c_chime_2: pulse
+- time: +125 ms
+  coils:
+    c_chime_1: pulse
+- time: +125 ms
+  coils:
+    c_chime_5: pulse
+- time: +500 ms
+  coils:
+    c_chime_4: pulse
+
+- time: +250 ms                 ####comment out repeat
+  coils:
+    c_chime_3: pulse
+- time: +125 ms
+  coils:
+    c_chime_2: pulse
+- time: +125 ms
+  coils:
+    c_chime_3: pulse
+- time: +125 ms
+  coils:
+    c_chime_1: pulse
+- time: +500 ms
+  coils:
+    c_chime_0: pulse
+- time: +250 ms
+  coils:
+    c_chime_0: pulse
+
+- time: +125 ms
+  coils:
+    c_chime_0: pulse
+- time: +250 ms
+  coils:
+    c_chime_0: pulse
+- time: +63 ms
+  coils:
+    c_chime_4: pulse
+- time: +125 ms
+  coils:
+    c_chime_3: pulse
+- time: +125 ms
+  coils:
+    c_chime_2: pulse
+- time: +125 ms
+  coils:
+    c_chime_1: pulse
+
+- time: +125 ms
+  coils:
+    c_chime_1: pulse
+- time: +125 ms
+  coils:
+    c_chime_2: pulse
+- time: +125 ms
+  coils:
+    c_chime_3: pulse
+- time: +125 ms
+  coils:
+    c_chime_2: pulse
+- time: +250 ms
+  coils:
+    c_chime_0: pulse
+- time: +63 ms
+  coils:
+    c_chime_1: pulse
+- time: +250 ms
+  coils:
+    c_chime_0: pulse
+- time: +250 ms
+  coils:
+    c_chime_0: pulse
+
+- time: +125 ms
+  coils:
+    c_chime_0: pulse
+- time: +250 ms
+  coils:
+    c_chime_0: pulse
+- time: +63 ms
+  coils:
+    c_chime_4: pulse
+- time: +125 ms
+  coils:
+    c_chime_3: pulse
+- time: +125 ms
+  coils:
+    c_chime_2: pulse
+- time: +125 ms
+  coils:
+    c_chime_1: pulse
+
+- time: +125 ms
+  coils:
+    c_chime_4: pulse
+- time: +250 ms
+  coils:
+    c_chime_1: pulse
+- time: +500 ms
+  coils:
+    c_chime_0: pulse
+- time: +250 ms
+  coils:
+    c_chime_0: pulse

@@ -3,7 +3,7 @@
 
 mode:
     start_events: tnm_qualified
-    stop_events: end_ball
+    stop_events: reset_missions
     priority: 50000
 
 #############################################################
@@ -18,9 +18,9 @@ ball_saves:
         balls_to_save: 1
 
 queue_relay_player:
-    balldevice_bd_trough_eject_attempt:
+    balldevice_bd_trough_ball_eject_attempt{mode.tnm_attract.active == True}:
         post: wait_for_instruction
-        wait_for: mode_tnm_attract_stopped
+        wait_for: mode_tnm_attract_stopped.2
 
 combo_switches:
   show_cancel:
@@ -40,7 +40,7 @@ multiballs:
         ball_count_type: total
         shoot_again: 20000 
         grace_period: 500 ms
-        start_events: let_the_games_begin
+        start_events: mode_tnm_attract_stopped.1
 
 #############################################################
 # COUNTERS
@@ -51,7 +51,7 @@ counters:
     count_events: shot_tnm_portal_hit
     multiple_hit_window: 500ms
     starting_count: 0
-    count_complete_value: 2 + device.counter_tnm_jackpot_counter.value
+    count_complete_value: 2 + device.counters.tnm_jackpot_counter.value
     disable_on_complete: true
     reset_on_complete: false
     restart_events: reset_portal_count
@@ -73,17 +73,17 @@ random_event_player:
     force_all: True
     force_different: True
     events:
-      - advance_b
+      # - advance_b
       - advance_plans3
       - advance_w
       - advance_leia3
-      - advance_o
+      # - advance_o
       - advance_plans2
       - advance_rebalpop
       - advance_a
       - advance_droid
       - advance_leia2
-      - advance_i
+      # - advance_i
       - advance_leia4
       - advance_plans1
       - advance_droidpop
@@ -94,20 +94,20 @@ random_event_player:
     force_all: True
     force_different: True
     events:
-      - advance_b
+      # - advance_b
       - advance_plans3
       - advance_w
-      - advance_leia3
-      - advance_o
+      # - advance_o
       - advance_plans2
       - advance_rebalpop
       - advance_a
       - advance_droid
-      - advance_leia2
-      - advance_i
-      - advance_leia4
       - advance_plans1
+      # - advance_i
+      - advance_leia3
+      - advance_leia2
       - advance_droidpop
+      - advance_leia4      
       - advance_leia1
 
 #############################################################
@@ -247,9 +247,9 @@ shot_groups:
   tnm_jackpots:
     shots:
       - shot_tnm_droid
-      - shot_tnm_o
-      - shot_tnm_b
-      - shot_tnm_i
+      # - shot_tnm_o
+      # - shot_tnm_b
+      # - shot_tnm_i
       - shot_tnm_w
       - shot_tnm_a
       - shot_tnm_droidpop
@@ -282,7 +282,8 @@ event_player:
         end_ball
     player_tnm_played{game.num_players == 2 and (current_player.number == 1 or player.ball < 3)}:
         end_ball
-
+    multiball_tnm_mball_ended:
+        reset_missions
 
 #############################################################
 # VARIABLE PLAYER:
@@ -295,10 +296,6 @@ variable_player:
         score: 20000
     shot_tnm_portal_hit{machine.chimes_enable == 0}:
         score: 1000
-    multiball_tnm_mball_ended:
-        tnm_played:
-            int: 69
-            action: set
 
 #############################################################
 # SHOW PLAYER:  play shows on events
@@ -317,6 +314,9 @@ show_player:
         sh_tnm_instructions:
             action: play
             loops: -1
+        force{machine.chimes_enable == 1}:
+          loops: 0
+          speed: 0.55
     let_the_games_begin:
         sh_tnm_instructions:
             action: stop

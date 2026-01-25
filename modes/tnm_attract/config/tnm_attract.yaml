@@ -2,7 +2,7 @@
 # STAR WARS
 
 mode:
-    start_events: attract_blinky
+    start_events: tnm_qualified
     stop_events: let_the_games_begin
     priority: 70000
 

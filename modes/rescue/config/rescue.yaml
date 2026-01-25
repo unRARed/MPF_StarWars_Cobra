@@ -4,6 +4,7 @@
 mode:
     start_events:  
         - ball_starting
+        - multiball_tnm_mball_ended
     stop_events: mode_thats_no_moon_started   
     priority: 100
 

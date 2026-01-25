@@ -129,6 +129,7 @@ switches:
         tags: skill_cancel
     s_greedo:
         number: 3-0-27
+        ignore_window_ms: 500 ms
         tags: skill_cancel
     s_ds_lock:
         number: 3-0-28

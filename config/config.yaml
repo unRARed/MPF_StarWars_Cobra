@@ -61,7 +61,6 @@ modes:
     - alderaan_mb
     - thats_no_moon
     - tnm_attract
-    - tnm_checker
     - service
     - service_segment_display
     - turn_delay
@@ -142,7 +141,7 @@ ball_devices:
         confirm_eject_type: switch
         eject_timeouts: 3 s
         tags: drain, home, trough
-        # ball_search_order: 0
+
 
     bd_deathstar:
         eject_coil: c_ds_lock
@@ -222,12 +221,12 @@ flippers:
     left_flipper:
         main_coil: c_left_flipper
         activation_switch: s_left_flipper
-        disable_events: ball_will_end, greedo_shot_you, shutdown, tnm_qualified, multiball_tnm_mball_ended
+        disable_events: ball_will_end, greedo_shot_you, shutdown, tnm_qualified
         enable_events: ball_started, let_the_games_begin
     right_flipper:
         main_coil: c_right_flipper
         activation_switch: s_right_flipper
-        disable_events: ball_will_end, greedo_shot_you, shutdown, tnm_qualified, multiball_tnm_mball_ended
+        disable_events: ball_will_end, greedo_shot_you, shutdown, tnm_qualified
         enable_events: ball_started, let_the_games_begin
 
 #############################################################

@@ -2,7 +2,9 @@
 # STAR WARS
 
 mode:
-    start_events: ball_starting
+    start_events: 
+        - ball_starting
+        - multiball_tnm_mball_ended
     stop_events: ball_ending, mode_thats_no_moon_started
        
     priority: 500
@@ -150,6 +152,10 @@ state_machines:
             - source: start
               target: game_over_man
               events: tnm_qualified
+
+            - source: game_over_man
+              target: start
+              events: mode_thats_no_moon_stopped
 
             - source: start
               target: droid_lock_ready

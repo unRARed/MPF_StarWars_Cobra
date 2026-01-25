@@ -5,6 +5,7 @@ mode:
     start_events: 
         - ball_started{device.shot_groups.storm_bank.common_state == "unlit"}
         - storm_bank_unlit_complete
+        - multiball_tnm_mball_ended
        
     stop_events: mode_thats_no_moon_started
     priority: 200

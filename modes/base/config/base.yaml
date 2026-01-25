@@ -563,6 +563,8 @@ timers:
         start_value: 0
         direction: up
         tick_interval: 1 s
+        console_log: none
+        file_log: none
 
     ejecttimer:
         start_running: True

@@ -74,7 +74,7 @@ sort_devices_by_number: single|bool|True
         # If you want to add menu entries overload the mode and this method.
         entries = [
             ServiceMenuEntry("SETTINGS", self._adjustments_menu),
-            ServiceMenuEntry("AUDITS", self._audits_menu)            
+            ServiceMenuEntry("AUDITS", self._audits_menu),
         ]
         return entries
 
@@ -83,6 +83,7 @@ sort_devices_by_number: single|bool|True
         await self._make_menu(self._load_menu_entries())
         # hide slides on exit
         self.machine.events.post("service_menu_hide")
+
 
 
 

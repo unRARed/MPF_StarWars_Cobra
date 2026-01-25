@@ -29,38 +29,6 @@ shows:
         lowerseg:
           text: OPEN
 
-  service_volume_segment_display:
-    - duration: 3
-      segment_displays:
-        upperseg:
-          text: VOLUME
-        lowerseg:
-          text: "(volume)"
-
-  service_switch_edge_test_segment_display:
-    - duration: -1
-      segment_displays:
-        upperseg:
-          text: "(switch_name1)"
-        lowerseg:
-          text: "(switch_name2)"
-
-  service_coil_test_segment_display:
-    - duration: -1
-      segment_displays:
-        upperseg:
-          text: "(board_name)"
-        lowerseg:
-          text: "(coil_name1)"
-
-  service_light_test_segment_display:
-    - duration: -1
-      segment_displays:
-        upperseg:
-          text: "(board_name)"
-        lowerseg:
-          text: "(light_name1)"
-
   service_menu_options_segment_display:
     - duration: -1
       segment_displays:
@@ -153,3 +121,4 @@ show_player:
   service_settings_stop:
     service_settings_segment_display: stop
     service_settings_segment_select_display: stop
+

@@ -13,4 +13,4 @@ player1_score:
 tourney_mode:
   expire: null
   expire_secs: null
-  value: 0
+  value: 1
