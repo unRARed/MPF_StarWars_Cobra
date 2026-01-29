@@ -3,21 +3,103 @@
 
 high_score:
   _overwrite: True
-  award_slide_display_time: 1 s
+  enter_initials_timeout: 60 s
+  award_slide_display_time: 5 s
   categories: 
     score:
       - CHAMP
-
   defaults:
     score:
       - RIF: 10000
 
+variable_player:
+  slide_high_score_enter_initials_active:
+    hstext: 
+      string: ""
+      action: set_machine
+    temptext: 
+      string: "A"
+      action: set_machine
+
+  text_input_high_score_active_character:
+    temptext: 
+      string: (text)
+      action: set_machine
+
+  text_input_high_score_select:
+    hstext:
+      string: (text)
+      action: set_machine
+
 show_player:
-  high_score_award_display{machine.chimes_enable != 0}:
+  slide_high_score_enter_initials_active{machine.chimes_enable != 0}:
     sh_knock3times:
        loops: 0
+  
+  text_input_high_score_active_character: text_entry
+
+  slide_high_score_enter_initials_active:
+    flash_digit:
+      priority: 20
+      show_tokens:
+        digit: "____F___"
+
+  high_score_enter_initials:
+    award_display: stop
+    text_prompt:
+      priority: 10
+      show_tokens:
+        num: (player_num)
+
+  high_score_award_display:
+    flash_digit: stop
+    text_entry: stop
+    text_prompt: stop
+    award_display:
+      priority: 10
+      speed: 2.5
+      show_tokens:
+        name: (player_name)
+        award: (award)
+        score: (value)
 
 shows:
+  text_entry:
+    - time: 0
+      segment_displays:
+        lowerseg:
+          text: "  {machine.hstext}{machine.temptext}   "
+
+  flash_digit:
+    - time: 0
+      segment_displays:
+        lowerseg:
+          action:
+            flash_mask
+          flash_mask:
+            (digit)
+
+  text_prompt:
+    - duration: 5s
+      segment_displays:
+        upperseg:
+          text: "P(num) CHAMP"
+          flashing: off
+
+  award_display:
+    - duration: 750ms
+      segment_displays:
+        upperseg:
+          text: "CHMP (name)"
+        lowerseg:
+          text: "(score)" #" PLACE  "
+    - duration: 250ms
+      segment_displays:
+        upperseg:
+          text: "       "
+        lowerseg:
+          text: "       "
+
   sh_knock3times:
     - time: 0
       coils:
@@ -28,3 +110,47 @@ shows:
     - time: 400 ms
       coils:
         c_knocker
+
+slide_player:
+  _overwrite: true
+  high_score_enter_initials: high_score_enter_initials
+
+slides:
+  _overwrite: true
+  high_score_enter_initials:
+    - type: text
+      text: (award)
+
+    - type: text_input
+      y: middle-25%
+      initial_char: A
+      key: high_score
+      font_size: 100
+      char_list: "ABCDEFGHIJKLMNOPQRSTUVWXYZ_ "
+      max_chars: 3
+      force_complete_event: text_input_high_score_select{length == 3}
+      animations:
+        show_slide:
+          - property: opacity
+            value: 0
+            duration: 0.5s
+          - property: opacity
+            value: 1
+            duration: 0.5s
+            repeat: False
+
+    - type: text
+      text: PLAYER (player_num)
+
+    - type: text
+      text: "ENTER YOUR INITIALS"
+      y: top
+    - type: text
+      text: ''
+      key: high_score
+
+  
+######## did the overwrite on the enter_initials slide to remove characters I didn't want and
+######## to have it force complete once you enter the third initial.
+######## EDITED MPFMC TEXT_INPUT.PY SOURCE FILE ON CAB MACHINE TO HAVE IT *NOT* APPEND 
+######## BACK AND END TO CHAR_LIST TO SIMPLIFY TEXT_ENTRY SHOW.

@@ -90,7 +90,7 @@
   segment_displays:
     upperseg:
       flashing: off
-      text: "HI SCORE" #{machine.score1_name}"
+      text: "HIGH {machine.score1_name}"
 
     lowerseg:
       flashing: off
