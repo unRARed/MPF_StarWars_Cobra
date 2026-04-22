@@ -16,5 +16,5 @@ timers:
   turn_delay:
     start_value: 0
     end_value: 3 
-    tick_interval: 500 ms
+    tick_interval: 375 ms
     start_running: True    
