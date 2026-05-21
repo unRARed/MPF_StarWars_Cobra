@@ -24,7 +24,7 @@ switches:
     s_spinner:                  ### main board J2
         number: 0-0-16
         debounce: normal
-        ignore_window_ms: 100
+        ignore_window_ms: 125
         tags: skill_cancel
     s_advance_1:
         number: 0-0-17

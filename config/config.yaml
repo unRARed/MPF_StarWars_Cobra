@@ -63,7 +63,7 @@ modes:
     - tnm_attract
     - service
     - service_segment_display
-    - turn_delay
+    # - turn_delay
 
 game:
     balls_per_game: 3
@@ -86,18 +86,23 @@ machine_vars:
 player_vars:
     mission_count:
         initial_value: 0
-    initials:
-        value_type: str
-        initial_value: RIF
+    # initials:
+    #     value_type: str
+    #     initial_value: RIF
     tickint:
         value_type: float
         initial_value: 0.200
-    game_time:
-        initial_value: 0
+    # game_time:
+    #     initial_value: 0
 
 machine:
   balls_installed: 4
   min_balls: 4
+
+sound_system:
+    tracks:
+        sfx:
+            type: standard
 
 light_settings:
     color_correction_profiles:
@@ -263,6 +268,8 @@ spinners:
     left_spinner:
         switch: s_spinner
         active_ms: 1200 ms
+        idle_ms: 500 ms
+        reset_when_inactive: False
 
 #############################################################
 # PLAYERS:  play shows, lights, coils on events

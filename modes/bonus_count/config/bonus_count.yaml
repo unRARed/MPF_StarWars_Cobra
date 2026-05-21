@@ -5,18 +5,12 @@ mode:
     priority: 500
     start_events: ball_will_end{device.counters.swbonus.value>0 and mode.tilt.tilt_warnings_remaining>0 }        #### only start counting if you have bonus and have not tilted
     stop_events: logicblock_bonusxCountDown_complete                  #### end when the last bonus and bonusX is paid out
-    use_wait_queue: True
 
 queue_relay_player:                                                     #### tell ball_ending to wait until done counting bonus
     ball_ending:   
-        post: wait_for_spinner  
+        post: start_bonus_count  
         wait_for: logicblock_bonusxCountDown_complete
     
-event_player:     
-    mode_spinnercounter_stopped:
-        start_bonus_count
-    wait_for_spinner{not mode.spinnercounter.active}:
-        start_bonus_count
 
 #############################################################
 # TIMERS  
@@ -25,9 +19,9 @@ event_player:
 timers:
     bonusCountDown:                                         #### run through one cycle of bonus
         start_value: device.counters.swbonus.value          #### start with bonus earned. swbonus is the counter I used
-        end_value: 0                                        
-        direction: down   
-        start_running: False                          
+        end_value: 0
+        direction: down
+        start_running: False
         tick_interval: current_player.tickint
         control_events:
             - action: start                          #### start after queue_relay_player event posts if spinnercounter not running

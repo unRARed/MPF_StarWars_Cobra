@@ -68,9 +68,9 @@ event_player:
     right_inlane_lit_hit{machine.chimes_enable != 0}:
         score_5hund
     left_inlane_unlit_hit{machine.chimes_enable != 0}:
-        score_2hund 
+        score_hund 
     right_inlane_unlit_hit{machine.chimes_enable != 0}:
-        score_2hund
+        score_hund
     left_outlane_hit{machine.chimes_enable != 0}:
         score_5hund
     right_outlane_hit{machine.chimes_enable != 0}: 
@@ -82,7 +82,7 @@ event_player:
     extra_ball_hit:
         close_bash
     leias_hit{machine.chimes_enable != 0}:
-        score_5hund
+        score_thou
 
     spinner_left_spinner_hit{machine.chimes_enable != 0 and mode.spinnertimer.active==True and device.counters.super_spins.completed and hits %3 != 0}:       
         score_2thou 
@@ -93,7 +93,7 @@ event_player:
     spinner_left_spinner_hit{machine.chimes_enable != 0 and mode.spinnertimer.active==False and not device.counters.super_spins.completed and hits %3 != 0}: 
         score_hund
 
-    outlanes_lit_hit{machine.chimes_enable != 0 and machine.tourney_mode==1}:
+    outlanes_lit_hit{machine.chimes_enable != 0 and machine.tourney_mode == 1}:
         super_jackpot
 
 #############################################################
@@ -108,9 +108,6 @@ variable_player:
         extra_balls:
             action: set
             int: 0
-
-    timer_game_timer_tick:
-        game_time: 1
 
     dingwalls_hit{machine.chimes_enable == 0}:
         score: 10
@@ -153,7 +150,7 @@ variable_player:
     spinner_left_spinner_hit{(machine.chimes_enable == 0 or hits %3 == 0) and mode.spinnertimer.active==False and not device.counters.super_spins.completed}: 
         score: 100
 
-    outlanes_lit_hit{machine.chimes_enable == 0 and machine.tourney_mode==1}:
+    outlanes_lit_hit{machine.chimes_enable == 0 and machine.tourney_mode == 1}:
         score: 20000
 
 #############################################################
@@ -324,7 +321,7 @@ shot_profiles:
 
 extra_balls:
     pity_extra_ball:                    #pity extra ball on ball 3
-        award_events: outlanes_lit_hit{machine.tourney_mode==0}
+        award_events: outlanes_lit_hit{machine.tourney_mode == 0}
         group: pity
 
 
@@ -558,13 +555,13 @@ achievement_groups:
 #############################################################
 
 timers:
-    game_timer:
-        start_running: True
-        start_value: 0
-        direction: up
-        tick_interval: 1 s
-        console_log: none
-        file_log: none
+    # game_timer:
+    #     start_running: True
+    #     start_value: 0
+    #     direction: up
+    #     tick_interval: 1 s
+    #     console_log: none
+    #     file_log: none
 
     ejecttimer:
         start_running: True

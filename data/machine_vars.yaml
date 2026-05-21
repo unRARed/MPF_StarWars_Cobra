@@ -2,6 +2,10 @@ chimes_enable:
   expire: null
   expire_secs: null
   value: 1
+greedoknock_enable:
+  expire: null
+  expire_secs: null
+  value: 1
 master_volume:
   expire: null
   expire_secs: null
@@ -9,8 +13,12 @@ master_volume:
 player1_score:
   expire: null
   expire_secs: null
-  value: 2800
+  value: 411610
+player2_score:
+  expire: null
+  expire_secs: null
+  value: 75260
 tourney_mode:
   expire: null
   expire_secs: null
-  value: 1
+  value: 0

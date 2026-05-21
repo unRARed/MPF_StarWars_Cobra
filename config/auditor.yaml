@@ -11,5 +11,5 @@ auditor:
     - extra_ball_awarded
   player:
     - score
-    - game_time
+    # - game_time
   num_player_top_records: 1

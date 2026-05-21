@@ -1,6 +1,7 @@
 #config_version=6
 # STAR WARS
 
+
 high_score:
   _overwrite: True
   enter_initials_timeout: 60 s
@@ -13,28 +14,29 @@ high_score:
       - RIF: 10000
 
 variable_player:
-  slide_high_score_enter_initials_active:   #setup variables for shows when starting mode 
+  slide_high_score_enter_initials_active:
     hstext: 
       string: ""
       action: set_machine
-    temptext:             # this may not be needed, but doesn't hurt anything
+    temptext: 
       string: "A"
       action: set_machine
 
-  text_input_high_score_active_character:   # update active character for shows
+  text_input_high_score_active_character:
     temptext: 
       string: (text)
       action: set_machine
 
-  text_input_high_score_select:   # update selected character for shows
+  text_input_high_score_select:
     hstext:
       string: (text)
       action: set_machine
 
+
 show_player:
-  slide_high_score_enter_initials_active{machine.chimes_enable != 0}: # chimes_enable is var I use for settings to run off chimes
-    sh_knock3times:           # plays knocker 3 times when mode starts
-       loops: 0               # can use high_score_award_display event to play after initials entered
+  slide_high_score_enter_initials_active{machine.chimes_enable != 0}:
+    sh_knock3times:
+       loops: 0
   
   text_input_high_score_active_character: text_entry
 
@@ -42,8 +44,14 @@ show_player:
     flash_digit:
       priority: 20
       show_tokens:
-        digit: "____F___"         # just flash the initial being selected
+        digit: "____F___"
 
+  text_input_high_score_select{length == 3}:
+    flash_digit:
+      priority: 20
+      show_tokens:
+        digit: "_____FFF"
+  
   high_score_enter_initials:
     award_display: stop
     text_prompt:
@@ -63,12 +71,15 @@ show_player:
         award: (award)
         score: (value)
 
+
 shows:
+
   text_entry:
     - time: 0
       segment_displays:
         lowerseg:
           text: "  {machine.hstext}{machine.temptext}   "
+
 
   flash_digit:
     - time: 0
@@ -100,6 +111,7 @@ shows:
         lowerseg:
           text: "       "
 
+
   sh_knock3times:
     - time: 0
       coils:
@@ -115,8 +127,8 @@ slide_player:
   _overwrite: true
   high_score_enter_initials: high_score_enter_initials
 
-slides:                 # these slides do not show on segment displays but are needed for 
-  _overwrite: true      # mpf-mc text_input widget to work correctly
+slides:
+  _overwrite: true
   high_score_enter_initials:
 
     - type: text_input
@@ -124,9 +136,9 @@ slides:                 # these slides do not show on segment displays but are n
       initial_char: A
       key: high_score
       font_size: 100
-      char_list: "ABCDEFGHIJKLMNOPQRSTUVWXYZ_ " # I removed some default chars
+      char_list: "ABCDEFGHIJKLMNOPQRSTUVWXYZ_ "
       max_chars: 3
-      force_complete_event: text_input_high_score_select{length == 3}  # auto ends when 3rd char selected
+      force_complete_event: text_input_high_score_select{length == 3}
       animations:
         show_slide:
           - property: opacity
@@ -137,11 +149,8 @@ slides:                 # these slides do not show on segment displays but are n
             duration: 0.5s
             repeat: False
 
+
     - type: text
       text: ''
       key: high_score
-
   
-######## I EDITED MPFMC TEXT_INPUT.PY SOURCE FILE ON CAB MACHINE TO HAVE IT *NOT* APPEND 
-######## BACK AND END TO CHAR_LIST TO SIMPLIFY TEXT_ENTRY SHOW. SHOWS MAY NOT WORK CORRECT
-######## IF THEY ARE STILL AVAILABLE, ESPECIALLY BACK.

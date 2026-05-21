@@ -3,7 +3,7 @@
 
 mode:
     start_events: 
-        - spinner_left_spinner_hit
+        - spinner_left_spinner_active
     stop_events:
         - spinner_left_spinner_inactive
     priority: 1000
@@ -11,19 +11,11 @@ mode:
 queue_relay_player:           #### tell ball_ending to wait until done spinning
     ball_ending:     
         post: finish_spinner  
-        wait_for: spinner_left_spinner_inactive   
+        wait_for: spinner_left_spinner_inactive
+    mode_bonus_count_starting:
+        post: finish_spinner
+        wait_for: spinner_left_spinner_inactive
 
-#######################################################################
-# COUNTERS                         
-#######################################################################
-
-counters:
-    spincount:
-        count_events:
-            - spinner_left_spinner_hit
-        starting_count: 1
-        reset_events:
-            - spinner_left_spinner_inactive
 
 #############################################################
 # SHOW PLAYER:  play shows on events
@@ -31,10 +23,12 @@ counters:
 
 show_player:
 
-    logicblock_spincount_updated{value>1}:
+    # logicblock_spincount_updated{value>1}:
+    spinner_left_spinner_hit:
         spinner_counter:
             show_tokens:
-                txt: "{(value)}"
+                # txt: "{(value)}"
+                txt: "{(hits)}"
             priority: 1000
             key: spinnercount
     

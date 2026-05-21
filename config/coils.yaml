@@ -45,7 +45,7 @@ coils:
         disable_events: shutdown
     c_trough:
         number: 0-0-3
-        default_pulse_ms: 15
+        default_pulse_ms: 25
         disable_events: shutdown
     c_shooter:
         number: 0-0-4
